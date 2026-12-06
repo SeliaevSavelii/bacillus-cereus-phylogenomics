@@ -48,8 +48,6 @@ Two further pairs are close but each fails a different criterion. *B. cereus* an
 | Data provenance | a checksummed manifest of 72 artifacts, verified copies, and documented cohort definitions |
 | Methodological rigor | cross-checking outputs across complementary methods and documenting cohort, assembly, and tool limitations |
 
-The last two rows are directly transferable to clinical and research data work: defining exact cohorts, tracing every reported number to its source file, and evaluating where a method is or is not informative.
-
 ## Repository layout
 
 | Path | Contents |
