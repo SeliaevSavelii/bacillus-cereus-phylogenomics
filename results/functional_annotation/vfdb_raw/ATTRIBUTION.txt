@@ -1,0 +1,21 @@
+VFDB data attribution
+=====================
+
+The files in this directory are VFanalyzer outputs produced from the Virulence
+Factors Database (VFDB), http://www.mgc.ac.cn/VFs/.
+
+VFDB data are made available by its authors under the Creative Commons
+Attribution-NonCommercial 4.0 licence (CC BY-NC 4.0) for personal and public
+non-commercial research or academic use.
+
+These outputs therefore carry the non-commercial restriction of the source
+database, regardless of the licence applied to the rest of this repository.
+Anyone reusing them must attribute VFDB and must not use them commercially.
+
+Gene names, virulence factor classifications, and reference locus tags in these
+files originate from VFDB. The query genomes are public NCBI assemblies listed
+in metadata/cohort_membership.tsv.
+
+Analysis was conducted between April and June 2025. The workbook sheet names
+contain the token "VFDB_Mar_21", which may identify the VFDB dataset release
+used, though this has not been confirmed against VFDB release records.

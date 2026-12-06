@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Genomics and Phylogenomics of the Bacillus cereus Group"
+message: "If you reference this repository or its curated outputs, please cite it using the metadata below."
+type: dataset
+authors:
+  - family-names: "Seliaev"
+    given-names: "Savelii"
+    website: "https://github.com/SeliaevSavelii"
+repository-code: "https://github.com/SeliaevSavelii/bacillus-cereus-phylogenomics"
+license: "MIT"
+date-released: "2026-12-06"
+keywords:
+  - "Bacillus cereus group"
+  - "phylogenomics"
+  - "comparative genomics"
+  - "OrthoANI"
+  - "dDDH"
+  - "synteny"
+  - "kmer2vec"
+  - "bioinformatics"
+abstract: >-
+  Curated repository of a completed Master's thesis in computational genomics
+  examining the Bacillus cereus group through marker-gene and whole-genome
+  phylogenetics, overall genome relatedness indices (OrthoANI, dDDH, TETRA),
+  synteny and rearrangement analysis, functional annotation, and k-mer
+  embeddings. VFDB-derived outputs remain under CC BY-NC 4.0.

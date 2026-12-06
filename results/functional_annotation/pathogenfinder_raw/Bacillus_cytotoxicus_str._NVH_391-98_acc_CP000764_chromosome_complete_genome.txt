@@ -1,0 +1,398 @@
+INPUT SEQUENCE INFO:
+Input Name ::	6_15_03_2025_210020_079482_input.fsa.translated
+Sequences ::	 4091
+Total bpp ::	 1110014
+Longest seq ::	 3100
+Shortest seq ::	 30
+Avg seq lenght ::	 271.0
+
+RESULTS:
+Min Identity Threshold ::	97.71
+Z-THRESHOLD ::	3.0
+Prediction Score ::	430.883
+Probability of being human pathogen ::	0.877
+Matches::	126
+Genome Coverage (%) ::	3.08
+Pathogenic Families Matched ::	126
+Non-Pathogenic Families Matched ::	0
+The organisms is predicted as human pathogenic ::	Yes
+
+MATCHED SEQUENCES:
+#input_seq:	CP000764.1_2640 # 2687249 # 2691289 # -1 # ID=1_2640;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.381
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	phage tail tape measure protein, TP901 family	ABS22820	Yes	100.0
+
+#input_seq:	CP000764.1_4013 # 4003778 # 4006462 # 1 # ID=1_4013;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.311
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	multidrug resistance protein B	ABS24133	Yes	100.0
+
+#input_seq:	CP000764.1_744 # 815417 # 817840 # 1 # ID=1_744;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=11-12bp;gc_cont=0.346
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	Ig domain protein group 2 domain protein	ABS21059	Yes	100.0
+
+#input_seq:	CP000764.1_1430 # 1489452 # 1491608 # -1 # ID=1_1430;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.305
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	bacteriocin-associated integral membrane protein	ABS21710	Yes	100.0
+
+#input_seq:	CP000764.1_3209 # 3189641 # 3191665 # -1 # ID=1_3209;partial=00;start_type=TTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.390
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	Spore coat assembly protein SafA	ABS23365	Yes	100.0
+
+#input_seq:	CP000764.1_1384 # 1444917 # 1446878 # 1 # ID=1_1384;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.365
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	CheA signal transduction histidine kinase	ABS21664	Yes	100.0
+
+#input_seq:	CP000764.1_1139 # 1212093 # 1213922 # 1 # ID=1_1139;partial=00;start_type=TTG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.311
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	sulfatase	ABS21426	Yes	100.0
+
+#input_seq:	CP000764.1_882 # 964136 # 965857 # 1 # ID=1_882;partial=00;start_type=ATG;rbs_motif=AGGAG(G)/GGAGG;rbs_spacer=13-15bp;gc_cont=0.358
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	methyl-accepting chemotaxis sensory transducer	ABS21184	Yes	100.0
+
+#input_seq:	CP000764.1_2651 # 2696997 # 2698694 # -1 # ID=1_2651;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.357
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	phage Terminase	ABS22830	Yes	100.0
+
+#input_seq:	CP000764.1_500 # 541288 # 542835 # -1 # ID=1_500;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.338
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	Recombinase	ABS20835	Yes	100.0
+
+#input_seq:	CP000764.1_2997 # 2995359 # 2996852 # -1 # ID=1_2997;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.423
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	phage putative tail component	ABS23165	Yes	100.0
+
+#input_seq:	CP000764.1_1622 # 1687772 # 1689244 # 1 # ID=1_1622;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.342
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	lipase class 3	ABS21890	Yes	100.0
+
+#input_seq:	CP000764.1_3510 # 3503128 # 3504573 # -1 # ID=1_3510;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.293
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	transcriptional antiterminator, BglG	ABS23654	Yes	100.0
+
+#input_seq:	CP000764.1_3710 # 3695951 # 3697393 # -1 # ID=1_3710;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.299
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	transcriptional antiterminator, BglG	ABS23836	Yes	100.0
+
+#input_seq:	CP000764.1_1337 # 1400911 # 1402293 # 1 # ID=1_1337;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.321
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS21617	Yes	100.0
+
+#input_seq:	CP000764.1_1394 # 1455436 # 1456782 # 1 # ID=1_1394;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.309
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	flagellar hook-associated 2 domain protein	ABS21674	Yes	100.0
+
+#input_seq:	CP000764.1_756 # 835704 # 837032 # 1 # ID=1_756;partial=00;start_type=GTG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.321
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	magnesium transporter	ABS21071	Yes	100.0
+
+#input_seq:	CP000764.1_702 # 762812 # 764083 # -1 # ID=1_702;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.338
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	transposase IS4 family protein	ABS21021	Yes	100.0
+
+#input_seq:	CP000764.1_4038 # 4036850 # 4038097 # -1 # ID=1_4038;partial=00;start_type=ATG;rbs_motif=GGxGG;rbs_spacer=5-10bp;gc_cont=0.321
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	Resolvase  domain	ABS24157	Yes	100.0
+
+#input_seq:	CP000764.1_2648 # 2693892 # 2695067 # -1 # ID=1_2648;partial=00;start_type=TTG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.361
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	phage major capsid protein, HK97 family	ABS22827	Yes	100.0
+
+#input_seq:	CP000764.1_1757 # 1817002 # 1818150 # 1 # ID=1_1757;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.314
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	Monogalactosyldiacylglycerol synthase	ABS22014	Yes	100.0
+
+#input_seq:	CP000764.1_2689 # 2716912 # 2718042 # 1 # ID=1_2689;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.361
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	phage integrase family protein	ABS22861	Yes	100.0
+
+#input_seq:	CP000764.1_2687 # 2715128 # 2716225 # -1 # ID=1_2687;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.284
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	prophage helix-turn-helix protein	ABS22859	Yes	100.0
+
+#input_seq:	CP000764.1_3728 # 3713484 # 3714581 # -1 # ID=1_3728;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.383
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	spore germination protein	ABS23853	Yes	100.0
+
+#input_seq:	CP000764.1_3727 # 3712355 # 3713449 # -1 # ID=1_3727;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.371
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	spore germination protein	ABS23852	Yes	100.0
+
+#input_seq:	CP000764.1_1330 # 1394499 # 1395563 # 1 # ID=1_1330;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.321
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS21611	Yes	100.0
+
+#input_seq:	CP000764.1_2673 # 2709276 # 2710241 # -1 # ID=1_2673;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.358
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	primosome, DnaD subunit	ABS22850	Yes	100.0
+
+#input_seq:	CP000764.1_1073 # 1153123 # 1154037 # 1 # ID=1_1073;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.331
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	aminoglycoside phosphotransferase	ABS21360	Yes	100.0
+
+#input_seq:	CP000764.1_3495 # 3490827 # 3491738 # -1 # ID=1_3495;partial=00;start_type=GTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.317
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	Helix-turn-helix type 11 domain protein	ABS23640	Yes	100.0
+
+#input_seq:	CP000764.1_3886 # 3877915 # 3878790 # -1 # ID=1_3886;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.459
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	NADH (or F420H2) dehydrogenase, subunit C	ABS24007	Yes	100.0
+
+#input_seq:	CP000764.1_2350 # 2384527 # 2385351 # -1 # ID=1_2350;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.305
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS22539	Yes	100.0
+
+#input_seq:	CP000764.1_2130 # 2176799 # 2177620 # -1 # ID=1_2130;partial=00;start_type=GTG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.328
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	Nucleotidyl transferase	ABS22339	Yes	100.0
+
+#input_seq:	CP000764.1_1328 # 1393407 # 1394222 # 1 # ID=1_1328;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.312
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS21609	Yes	100.0
+
+#input_seq:	CP000764.1_1336 # 1400117 # 1400893 # 1 # ID=1_1336;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.323
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS21616	Yes	100.0
+
+#input_seq:	CP000764.1_4041 # 4039300 # 4040055 # -1 # ID=1_4041;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.286
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	Rep-related protein	ABS24160	Yes	100.0
+
+#input_seq:	CP000764.1_1653 # 1712907 # 1713650 # 1 # ID=1_1653;partial=00;start_type=GTG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.411
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	cell wall hydrolase/autolysin	ABS21919	Yes	100.0
+
+#input_seq:	CP000764.1_813 # 892113 # 892814 # 1 # ID=1_813;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.346
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS21118	Yes	100.0
+
+#input_seq:	CP000764.1_815 # 893898 # 894542 # -1 # ID=1_815;partial=00;start_type=TTG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.291
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	Protein of unkown function DUF1796 putative papain-like cysteine peptidase	ABS21120	Yes	99.53
+
+#input_seq:	CP000764.1_766 # 846945 # 847643 # 1 # ID=1_766;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.320
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS21080	Yes	100.0
+
+#input_seq:	CP000764.1_3026 # 3015067 # 3015738 # -1 # ID=1_3026;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.376
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	protein of unknown function DUF1071	ABS23191	Yes	100.0
+
+#input_seq:	CP000764.1_2143 # 2190305 # 2190961 # 1 # ID=1_2143;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.330
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	ATP synthase subunit A	ABS22352	Yes	100.0
+
+#input_seq:	CP000764.1_1654 # 1713813 # 1714466 # -1 # ID=1_1654;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.405
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS21920	Yes	100.0
+
+#input_seq:	CP000764.1_2351 # 2385936 # 2386586 # -1 # ID=1_2351;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.316
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	replication protein	ABS22540	Yes	100.0
+
+#input_seq:	CP000764.1_2266 # 2294864 # 2295502 # -1 # ID=1_2266;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.319
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS22460	Yes	100.0
+
+#input_seq:	CP000764.1_2643 # 2691869 # 2692480 # -1 # ID=1_2643;partial=00;start_type=ATG;rbs_motif=AGGAG/GGAGG;rbs_spacer=11-12bp;gc_cont=0.382
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	phage major tail protein, phi13 family	ABS22822	Yes	100.0
+
+#input_seq:	CP000764.1_429 # 471792 # 472355 # 1 # ID=1_429;partial=00;start_type=TTG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.246
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	transcriptional regulator, TetR family	ABS20770	Yes	99.47
+
+#input_seq:	CP000764.1_3119 # 3101234 # 3101836 # -1 # ID=1_3119;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.362
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	competence protein ComEA helix-hairpin-helix repeat protein	ABS23279	Yes	100.0
+
+#input_seq:	CP000764.1_1737 # 1799682 # 1800284 # 1 # ID=1_1737;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.335
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS21999	Yes	100.0
+
+#input_seq:	CP000764.1_3738 # 3726160 # 3726744 # 1 # ID=1_3738;partial=00;start_type=TTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.275
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	transcriptional regulator, TetR family	ABS23863	Yes	100.0
+
+#input_seq:	CP000764.1_2391 # 2424501 # 2425076 # -1 # ID=1_2391;partial=00;start_type=TTG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.309
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS22576	Yes	100.0
+
+#input_seq:	CP000764.1_2964 # 2967442 # 2967990 # -1 # ID=1_2964;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.339
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS23133	Yes	100.0
+
+#input_seq:	CP000764.1_3369 # 3372735 # 3373283 # -1 # ID=1_3369;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.319
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS23520	Yes	100.0
+
+#input_seq:	CP000764.1_3223 # 3207090 # 3207632 # -1 # ID=1_3223;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.359
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	signal transduction histidine kinase regulating citrate/malate metabolism	ABS23379	Yes	100.0
+
+#input_seq:	CP000764.1_3734 # 3720715 # 3721251 # -1 # ID=1_3734;partial=00;start_type=TTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.279
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	transcriptional regulator, TetR family	ABS23859	Yes	100.0
+
+#input_seq:	CP000764.1_2024 # 2072939 # 2073454 # -1 # ID=1_2024;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.283
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	Syd protein	ACK61515	Yes	100.0
+
+#input_seq:	CP000764.1_415 # 455971 # 456501 # 1 # ID=1_415;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.316
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	signal peptidase I	ABS20756	Yes	100.0
+
+#input_seq:	CP000764.1_2016 # 2067306 # 2067821 # -1 # ID=1_2016;partial=00;start_type=GTG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.359
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS22242	Yes	100.0
+
+#input_seq:	CP000764.1_1338 # 1403066 # 1403563 # 1 # ID=1_1338;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.327
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS21618	Yes	100.0
+
+#input_seq:	CP000764.1_3758 # 3746970 # 3747458 # 1 # ID=1_3758;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.335
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	lipoprotein, putative	ABS23884	Yes	100.0
+
+#input_seq:	CP000764.1_308 # 338635 # 339114 # -1 # ID=1_308;partial=00;start_type=TTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.290
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS20657	Yes	100.0
+
+#input_seq:	CP000764.1_3441 # 3444277 # 3444756 # -1 # ID=1_3441;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.279
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS23590	Yes	100.0
+
+#input_seq:	CP000764.1_184 # 190638 # 191090 # 1 # ID=1_184;partial=00;start_type=GTG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.340
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS20550	Yes	100.0
+
+#input_seq:	CP000764.1_1325 # 1391537 # 1391986 # 1 # ID=1_1325;partial=00;start_type=ATG;rbs_motif=AGGAG/GGAGG;rbs_spacer=11-12bp;gc_cont=0.298
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS21606	Yes	100.0
+
+#input_seq:	CP000764.1_4042 # 4040228 # 4040671 # -1 # ID=1_4042;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.309
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS24161	Yes	100.0
+
+#input_seq:	CP000764.1_2645 # 2692837 # 2693271 # -1 # ID=1_2645;partial=00;start_type=ATG;rbs_motif=GGxGG;rbs_spacer=5-10bp;gc_cont=0.437
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	phage protein, HK97 gp10 family	ABS22824	Yes	100.0
+
+#input_seq:	CP000764.1_3037 # 3019514 # 3019939 # 1 # ID=1_3037;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	protein of unknown function DUF955	ABS23200	Yes	100.0
+
+#input_seq:	CP000764.1_2339 # 2378271 # 2378687 # -1 # ID=1_2339;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.338
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	putative transposase	ABS22530	Yes	100.0
+
+#input_seq:	CP000764.1_3512 # 3508493 # 3508909 # 1 # ID=1_3512;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.336
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	putative transposase	ABS23657	Yes	100.0
+
+#input_seq:	CP000764.1_3996 # 3984656 # 3985072 # 1 # ID=1_3996;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.343
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	putative transposase	ABS24115	Yes	100.0
+
+#input_seq:	CP000764.1_1436 # 1494384 # 1494791 # 1 # ID=1_1436;partial=00;start_type=TTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.328
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS21716	Yes	100.0
+
+#input_seq:	CP000764.1_2664 # 2704169 # 2704567 # -1 # ID=1_2664;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.388
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS22842	Yes	100.0
+
+#input_seq:	CP000764.1_1181 # 1251568 # 1251960 # 1 # ID=1_1181;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.354
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS21465	Yes	100.0
+
+#input_seq:	CP000764.1_1331 # 1395581 # 1395970 # 1 # ID=1_1331;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.295
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS21612	Yes	100.0
+
+#input_seq:	CP000764.1_1431 # 1491751 # 1492137 # -1 # ID=1_1431;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.372
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS21711	Yes	100.0
+
+#input_seq:	CP000764.1_3318 # 3319765 # 3320142 # 1 # ID=1_3318;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.352
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS23472	Yes	100.0
+
+#input_seq:	CP000764.1_2658 # 2701471 # 2701848 # -1 # ID=1_2658;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.384
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	phage transcriptional regulator, ArpU family	ABS22837	Yes	100.0
+
+#input_seq:	CP000764.1_502 # 543222 # 543599 # -1 # ID=1_502;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.344
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	transcriptional regulator, XRE family	ABS20837	Yes	100.0
+
+#input_seq:	CP000764.1_2164 # 2207400 # 2207765 # -1 # ID=1_2164;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.363
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS22372	Yes	100.0
+
+#input_seq:	CP000764.1_2644 # 2692481 # 2692840 # -1 # ID=1_2644;partial=00;start_type=GTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.339
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS22823	Yes	100.0
+
+#input_seq:	CP000764.1_825 # 904534 # 904893 # 1 # ID=1_825;partial=00;start_type=GTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.383
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS21130	Yes	100.0
+
+#input_seq:	CP000764.1_3443 # 3445861 # 3446214 # -1 # ID=1_3443;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.237
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS23591	Yes	100.0
+
+#input_seq:	CP000764.1_2275 # 2306973 # 2307320 # 1 # ID=1_2275;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.382
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	IG hypothetical 17193	ABS22468	Yes	100.0
+
+#input_seq:	CP000764.1_1624 # 1689545 # 1689889 # 1 # ID=1_1624;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.342
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical cytosolic protein	ABS21892	Yes	100.0
+
+#input_seq:	CP000764.1_2634 # 2679782 # 2680108 # 1 # ID=1_2634;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.318
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	phage protein	ABS22814	Yes	100.0
+
+#input_seq:	CP000764.1_2646 # 2693264 # 2693587 # -1 # ID=1_2646;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.358
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	phage head-tail adaptor, putative	ABS22825	Yes	100.0
+
+#input_seq:	CP000764.1_3611 # 3607832 # 3608149 # 1 # ID=1_3611;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.327
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS23744	Yes	100.0
+
+#input_seq:	CP000764.1_2356 # 2391187 # 2391501 # 1 # ID=1_2356;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.248
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS22543	Yes	100.0
+
+#input_seq:	CP000764.1_2642 # 2691506 # 2691820 # -1 # ID=1_2642;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.384
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS22821	Yes	100.0
+
+#input_seq:	CP000764.1_592 # 652763 # 653056 # -1 # ID=1_592;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.303
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS20920	Yes	100.0
+
+#input_seq:	CP000764.1_1028 # 1107589 # 1107864 # 1 # ID=1_1028;partial=00;start_type=ATG;rbs_motif=AGGAG/GGAGG;rbs_spacer=11-12bp;gc_cont=0.370
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS21318	Yes	100.0
+
+#input_seq:	CP000764.1_2158 # 2201406 # 2201654 # -1 # ID=1_2158;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.361
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS22366	Yes	100.0
+
+#input_seq:	CP000764.1_3025 # 3014784 # 3015053 # -1 # ID=1_3025;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.381
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS23190	Yes	100.0
+
+#input_seq:	CP000764.1_1771 # 1832109 # 1832375 # -1 # ID=1_1771;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.404
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS22025	Yes	100.0
+
+#input_seq:	CP000764.1_1623 # 1689283 # 1689543 # 1 # ID=1_1623;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.349
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS21891	Yes	100.0
+
+#input_seq:	CP000764.1_1019 # 1101199 # 1101456 # 1 # ID=1_1019;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.353
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	extracellular protein	ABS21311	Yes	100.0
+
+#input_seq:	CP000764.1_2655 # 2700487 # 2700741 # -1 # ID=1_2655;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.369
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS22834	Yes	100.0
+
+#input_seq:	CP000764.1_2870 # 2883693 # 2883899 # 1 # ID=1_2870;partial=00;start_type=TTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.401
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	zinc finger CDGSH-type domain protein	ABS23040	Yes	98.53
+
+#input_seq:	CP000764.1_2636 # 2681205 # 2681444 # -1 # ID=1_2636;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.346
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	holin	ABS22816	Yes	100.0
+
+#input_seq:	CP000764.1_648 # 712552 # 712782 # 1 # ID=1_648;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.325
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS20970	Yes	100.0
+
+#input_seq:	CP000764.1_2733 # 2754442 # 2754669 # -1 # ID=1_2733;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.285
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS22904	Yes	100.0
+
+#input_seq:	CP000764.1_2981 # 2981863 # 2982090 # -1 # ID=1_2981;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.355
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS23150	Yes	100.0
+
+#input_seq:	CP000764.1_3452 # 3452709 # 3452936 # 1 # ID=1_3452;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.329
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	group-specific protein	ABS23597	Yes	100.0
+
+#input_seq:	CP000764.1_1558 # 1624350 # 1624574 # -1 # ID=1_1558;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS21827	Yes	100.0
+
+#input_seq:	CP000764.1_606 # 666040 # 666261 # -1 # ID=1_606;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.333
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS20934	Yes	100.0
+
+#input_seq:	CP000764.1_2657 # 2700958 # 2701176 # -1 # ID=1_2657;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.347
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	phage protein	ABS22836	Yes	100.0
+
+#input_seq:	CP000764.1_3047 # 3027651 # 3027869 # -1 # ID=1_3047;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.311
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS23209	Yes	100.0
+
+#input_seq:	CP000764.1_1571 # 1635315 # 1635530 # 1 # ID=1_1571;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.356
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS21840	Yes	100.0
+
+#input_seq:	CP000764.1_2682 # 2713653 # 2713862 # -1 # ID=1_2682;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.357
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	prophage LambdaBa02, DNA-binding protein, putative	ABS22857	Yes	100.0
+
+#input_seq:	CP000764.1_1329 # 1394255 # 1394461 # 1 # ID=1_1329;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.314
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS21610	Yes	100.0
+
+#input_seq:	CP000764.1_1922 # 1986466 # 1986663 # 1 # ID=1_1922;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.308
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS22161	Yes	100.0
+
+#input_seq:	CP000764.1_3032 # 3017258 # 3017446 # -1 # ID=1_3032;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.349
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS23195	Yes	100.0
+
+#input_seq:	CP000764.1_2048 # 2094043 # 2094186 # 1 # ID=1_2048;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.312
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical proetin	ABS22267	Yes	100.0
+
+#input_seq:	CP000764.1_3035 # 3018616 # 3018804 # -1 # ID=1_3035;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS23198	Yes	100.0
+
+#input_seq:	CP000764.1_2631 # 2678932 # 2679114 # -1 # ID=1_2631;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.421
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS22811	Yes	100.0
+
+#input_seq:	CP000764.1_924 # 1005720 # 1005893 # 1 # ID=1_924;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS21224	Yes	100.0
+
+#input_seq:	CP000764.1_3537 # 3533919 # 3534086 # -1 # ID=1_3537;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.315
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS23683	Yes	100.0
+
+#input_seq:	CP000764.1_869 # 952078 # 952206 # -1 # ID=1_869;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.380
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT35293	Yes	100.0
+
+#input_seq:	CP000764.1_4039 # 4038112 # 4038249 # -1 # ID=1_4039;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.275
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS24158	Yes	100.0
+
+#input_seq:	CP000764.1_2457 # 2485133 # 2485249 # -1 # ID=1_2457;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.308
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS22636	Yes	100.0
+
+#input_seq:	CP000764.1_2186 # 2227003 # 2227146 # 1 # ID=1_2186;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS22392	Yes	100.0
+
+#input_seq:	CP000764.1_3829 # 3815454 # 3815594 # -1 # ID=1_3829;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.255
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	group-specific protein	ABS23950	Yes	100.0
+
+#input_seq:	CP000764.1_2688 # 2716622 # 2716747 # -1 # ID=1_2688;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.429
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS22860	Yes	100.0
+
+#input_seq:	CP000764.1_3480 # 3477294 # 3477398 # -1 # ID=1_3480;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.343
+#matched_seq:	31307	CP001407	Bacillus cereus 03BB102, complete genome.	Bacillales	hypothetical protein	ACO31224	Yes	100.0
+
+#input_seq:	CP000764.1_1093 # 1172341 # 1172460 # 1 # ID=1_1093;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.342
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS21380	Yes	100.0
+
+#input_seq:	CP000764.1_411 # 451498 # 451611 # 1 # ID=1_411;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.316
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS20752	Yes	100.0
+
+#input_seq:	CP000764.1_2906 # 2917883 # 2917975 # 1 # ID=1_2906;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.312
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS23076	Yes	100.0
+

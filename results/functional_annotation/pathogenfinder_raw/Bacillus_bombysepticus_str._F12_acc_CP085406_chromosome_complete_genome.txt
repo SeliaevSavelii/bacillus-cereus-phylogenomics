@@ -1,0 +1,233 @@
+INPUT SEQUENCE INFO:
+Input Name ::	6_15_03_2025_193716_373275_input.fsa.translated
+Sequences ::	 5237
+Total bpp ::	 1464094
+Longest seq ::	 5013
+Shortest seq ::	 30
+Avg seq lenght ::	 279.0
+
+RESULTS:
+Min Identity Threshold ::	99.374
+Z-THRESHOLD ::	3.0
+Prediction Score ::	223.807
+Probability of being human pathogen ::	0.832
+Matches::	71
+Genome Coverage (%) ::	1.36
+Pathogenic Families Matched ::	65
+Non-Pathogenic Families Matched ::	6
+The organisms is predicted as human pathogenic ::	Yes
+
+MATCHED SEQUENCES:
+#input_seq:	CP085406.1_833 # 914204 # 916369 # -1 # ID=1_833;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.250
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	bacteriocin-associated integral membrane protein	ACK61712	Yes	99.45
+
+#input_seq:	CP085406.1_4408 # 4419672 # 4421429 # -1 # ID=1_4408;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.401
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	pyruvate kinase	ABK87388	No	99.66
+
+#input_seq:	CP085406.1_1068 # 1139031 # 1140758 # 1 # ID=1_1068;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.339
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	methyl-accepting chemotaxis protein	ACK59601	Yes	99.65
+
+#input_seq:	CP085406.1_1931 # 1972349 # 1973932 # 1 # ID=1_1931;partial=00;start_type=TTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.330
+#matched_seq:	17733	CP001186	Bacillus cereus G9842, complete genome.	Bacillales	lipase class 3	ACK93179	Yes	100.0
+
+#input_seq:	CP085406.1_2948 # 3007512 # 3009050 # -1 # ID=1_2948;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.337
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	putative hydrolase	ACK59316	Yes	99.61
+
+#input_seq:	CP085406.1_2315 # 2378410 # 2379738 # 1 # ID=1_2315;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.325
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	magnesium transporter	ACK60953	Yes	100.0
+
+#input_seq:	CP085406.1_3357 # 3401892 # 3403145 # 1 # ID=1_3357;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.281
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	sporulation kinase	ACK62627	Yes	99.52
+
+#input_seq:	CP085406.1_2286 # 2325563 # 2326816 # 1 # ID=1_2286;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.355
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	macrolide-efflux protein	ACK59524	Yes	99.76
+
+#input_seq:	CP085406.1_3121 # 3168759 # 3169994 # -1 # ID=1_3121;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.331
+#matched_seq:	384	AE016877	Bacillus cereus ATCC 14579, complete genome.	Bacillales	Capsule biosynthesis protein capA	AAP10248	Yes	99.51
+
+#input_seq:	CP085406.1_1447 # 1493279 # 1494364 # 1 # ID=1_1447;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.393
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	3-dehydroquinate synthase	ACK61649	Yes	99.72
+
+#input_seq:	CP085406.1_3519 # 3557508 # 3558554 # -1 # ID=1_3519;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.385
+#matched_seq:	17733	CP001186	Bacillus cereus G9842, complete genome.	Bacillales	N-acetylmuramoyl-L-alanine amidase	ACK98310	Yes	99.43
+
+#input_seq:	CP085406.1_3338 # 3374920 # 3375879 # 1 # ID=1_3338;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.315
+#matched_seq:	384	AE016877	Bacillus cereus ATCC 14579, complete genome.	Bacillales	CDP-abequose synthase	AAP10450	Yes	100.0
+
+#input_seq:	CP085406.1_1240 # 1310334 # 1311128 # -1 # ID=1_1240;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.376
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	possible integral membrane protein, TerC family	ABK84526	No	99.62
+
+#input_seq:	CP085406.1_3967 # 4002749 # 4003627 # -1 # ID=1_3967;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.438
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	L-serine ammonia-lyase	ABK86980	No	99.66
+
+#input_seq:	CP085406.1_2221 # 2258493 # 2259275 # -1 # ID=1_2221;partial=00;start_type=TTG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.331
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved hypothetical protein	ACK63700	Yes	100.0
+
+#input_seq:	CP085406.1_3114 # 3162847 # 3163626 # -1 # ID=1_3114;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.364
+#matched_seq:	384	AE016877	Bacillus cereus ATCC 14579, complete genome.	Bacillales	hypothetical protein	AAP10243	Yes	99.61
+
+#input_seq:	CP085406.1_3188 # 3230133 # 3230906 # 1 # ID=1_3188;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.336
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved hypothetical protein	ACK60158	Yes	99.61
+
+#input_seq:	CP085406.1_1011 # 1077783 # 1078520 # 1 # ID=1_1011;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.308
+#matched_seq:	384	AE016877	Bacillus cereus ATCC 14579, complete genome.	Bacillales	hypothetical protein	AAP08048	Yes	99.59
+
+#input_seq:	CP085406.1_3120 # 3167979 # 3168698 # -1 # ID=1_3120;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.333
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	serine-type D-Ala-D-Ala carboxypeptidase	ACK63159	Yes	100.0
+
+#input_seq:	CP085406.1_3088 # 3143258 # 3143953 # -1 # ID=1_3088;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.300
+#matched_seq:	31307	CP001407	Bacillus cereus 03BB102, complete genome.	Bacillales	hypothetical protein	ACO30382	Yes	99.57
+
+#input_seq:	CP085406.1_4331 # 4344106 # 4344738 # -1 # ID=1_4331;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.374
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	transcriptional regulator, TetR family	ABK87321	No	99.52
+
+#input_seq:	CP085406.1_2222 # 2259710 # 2260273 # -1 # ID=1_2222;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.397
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	BclA protein	ACK61104	Yes	99.47
+
+#input_seq:	CP085406.1_899 # 972318 # 972905 # 1 # ID=1_899;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=11-12bp;gc_cont=0.327
+#matched_seq:	17733	CP001186	Bacillus cereus G9842, complete genome.	Bacillales	lpxtg-motif cell wall anchor domain protein	ACK93105	Yes	100.0
+
+#input_seq:	CP085406.1_1694 # 1736616 # 1737191 # 1 # ID=1_1694;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.354
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved hypothetical protein	ACK60552	Yes	100.0
+
+#input_seq:	CP085406.1_2443 # 2512453 # 2512983 # 1 # ID=1_2443;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.271
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved hypothetical protein	ACK59691	Yes	99.43
+
+#input_seq:	CP085406.1_2858 # 2898230 # 2898742 # 1 # ID=1_2858;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.351
+#matched_seq:	384	AE016877	Bacillus cereus ATCC 14579, complete genome.	Bacillales	putative cephalosporin hydroxylase CmcI	AAP10006	Yes	99.41
+
+#input_seq:	CP085406.1_115 # 130322 # 130756 # 1 # ID=1_115;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.425
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	LSU ribosomal protein L16P	ABK83530	No	100.0
+
+#input_seq:	CP085406.1_4894 # 4887871 # 4888356 # 1 # ID=1_4894;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.344
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	putative lipoprotein	ACK62075	Yes	99.38
+
+#input_seq:	CP085406.1_3221 # 3267097 # 3267537 # -1 # ID=1_3221;partial=00;start_type=TTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.349
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved hypothetical protein	ACK62389	Yes	100.0
+
+#input_seq:	CP085406.1_7 # 10863 # 11294 # -1 # ID=1_7;partial=00;start_type=TTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.493
+#matched_seq:	10877	AE017355	Bacillus thuringiensis serovar konkukian str. 97-27, complete genome.	Bacillales	conserved hypothetical protein	AAT58965	No	100.0
+
+#input_seq:	CP085406.1_834 # 916457 # 916861 # -1 # ID=1_834;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.373
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved hypothetical protein	ACK63464	Yes	100.0
+
+#input_seq:	CP085406.1_846 # 924532 # 924912 # 1 # ID=1_846;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.297
+#matched_seq:	17733	CP001186	Bacillus cereus G9842, complete genome.	Bacillales	conserved hypothetical protein	ACK93087	Yes	100.0
+
+#input_seq:	CP085406.1_962 # 1024864 # 1025226 # 1 # ID=1_962;partial=00;start_type=GTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.388
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	hypothetical protein	ACK60529	Yes	100.0
+
+#input_seq:	CP085406.1_1282 # 1347214 # 1347573 # 1 # ID=1_1282;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.361
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	nrdI protein	ACK62395	Yes	100.0
+
+#input_seq:	CP085406.1_2339 # 2405767 # 2406123 # 1 # ID=1_2339;partial=00;start_type=TTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.342
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved hypothetical protein	ACK60114	Yes	100.0
+
+#input_seq:	CP085406.1_1933 # 1974234 # 1974590 # 1 # ID=1_1933;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.322
+#matched_seq:	17733	CP001186	Bacillus cereus G9842, complete genome.	Bacillales	hypothetical Cytosolic Protein	ACK94343	Yes	100.0
+
+#input_seq:	CP085406.1_3355 # 3400092 # 3400445 # 1 # ID=1_3355;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.373
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved hypothetical protein	ACK59610	Yes	100.0
+
+#input_seq:	CP085406.1_3038 # 3109594 # 3109932 # -1 # ID=1_3038;partial=00;start_type=TTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.265
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved hypothetical protein	ACK62143	Yes	100.0
+
+#input_seq:	CP085406.1_2300 # 2362789 # 2363121 # 1 # ID=1_2300;partial=00;start_type=GTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.351
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved hypothetical protein	ACK63514	Yes	100.0
+
+#input_seq:	CP085406.1_3363 # 3410603 # 3410932 # 1 # ID=1_3363;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.373
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved hypothetical protein	ACK59985	Yes	100.0
+
+#input_seq:	CP085406.1_3037 # 3109163 # 3109492 # -1 # ID=1_3037;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.324
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved hypothetical protein	ACK63060	Yes	100.0
+
+#input_seq:	CP085406.1_905 # 977069 # 977392 # 1 # ID=1_905;partial=00;start_type=TTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.296
+#matched_seq:	12468	CP000040	Bacillus cereus E33L plasmid pE33L466, complete sequence.	Bacillales	conserved hypothetical protein	AAY60467	Yes	100.0
+
+#input_seq:	CP085406.1_2166 # 2207433 # 2207741 # 1 # ID=1_2166;partial=00;start_type=GTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.311
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved hypothetical protein	ACK62113	Yes	100.0
+
+#input_seq:	CP085406.1_3089 # 3143967 # 3144056 # -1 # ID=1_3089;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.200
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31321	Yes	100.0
+
+#input_seq:	CP085406.1_1932 # 1973972 # 1974232 # 1 # ID=1_1932;partial=00;start_type=GTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.349
+#matched_seq:	17733	CP001186	Bacillus cereus G9842, complete genome.	Bacillales	conserved hypothetical protein	ACK93918	Yes	100.0
+
+#input_seq:	CP085406.1_676 # 755427 # 755678 # 1 # ID=1_676;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.345
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	putative membrane protein	ACK91198	Yes	100.0
+
+#input_seq:	CP085406.1_1847 # 1893300 # 1893533 # -1 # ID=1_1847;partial=00;start_type=GTG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.342
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved hypothetical protein	ACK63491	Yes	100.0
+
+#input_seq:	CP085406.1_661 # 741826 # 742059 # 1 # ID=1_661;partial=00;start_type=ATG;rbs_motif=GGxGG;rbs_spacer=5-10bp;gc_cont=0.385
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	hypothetical protein	ACK59157	Yes	100.0
+
+#input_seq:	CP085406.1_4060 # 4082281 # 4082508 # -1 # ID=1_4060;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.355
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33572	Yes	100.0
+
+#input_seq:	CP085406.1_1792 # 1840436 # 1840657 # 1 # ID=1_1792;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.342
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	hypothetical protein	ACK63592	Yes	100.0
+
+#input_seq:	CP085406.1_4076 # 4092481 # 4092696 # -1 # ID=1_4076;partial=00;start_type=TTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.343
+#matched_seq:	17733	CP001186	Bacillus cereus G9842, complete genome.	Bacillales	hypothetical protein	ACK95601	Yes	100.0
+
+#input_seq:	CP085406.1_4426 # 4437353 # 4437559 # -1 # ID=1_4426;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.362
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	conserved domain protein	ACK90976	Yes	100.0
+
+#input_seq:	CP085406.1_892 # 967015 # 967167 # 1 # ID=1_892;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.405
+#matched_seq:	384	AE016877	Bacillus cereus ATCC 14579, complete genome.	Bacillales	hypothetical protein	AAP07947	Yes	100.0
+
+#input_seq:	CP085406.1_174 # 183511 # 183702 # 1 # ID=1_174;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.286
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	putative lipoprotein	ACK60420	Yes	100.0
+
+#input_seq:	CP085406.1_3328 # 3365237 # 3365419 # 1 # ID=1_3328;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.290
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved domain protein	ACK61934	Yes	100.0
+
+#input_seq:	CP085406.1_1115 # 1184320 # 1184496 # 1 # ID=1_1115;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.379
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved domain protein	ACK60901	Yes	100.0
+
+#input_seq:	CP085406.1_1799 # 1845149 # 1845319 # -1 # ID=1_1799;partial=00;start_type=GTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.257
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved hypothetical protein	ACK63660	Yes	100.0
+
+#input_seq:	CP085406.1_1033 # 1102985 # 1103113 # -1 # ID=1_1033;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.411
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT35293	Yes	100.0
+
+#input_seq:	CP085406.1_2108 # 2147032 # 2147187 # -1 # ID=1_2108;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.308
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	hypothetical protein	ACK59040	Yes	100.0
+
+#input_seq:	CP085406.1_3554 # 3594837 # 3594953 # -1 # ID=1_3554;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.265
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT32963	Yes	100.0
+
+#input_seq:	CP085406.1_2681 # 2730149 # 2730295 # -1 # ID=1_2681;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.279
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	hypothetical protein	ACK62630	Yes	100.0
+
+#input_seq:	CP085406.1_1303 # 1364848 # 1364994 # -1 # ID=1_1303;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.327
+#matched_seq:	31307	CP001407	Bacillus cereus 03BB102, complete genome.	Bacillales	conserved hypothetical protein	ACO29603	Yes	100.0
+
+#input_seq:	CP085406.1_3175 # 3216684 # 3216827 # 1 # ID=1_3175;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.312
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	hypothetical protein	ACK61950	Yes	100.0
+
+#input_seq:	CP085406.1_4990 # 4986851 # 4986985 # -1 # ID=1_4990;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=11-12bp;gc_cont=0.407
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT34620	Yes	100.0
+
+#input_seq:	CP085406.1_2000 # 2035720 # 2035845 # 1 # ID=1_2000;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.294
+#matched_seq:	17733	CP001186	Bacillus cereus G9842, complete genome.	Bacillales	conserved domain protein	ACK94318	Yes	100.0
+
+#input_seq:	CP085406.1_3331 # 3367010 # 3367114 # -1 # ID=1_3331;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.324
+#matched_seq:	31307	CP001407	Bacillus cereus 03BB102, complete genome.	Bacillales	hypothetical protein	ACO31224	Yes	100.0
+
+#input_seq:	CP085406.1_3901 # 3944203 # 3944301 # -1 # ID=1_3901;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	hypothetical protein	ACK88178	Yes	100.0
+
+#input_seq:	CP085406.1_1260 # 1329021 # 1329140 # 1 # ID=1_1260;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.308
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	hypothetical protein	ACK62723	Yes	100.0
+
+#input_seq:	CP085406.1_1702 # 1743001 # 1743096 # 1 # ID=1_1702;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.271
+#matched_seq:	17733	CP001186	Bacillus cereus G9842, complete genome.	Bacillales	hypothetical protein	ACK94897	Yes	100.0
+
+#input_seq:	CP085406.1_196 # 201411 # 201524 # 1 # ID=1_196;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.289
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	hypothetical protein	ACK61655	Yes	100.0
+
+#input_seq:	CP085406.1_3258 # 3302510 # 3302614 # 1 # ID=1_3258;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.276
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35381	Yes	100.0
+

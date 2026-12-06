@@ -1,0 +1,19 @@
+organism	strain	accession	predicted_human_pathogen	probability_human_pathogen	prediction_score	matches	genome_coverage_pct	pathogenic_families	non_pathogenic_families	min_identity_threshold	input_proteins
+Bacillus albus	SXL388	CP128152	Yes	0.645	142.255	82	1.52	51	31	97.439	5401
+Bacillus anthracis	Ames Ancestor	AE017334	Yes	0.867	2132.456	650	11.88	637	13	100.0	5471
+Bacillus bombysepticus	F12	CP085406	Yes	0.832	223.807	71	1.36	65	6	99.374	5237
+Bacillus cereus	FORC 047	CP017060	Yes	0.824	202.772	62	1.17	54	8	99.27	5311
+Bacillus cytotoxicus	NVH 391-98	CP000764	Yes	0.877	430.883	126	3.08	126	0	97.71	4091
+Bacillus luti	FJ	CP040336	Yes	0.66	133.973	74	1.42	48	26	96.565	5193
+Bacillus manliponensis	jeju3-1	CP165965	No	0.452	0.038	16	0.37	6	10	89.196	4289
+Bacillus mycoides	BPN36-3	CP035997	Yes	0.839	322.03	98	1.88	89	9	97.766	5211
+Bacillus nitratireducens	BM02	CP047366	Yes	0.717	151.19	66	1.27	48	18	96.474	5216
+Bacillus pacificus	anQ-h4	CP086328	Yes	0.737	260.818	104	1.97	78	26	97.91	5267
+Bacillus paramobilis	N24509	CP155623	Yes	0.651	134.68	79	1.47	51	28	97.231	5387
+Bacillus paramycoides	JYZ-SD5	CP152427	Yes	0.645	127.41	70	1.31	43	27	97.542	5361
+Bacillus paranthracis	Bt C4	CP101135	Yes	0.666	206.593	103	1.96	65	38	97.743	5259
+Bacillus pseudomycoides	DSM 12442	CM000745	Yes	0.593	44.657	36	0.62	20	16	92.075	5851
+Bacillus thuringiensis	ATCC 10792	CM000753	Yes	0.831	208.209	63	0.99	56	7	99.302	6366
+Bacillus toyonensis	P18	CP064875	Yes	0.691	136.079	62	1.19	42	20	96.929	5189
+Bacillus tropicus	T36S-23	CP119875	Yes	0.705	195.304	82	1.56	56	26	97.862	5252
+Bacillus wiedmannii	SR52	CP032365	Yes	0.722	179.231	77	1.4	57	20	97.847	5517

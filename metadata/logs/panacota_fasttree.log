@@ -1,0 +1,5 @@
+[2024-12-14 02:10:47] :: INFO :: PanACoTA version 1.4.0
+[2024-12-14 02:10:47] :: INFO :: Command used
+ 	 > PanACoTA tree -a 5-align/Phylo-BACE/BACE.nucl.grp.aln -o 6-tree -s fasttree
+[2024-12-14 02:10:47] :: INFO :: Running FasttreeMP...
+[2024-12-14 02:20:26] :: INFO :: END

@@ -1,0 +1,6 @@
+,,Formula 1,,,,Formula 2,,,,Formula 3,,,,G+C difference
+Query genome,Reference genome,DDH,Model C.I.,Distance,Prob. DDH >= 70%,DDH,Model C.I.,Distance,Prob. DDH >= 70%,DDH,Model C.I.,Distance,Prob. DDH >= 70%,
+Bacillus_mycoides_strain_BPN36_3,Bacillus_pacificus_strain_anQ-h4,62.90,[59.1 - 66.5%],0.2228,52.43,38.60,[36.2 - 41.2%],0.1041,1.91,57.50,[54.3 - 60.6%],0.3037,15.96,0.04
+Bacillus_mycoides_strain_BPN36_3,Bacillus_paranthracis_strain_Bt_C4,64.60,[60.8 - 68.2%],0.2132,58.28,38.50,[36 - 41%],0.1047,1.83,58.70,[55.5 - 61.9%],0.2955,20.2,0.03
+Bacillus_mycoides_strain_BPN36_3,Bacillus_thuringiensis_serovar_berliner_ATCC_10792,59.50,[55.9 - 63.1%],0.2429,40.23,38.50,[36 - 41%],0.1047,1.83,54.80,[51.7 - 57.9%],0.3222,9.05,0.75
+Bacillus_mycoides_strain_BPN36_3,Bacillus_weihenstephanensis_strain_WSBC_10204,79.50,[75.5 - 82.9%],0.1350,90.48,78.90,[76 - 81.6%],0.0246,89.73,82.30,[79 - 85.2%],0.1563,97.07,0.33

@@ -1,0 +1,111 @@
+Run ID: bacillus_cereus_analysis_CG_full_name_2
+Genomes produced: 18
+Alignment mode: codon
+Filtered by: 50%
+
+Genomes included in the analysis
+uid	label	acc	taxon_name	strain_name	type	taxonomy	UBCG
+5683902625755273839	Bacillus mycoides str. BPN36-3 (CP035997) chromosome, complete genome	null	null	null	null	null	85
+1642100288631828073	Bacillus anthracis str. 'Ames Ancestor' (AE017334) chromosome, complete genome	null	null	null	null	null	86
+3501311917062867931	Bacillus paramobilis str. N24509 (CP155623) chromosome, complete genome	null	null	null	null	null	86
+5688096949315893962	Bacillus manliponensis str. jeju3-1 (CP165965) chromosome, complete genome	null	null	null	null	null	84
+2021287727498392372	Bacillus tropicus str. T36S-23 (CP119875) chromosome, complete genome	null	null	null	null	null	86
+4642390500006720657	Bacillus paranthracis str. Bt C4 (CP101135) chromosome, complete genome	null	null	null	null	null	87
+4712032720312797401	Bacillus pseudomycoides str. DSM 12442 (CM000745) chromosome, complete genome	null	null	null	null	null	85
+6159950291367012204	Bacillus cereus str. FORC_047 (CP017060) chromosome, complete genome	null	null	null	null	null	85
+1991402131865607450	Bacillus bombysepticus str. F12 (CP085406) chromosome, complete genome	null	null	null	null	null	85
+599563345404067254	Bacillus paramycoides str. JYZ-SD5 (CP152427) chromosome, complete genome	null	null	null	null	null	86
+8766681829785932036	Bacillus luti str. FJ (CP040336) chromosome, complete genome	null	null	null	null	null	86
+1088537352168317642	Bacillus cytotoxicus str. NVH 391-98 (CP000764) chromosome, complete genome	null	null	null	null	null	84
+884417432417183193	Bacillus toyonensis str. P18 (CP064875) chromosome, complete genome	null	null	null	null	null	84
+888220330743585233	Bacillus pacificus str. anQ-h4 (CP086328) chromosome, complete genome	null	null	null	null	null	86
+5999130714144350767	Bacillus thuringiensis str. ATCC 10792 (CM000753) chromosome, complete genome	null	null	null	null	null	85
+2477610697663265481	Bacillus wiedmannii str. SR52 (CP032365) chromosome, complete genome	null	null	null	null	null	85
+2188672243112845763	Bacillus albus str. SXL388 (CP128152) chromosome, complete genome	null	null	null	null	null	86
+1323610911152004631	Bacillus nitratireducens str. BM02 (CP047366) chromosome, complete genome	null	null	null	null	null	86
+//
+
+Length of the concatenated alignment: 69003
+
+Length of gene alignments
+rpmC: 201
+recA: 1032
+leuS: 2409
+nusA: 1107
+rpmA: 291
+nusG: 534
+fmt: 945
+engA: 1311
+dnaX: 1689
+rpmI: 201
+ksgA: 882
+rplS: 345
+rplR: 363
+rplU: 309
+rplT: 357
+rplO: 441
+rplN: 369
+rplQ: 363
+rplP: 435
+smpB: 576
+rplW: 291
+secY: 1302
+rplV: 342
+rplX: 312
+cgtA: 1287
+rplC: 633
+rplB: 831
+rplE: 540
+rplD: 624
+ftsY: 990
+secA: 2511
+rplA: 693
+frr: 558
+rplK: 426
+rplJ: 501
+prfA: 1068
+ffh: 1350
+rplM: 438
+tilS: 1431
+rplL: 363
+rplF: 540
+rplI: 447
+infB: 2073
+hisS: 1479
+pheS: 1035
+infC: 501
+pheT: 2421
+lepA: 1827
+ruvB: 1002
+dnaG: 1803
+ileS: 2889
+rpsJ: 309
+rpsI: 393
+rpsL: 423
+trmD: 738
+rpsF: 291
+rpoB: 3534
+gmk: 618
+rpsE: 501
+rpoA: 945
+rpsH: 399
+tsf: 888
+serS: 1275
+rpsG: 471
+rpsR: 234
+rsmH: 933
+rpsQ: 264
+rpsT: 258
+rpsS: 279
+rpsM: 366
+rpsP: 273
+rpsO: 270
+ychF: 1101
+alaS: 2643
+era: 909
+rpsB: 702
+rpsD: 603
+rpsC: 660
+truB: 924
+ybeY: 471
+tsaD: 1017

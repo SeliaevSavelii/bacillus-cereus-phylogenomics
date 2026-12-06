@@ -1,0 +1,14 @@
+#ANIb results
+
+
+#ANIm results
+
+
+#Tetra results
+	Bacillus_cereus_ATCC_14579.fasta	Bacillus_mycoides_strain_BPN36_3.fasta	Bacillus_pacificus_strain_anQ-h4.fasta	Bacillus_paranthracis_strain_Bt_C4.fasta	Bacillus_thuringiensis_serovar_berliner_ATCC_10792.fasta	Bacillus_weihenstephanensis_strain_WSBC_10204.fasta	
+Bacillus_cereus_ATCC_14579.fasta	*	0.99891	0.99874	0.99884	0.9988	0.9985	
+Bacillus_mycoides_strain_BPN36_3.fasta	0.99891	*	0.99833	0.99811	0.99793	0.9993	
+Bacillus_pacificus_strain_anQ-h4.fasta	0.99874	0.99833	*	0.99938	0.99757	0.99773	
+Bacillus_paranthracis_strain_Bt_C4.fasta	0.99884	0.99811	0.99938	*	0.99733	0.99724	
+Bacillus_thuringiensis_serovar_berliner_ATCC_10792.fasta	0.9988	0.99793	0.99757	0.99733	*	0.9985	
+Bacillus_weihenstephanensis_strain_WSBC_10204.fasta	0.9985	0.9993	0.99773	0.99724	0.9985	*	

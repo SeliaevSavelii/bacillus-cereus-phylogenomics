@@ -1,0 +1,47 @@
+MIT License
+
+Copyright (c) 2025-2026 Savelii Seliaev
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Scope and Third-Party Exclusions
+
+1. VFDB-derived outputs (Non-Commercial Restriction)
+   The MIT License above does NOT apply to the Virulence Factors Database
+   (VFDB) outputs in:
+     - results/functional_annotation/vfdb_raw/
+     - results/functional_annotation/vfdb_presence.tsv
+   VFDB data are released by their authors under the Creative Commons
+   Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0) for
+   personal and public non-commercial research or academic use. Any reuse of
+   those files must attribute VFDB (http://www.mgc.ac.cn/VFs/) and comply with
+   the CC BY-NC 4.0 terms. See results/functional_annotation/vfdb_raw/ATTRIBUTION.txt.
+
+2. Upstream k-mer notebook
+   notebooks/kmer2vec.ipynb is adapted from the 2022 Tsinghua iGEM software
+   project (https://gitlab.igem.org/2022/software-tools/tsinghua/), documented
+   in docs/kmer_provenance.md.
+
+3. Public genome data
+   Input genome sequences referenced by accession in metadata/cohort_membership.tsv
+   originate from public NCBI repositories and are not redistributed in this
+   repository (except the 24 short 16S rRNA FASTA sequences in
+   results/marker_phylogeny/16S_sequences/).

@@ -1,0 +1,21 @@
+OrthoANI values calculated from the OAT software.  Please cite Lee et al. 2015.
+
+,Bacillus cereus ATCC 14579,Bacillus mycoides strain BPN36_3,Bacillus pacificus strain anQ-h4,Bacillus paranthracis strain Bt C4,Bacillus thuringiensis serovar berliner ATCC 10792,Bacillus weihenstephanensis strain WSBC 10204
+Bacillus cereus ATCC 14579 (OrthoANI),,89.6845,91.6714,91.8985,96.8311,89.5204,
+Bacillus cereus ATCC 14579 (Original ANI),,89.3621,91.4257,91.7173,96.5978,89.1808,
+Bacillus cereus ATCC 14579 (GGDC),,0.10465391607593788,0.08427035300752495,0.08252478170776312,-9999.0,0.10682604843746513,
+Bacillus mycoides strain BPN36_3 (OrthoANI),,,89.6248,89.6346,89.7053,97.7632,
+Bacillus mycoides strain BPN36_3 (Original ANI),,,89.2492,89.3148,89.3522,97.5818,
+Bacillus mycoides strain BPN36_3 (GGDC),,,0.10408360623497637,0.10466538430902195,0.10467751167901906,0.024588957454352967,
+Bacillus pacificus strain anQ-h4 (OrthoANI),,,,96.2059,91.5363,89.5539,
+Bacillus pacificus strain anQ-h4 (Original ANI),,,,95.979,91.2122,89.1452,
+Bacillus pacificus strain anQ-h4 (GGDC),,,,0.040871072769669614,0.08662301925678084,0.10563733989046642,
+Bacillus paranthracis strain Bt C4 (OrthoANI),,,,,91.6438,89.6074,
+Bacillus paranthracis strain Bt C4 (Original ANI),,,,,91.3262,89.1578,
+Bacillus paranthracis strain Bt C4 (GGDC),,,,,0.08568727644630114,0.10576385103650143,
+Bacillus thuringiensis serovar berliner ATCC 10792 (OrthoANI),,,,,,89.5282,
+Bacillus thuringiensis serovar berliner ATCC 10792 (Original ANI),,,,,,89.0515,
+Bacillus thuringiensis serovar berliner ATCC 10792 (GGDC),,,,,,0.10611324155648483,
+Bacillus weihenstephanensis strain WSBC 10204 (OrthoANI),,,,,,,
+Bacillus weihenstephanensis strain WSBC 10204 (Original ANI),,,,,,,
+Bacillus weihenstephanensis strain WSBC 10204 (GGDC),,,,,,,

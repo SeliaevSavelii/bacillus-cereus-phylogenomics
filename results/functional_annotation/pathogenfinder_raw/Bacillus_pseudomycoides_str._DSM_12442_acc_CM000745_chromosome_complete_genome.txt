@@ -1,0 +1,128 @@
+INPUT SEQUENCE INFO:
+Input Name ::	0_16_03_2025_144342_729889_input.fsa.translated
+Sequences ::	 5851
+Total bpp ::	 1548012
+Longest seq ::	 2979
+Shortest seq ::	 30
+Avg seq lenght ::	 264.0
+
+RESULTS:
+Min Identity Threshold ::	92.075
+Z-THRESHOLD ::	3.0
+Prediction Score ::	44.657
+Probability of being human pathogen ::	0.593
+Matches::	36
+Genome Coverage (%) ::	0.62
+Pathogenic Families Matched ::	20
+Non-Pathogenic Families Matched ::	16
+The organisms is predicted as human pathogenic ::	Yes
+
+MATCHED SEQUENCES:
+#input_seq:	CM000745.1_42 # 35839 # 39369 # 1 # ID=1_42;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.357
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	transcription-repair coupling factor	ABK83468	No	94.39
+
+#input_seq:	CM000745.1_4008 # 3897989 # 3899746 # 1 # ID=1_4008;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.412
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	pyruvate kinase	ABK87388	No	98.46
+
+#input_seq:	CM000745.1_538 # 555988 # 556881 # -1 # ID=1_538;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.366
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	possible nitric-oxide reductase	ABK83951	No	95.96
+
+#input_seq:	CM000745.1_3498 # 3429349 # 3430311 # -1 # ID=1_3498;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.349
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	magnesium and cobalt transport protein	ABK86931	No	92.5
+
+#input_seq:	CM000745.1_1161 # 1217704 # 1218501 # -1 # ID=1_1161;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.362
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	possible integral membrane protein, TerC family	ABK84526	No	92.08
+
+#input_seq:	CM000745.1_837 # 879856 # 880770 # 1 # ID=1_837;partial=00;start_type=ATG;rbs_motif=GGxGG;rbs_spacer=5-10bp;gc_cont=0.339
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	aminoglycoside phosphotransferase	ABS21360	Yes	92.11
+
+#input_seq:	CM000745.1_3555 # 3479309 # 3480187 # -1 # ID=1_3555;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.443
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	L-serine ammonia-lyase	ABK86980	No	95.21
+
+#input_seq:	CM000745.1_5768 # 5695022 # 5695273 # -1 # ID=1_5768;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.385
+#matched_seq:	31329	CP001214	Bacillus anthracis str. CDC 684 plasmid pX02, complete sequence.	Bacillales	IS231-related transposase	ACP12019	Yes	93.98
+
+#input_seq:	CM000745.1_2951 # 2911680 # 2912270 # 1 # ID=1_2951;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.389
+#matched_seq:	13623	CP000903	Bacillus weihenstephanensis KBAB4, complete genome.	Bacillales	transposase IS4 family protein	ABY42144	Yes	93.37
+
+#input_seq:	CM000745.1_4272 # 4153735 # 4154415 # 1 # ID=1_4272;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.369
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	membrane protein, MgtC/SapB family	ABK87634	No	93.36
+
+#input_seq:	CM000745.1_1290 # 1332316 # 1332978 # 1 # ID=1_1290;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.353
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	conserved hypothetical protein	ABK84639	No	95.45
+
+#input_seq:	CM000745.1_3753 # 3652562 # 3653191 # 1 # ID=1_3753;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.349
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	metallo-beta-lactamase family protein	ABK87080	No	92.82
+
+#input_seq:	CM000745.1_4421 # 4292761 # 4293375 # 1 # ID=1_4421;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.364
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	DedA family protein	ABK87760	No	94.12
+
+#input_seq:	CM000745.1_4076 # 3966031 # 3966663 # 1 # ID=1_4076;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.357
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	transcriptional regulator, TetR family	ABK87321	No	96.67
+
+#input_seq:	CM000745.1_1252 # 1295947 # 1296459 # 1 # ID=1_1252;partial=00;start_type=GTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.370
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	acetolactate synthase, small subunit	ABK84603	No	95.88
+
+#input_seq:	CM000745.1_1370 # 1405294 # 1405740 # 1 # ID=1_1370;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.376
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	nucleoside diphosphate kinase	ABK84712	No	97.97
+
+#input_seq:	CM000745.1_3755 # 3654464 # 3654754 # -1 # ID=1_3755;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.330
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	transcriptional regulator, ArsR family	AAT33601	Yes	97.92
+
+#input_seq:	CM000745.1_3601 # 3512530 # 3512958 # 1 # ID=1_3601;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.354
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	iron-dependent repressor	ABK87036	No	96.48
+
+#input_seq:	CM000745.1_109 # 93769 # 94203 # -1 # ID=1_109;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.425
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	LSU ribosomal protein L16P	ABK83530	No	99.31
+
+#input_seq:	CM000745.1_5769 # 5695379 # 5695861 # -1 # ID=1_5769;partial=00;start_type=TTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.369
+#matched_seq:	13623	CP000903	Bacillus weihenstephanensis KBAB4, complete genome.	Bacillales	conserved hypothetical protein	ABY44204	Yes	97.5
+
+#input_seq:	CM000745.1_3203 # 3142442 # 3142882 # -1 # ID=1_3203;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.392
+#matched_seq:	17733	CP001186	Bacillus cereus G9842, complete genome.	Bacillales	dipicolinic acid synthetase, B subunit	ACK93240	Yes	93.84
+
+#input_seq:	CM000745.1_4138 # 4025882 # 4026187 # -1 # ID=1_4138;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	rhodanese-like domain protein	ABK87508	No	96.04
+
+#input_seq:	CM000745.1_2513 # 2501026 # 2501271 # 1 # ID=1_2513;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.370
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT55109	Yes	96.3
+
+#input_seq:	CM000745.1_3611 # 3519108 # 3519389 # 1 # ID=1_3611;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.394
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT33536	Yes	95.7
+
+#input_seq:	CM000745.1_4243 # 4129628 # 4129855 # 1 # ID=1_4243;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.338
+#matched_seq:	12468	CP000001	Bacillus cereus E33L, complete genome.	Bacillales	ferrous iron transport protein A	AAU15710	Yes	94.67
+
+#input_seq:	CM000745.1_5641 # 5565066 # 5565326 # -1 # ID=1_5641;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.352
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	hypothetical protein	ABS21891	Yes	96.51
+
+#input_seq:	CM000745.1_5308 # 5224165 # 5224398 # 1 # ID=1_5308;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.325
+#matched_seq:	12468	CP000001	Bacillus cereus E33L, complete genome.	Bacillales	hypothetical protein	AAU17382	Yes	93.51
+
+#input_seq:	CM000745.1_3576 # 3494904 # 3495131 # 1 # ID=1_3576;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.355
+#matched_seq:	13624	CP000764	Bacillus cereus subsp. cytotoxis NVH 391-98, complete genome.	Bacillales	conserved hypothetical protein	ABS23150	Yes	97.33
+
+#input_seq:	CM000745.1_991 # 1040698 # 1040871 # -1 # ID=1_991;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.374
+#matched_seq:	17731	CP001176	Bacillus cereus B4264, complete genome.	Bacillales	conserved domain protein	ACK60901	Yes	96.49
+
+#input_seq:	CM000745.1_940 # 987331 # 987459 # -1 # ID=1_940;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.395
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT35293	Yes	100.0
+
+#input_seq:	CM000745.1_3095 # 3046245 # 3046361 # 1 # ID=1_3095;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.265
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT32963	Yes	97.37
+
+#input_seq:	CM000745.1_1230 # 1278403 # 1278549 # -1 # ID=1_1230;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	31307	CP001407	Bacillus cereus 03BB102, complete genome.	Bacillales	conserved hypothetical protein	ACO29603	Yes	97.92
+
+#input_seq:	CM000745.1_2633 # 2611643 # 2611786 # -1 # ID=1_2633;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.326
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35375	Yes	93.62
+
+#input_seq:	CM000745.1_5577 # 5498833 # 5498967 # -1 # ID=1_5577;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=11-12bp;gc_cont=0.385
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT34620	Yes	93.18
+
+#input_seq:	CM000745.1_4146 # 4033418 # 4033522 # -1 # ID=1_4146;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.324
+#matched_seq:	31307	CP001407	Bacillus cereus 03BB102, complete genome.	Bacillales	hypothetical protein	ACO31224	Yes	100.0
+
+#input_seq:	CM000745.1_3565 # 3487814 # 3487906 # 1 # ID=1_3565;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.301
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33489	Yes	93.33
+

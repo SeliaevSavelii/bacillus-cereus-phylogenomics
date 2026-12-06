@@ -1,0 +1,13 @@
+OrthoANI values calculated from the OAT software.  Please cite Lee et al. 2015.
+
+,Bacillus anthracis str. 'Ames Ancestor' (AE017334),Bacillus bombysepticus str. F12 (CP085406),Bacillus cereus str. FORC_047 (CP017060),Bacillus cytotoxicus str. NVH 391-98 (CP000764),Bacillus mycoides str. BPN36-3 (CP035997),Bacillus pacificus str. anQ-h4 (CP086328),Bacillus paranthracis str. Bt C4 (CP101135),Bacillus pseudomycoides str. DSM 12442 (CM000745),Bacillus thuringiensis str. ATCC 10792 (CM000753),Bacillus weihenstephanensis str. WSBC 10204 (CP009746)
+Bacillus anthracis str. 'Ames Ancestor' (AE017334) (OrthoANI),,91.7366,91.5401,81.2706,89.5097,94.5032,95.2329,82.3101,91.4529,89.5032,
+Bacillus bombysepticus str. F12 (CP085406) (OrthoANI),,,96.5293,81.5134,89.5904,91.7028,91.849,82.2466,96.4315,89.5288,
+Bacillus cereus str. FORC_047 (CP017060) (OrthoANI),,,,81.4096,89.7272,91.5701,91.6481,82.3061,98.3489,89.6116,
+Bacillus cytotoxicus str. NVH 391-98 (CP000764) (OrthoANI),,,,,81.7108,81.5434,81.499,83.1089,81.1459,81.5604,
+Bacillus mycoides str. BPN36-3 (CP035997) (OrthoANI),,,,,,89.6248,89.6346,82.7965,89.7053,97.7632,
+Bacillus pacificus str. anQ-h4 (CP086328) (OrthoANI),,,,,,,96.2059,82.1867,91.5363,89.5539,
+Bacillus paranthracis str. Bt C4 (CP101135) (OrthoANI),,,,,,,,82.2496,91.6438,89.6074,
+Bacillus pseudomycoides str. DSM 12442 (CM000745) (OrthoANI),,,,,,,,,82.3309,83.015,
+Bacillus thuringiensis str. ATCC 10792 (CM000753) (OrthoANI),,,,,,,,,,89.5282,
+Bacillus weihenstephanensis str. WSBC 10204 (CP009746) (OrthoANI),,,,,,,,,,,

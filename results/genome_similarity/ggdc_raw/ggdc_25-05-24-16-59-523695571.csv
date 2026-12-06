@@ -1,0 +1,8 @@
+,,Formula 1,,,,Formula 2,,,,Formula 3,,,,G+C difference
+Query genome,Reference genome,DDH,Model C.I.,Distance,Prob. DDH >= 70%,DDH,Model C.I.,Distance,Prob. DDH >= 70%,DDH,Model C.I.,Distance,Prob. DDH >= 70%,
+Bacillus_cereus_ATCC_14579,Bacillus_cereus_ATCC_14579,100.00,[100 - NaN%],0.0000,99.62,100.00,[100 - NaN%],0.0000,98.3,100.00,[100 - NaN%],0.0000,99.99,0.00
+Bacillus_cereus_ATCC_14579,Bacillus_mycoides_strain_BPN36_3,66.60,[62.8 - 70.3%],0.2017,64.94,38.50,[36 - 41%],0.1047,1.83,60.30,[57.1 - 63.5%],0.2853,26.61,0.31
+Bacillus_cereus_ATCC_14579,Bacillus_pacificus_strain_anQ-h4,69.20,[65.3 - 72.9%],0.1877,72.28,45.00,[42.5 - 47.6%],0.0843,8.21,65.00,[61.6 - 68.2%],0.2562,50.09,0.27
+Bacillus_cereus_ATCC_14579,Bacillus_paranthracis_strain_Bt_C4,72.90,[68.9 - 76.5%],0.1685,80.71,45.60,[43.1 - 48.2%],0.0825,9.27,68.20,[64.8 - 71.4%],0.2371,66.2,0.28
+Bacillus_cereus_ATCC_14579,Bacillus_thuringiensis_serovar_berliner_ATCC_10792,73.70,[69.7 - 77.3%],0.1645,82.19,71.40,[68.4 - 74.3%],0.0342,80.76,75.80,[72.4 - 79%],0.1930,90.16,0.44
+Bacillus_cereus_ATCC_14579,Bacillus_weihenstephanensis_strain_WSBC_10204,63.70,[60 - 67.4%],0.2179,55.44,37.90,[35.4 - 40.4%],0.1068,1.56,57.80,[54.6 - 61%],0.3015,17.06,0.02

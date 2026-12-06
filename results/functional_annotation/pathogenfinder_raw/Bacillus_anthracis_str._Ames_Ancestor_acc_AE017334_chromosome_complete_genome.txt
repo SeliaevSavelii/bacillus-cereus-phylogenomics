@@ -1,0 +1,1970 @@
+INPUT SEQUENCE INFO:
+Input Name ::	6_15_03_2025_184411_202682_input.fsa.translated
+Sequences ::	 5471
+Total bpp ::	 1467927
+Longest seq ::	 5018
+Shortest seq ::	 30
+Avg seq lenght ::	 268.0
+
+RESULTS:
+Min Identity Threshold ::	100.0
+Z-THRESHOLD ::	3.0
+Prediction Score ::	2132.456
+Probability of being human pathogen ::	0.867
+Matches::	650
+Genome Coverage (%) ::	11.88
+Pathogenic Families Matched ::	637
+Non-Pathogenic Families Matched ::	13
+The organisms is predicted as human pathogenic ::	Yes
+
+MATCHED SEQUENCES:
+#input_seq:	AE017334.2_4929 # 4686910 # 4691196 # -1 # ID=1_4929;partial=00;start_type=ATG;rbs_motif=AGxAG;rbs_spacer=5-10bp;gc_cont=0.365
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	cell surface protein, gram positive anchor	AAT57091	Yes	100.0
+
+#input_seq:	AE017334.2_472 # 471875 # 475810 # 1 # ID=1_472;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.373
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative prophage LambdaBa04, tape measure protein	AAT29571	Yes	100.0
+
+#input_seq:	AE017334.2_474 # 476631 # 480209 # 1 # ID=1_474;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.340
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29573	Yes	100.0
+
+#input_seq:	AE017334.2_855 # 877860 # 880760 # 1 # ID=1_855;partial=00;start_type=TTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.353
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	LPXTG-motif cell wall anchor domain protein	ACP12980	Yes	100.0
+
+#input_seq:	AE017334.2_3896 # 3760581 # 3763460 # -1 # ID=1_3896;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.382
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative prophage LambdaBa02, tape measure protein	AAT33200	Yes	100.0
+
+#input_seq:	AE017334.2_3324 # 3199009 # 3201792 # -1 # ID=1_3324;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.351
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	glycosyl transferase, group 2 family protein/polysaccharide deacetylase family protein	AAT55536	Yes	100.0
+
+#input_seq:	AE017334.2_5254 # 5001282 # 5003972 # -1 # ID=1_5254;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.316
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT57410	Yes	100.0
+
+#input_seq:	AE017334.2_3594 # 3464706 # 3467357 # -1 # ID=1_3594;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.351
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	prophage LambdaBa01, minor structural protein	AAT55800	Yes	100.0
+
+#input_seq:	AE017334.2_3625 # 3489954 # 3492584 # -1 # ID=1_3625;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.298
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative prophage LambdaBa01, acyltransferase	AAT32913	Yes	100.0
+
+#input_seq:	AE017334.2_5257 # 5006319 # 5008883 # -1 # ID=1_5257;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.313
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT57413	Yes	100.0
+
+#input_seq:	AE017334.2_2832 # 2729316 # 2731865 # -1 # ID=1_2832;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.322
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT55058	Yes	100.0
+
+#input_seq:	AE017334.2_5340 # 5093037 # 5095511 # 1 # ID=1_5340;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.368
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	LPXTG-motif cell wall anchor domain protein	ACP13704	Yes	100.0
+
+#input_seq:	AE017334.2_868 # 896749 # 899193 # 1 # ID=1_868;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=11-12bp;gc_cont=0.352
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	S-layer protein Sap	AAT29996	Yes	100.0
+
+#input_seq:	AE017334.2_3597 # 3468876 # 3471260 # -1 # ID=1_3597;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.375
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative prophage LambdaBa01, membrane protein	AAT32885	Yes	100.0
+
+#input_seq:	AE017334.2_2824 # 2717577 # 2720000 # -1 # ID=1_2824;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.334
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved membrane protein	AAT55050	Yes	100.0
+
+#input_seq:	AE017334.2_979 # 1001413 # 1003716 # 1 # ID=1_979;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.385
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT30114	Yes	100.0
+
+#input_seq:	AE017334.2_2087 # 2030530 # 2032656 # 1 # ID=1_2087;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.353
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	TPR domain protein	AAT54340	Yes	100.0
+
+#input_seq:	AE017334.2_3891 # 3752848 # 3754953 # -1 # ID=1_3891;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=3-4bp;gc_cont=0.360
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	phage-related protein	AAT33195	Yes	100.0
+
+#input_seq:	AE017334.2_3593 # 3462624 # 3464630 # -1 # ID=1_3593;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.368
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT55799	Yes	100.0
+
+#input_seq:	AE017334.2_2086 # 2028454 # 2030454 # 1 # ID=1_2086;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.324
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54339	Yes	100.0
+
+#input_seq:	AE017334.2_3892 # 3754950 # 3756932 # -1 # ID=1_3892;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.347
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	phage minor structural protein	AAT33196	Yes	100.0
+
+#input_seq:	AE017334.2_5017 # 4763916 # 4765799 # -1 # ID=1_5017;partial=00;start_type=ATG;rbs_motif=GGxGG;rbs_spacer=5-10bp;gc_cont=0.339
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	cell wall surface anchor family protein	ACP12883	Yes	100.0
+
+#input_seq:	AE017334.2_5338 # 5087926 # 5089722 # 1 # ID=1_5338;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.323
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	collagen adhesion protein, N-terminus	AAT57494	Yes	100.0
+
+#input_seq:	AE017334.2_4621 # 4406316 # 4408073 # -1 # ID=1_4621;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.404
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	pyruvate kinase	ABK87388	No	100.0
+
+#input_seq:	AE017334.2_2393 # 2326625 # 2328370 # 1 # ID=1_2393;partial=00;start_type=TTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.350
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	penicillin-binding protein	ACP14674	Yes	100.0
+
+#input_seq:	AE017334.2_1081 # 1098829 # 1100556 # 1 # ID=1_1081;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.339
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	methyl-accepting chemotaxis protein	AAT30220	Yes	100.0
+
+#input_seq:	AE017334.2_1624 # 1598047 # 1599750 # 1 # ID=1_1624;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.300
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	TPR/glycosyl transferase domain protein	AAT30812	Yes	100.0
+
+#input_seq:	AE017334.2_4801 # 4563990 # 4565663 # -1 # ID=1_4801;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.318
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT56965	Yes	100.0
+
+#input_seq:	AE017334.2_5063 # 4809530 # 4811194 # -1 # ID=1_5063;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.359
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT57220	Yes	100.0
+
+#input_seq:	AE017334.2_5255 # 5004126 # 5005778 # -1 # ID=1_5255;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.331
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	glycosyl transferase, group 1 family protein	AAT34656	Yes	100.0
+
+#input_seq:	AE017334.2_476 # 480505 # 482139 # 1 # ID=1_476;partial=00;start_type=TTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.362
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	phage minor structural protein	AAT29575	Yes	100.0
+
+#input_seq:	AE017334.2_1280 # 1287846 # 1289474 # 1 # ID=1_1280;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.321
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	internalin, putative	AAT53566	Yes	100.0
+
+#input_seq:	AE017334.2_3400 # 3268695 # 3270314 # -1 # ID=1_3400;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.370
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	FAD-binding monooxygenase, PheA/TfdB family	AAP27322	Yes	100.0
+
+#input_seq:	AE017334.2_1143 # 1161199 # 1162797 # 1 # ID=1_1143;partial=00;start_type=ATG;rbs_motif=AGxAG;rbs_spacer=5-10bp;gc_cont=0.345
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	oligopeptide ABC transporter, oligopeptide-binding protein	AAT53430	Yes	100.0
+
+#input_seq:	AE017334.2_5109 # 4849927 # 4851498 # 1 # ID=1_5109;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.376
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	prophage LambdaBa03, terminase, large subunit, putative	AAT57266	Yes	100.0
+
+#input_seq:	AE017334.2_1787 # 1751906 # 1753465 # 1 # ID=1_1787;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.337
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	oligopeptide ABC transporter, solute binding protein	AAT54048	Yes	100.0
+
+#input_seq:	AE017334.2_2528 # 2453207 # 2454736 # 1 # ID=1_2528;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.310
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	sensor histidine kinase	AAT54767	Yes	100.0
+
+#input_seq:	AE017334.2_3893 # 3756929 # 3758410 # -1 # ID=1_3893;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.376
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT56092	Yes	100.0
+
+#input_seq:	AE017334.2_3035 # 2916430 # 2917893 # 1 # ID=1_3035;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.404
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein; possible metal-dependent hydrolase with TIM-barrel fold, C-terminus	AAT55255	Yes	100.0
+
+#input_seq:	AE017334.2_2098 # 2047573 # 2048979 # 1 # ID=1_2098;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.361
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31308	Yes	100.0
+
+#input_seq:	AE017334.2_1587 # 1569686 # 1571092 # 1 # ID=1_1587;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.352
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	two component signalling adaptor domain	AAT53861	Yes	100.0
+
+#input_seq:	AE017334.2_2102 # 2051480 # 2052874 # 1 # ID=1_2102;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.326
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54355	Yes	100.0
+
+#input_seq:	AE017334.2_3895 # 3759124 # 3760512 # -1 # ID=1_3895;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.384
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT33199	Yes	100.0
+
+#input_seq:	AE017334.2_1604 # 1583421 # 1584803 # 1 # ID=1_1604;partial=00;start_type=ATG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.371
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	secretory protein of YscJ/FliF family (flagellar M-ring protein)	AAT53878	Yes	100.0
+
+#input_seq:	AE017334.2_832 # 853691 # 855040 # -1 # ID=1_832;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.387
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	amino acid permease family protein	AAT29959	Yes	100.0
+
+#input_seq:	AE017334.2_2563 # 2492107 # 2493468 # 1 # ID=1_2563;partial=00;start_type=ATG;rbs_motif=AGGAG/GGAGG;rbs_spacer=11-12bp;gc_cont=0.327
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	chitosanase	AAT31789	Yes	100.0
+
+#input_seq:	AE017334.2_273 # 278301 # 279632 # -1 # ID=1_273;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.342
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	glycosyl transferase, group 1 family protein	AAT52600	Yes	100.0
+
+#input_seq:	AE017334.2_4038 # 3870489 # 3871748 # -1 # ID=1_4038;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.376
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	carbohydrate ABC transporter substrate-binding protein, CUT1 family	ABK86865	No	100.0
+
+#input_seq:	AE017334.2_5111 # 4852458 # 4853768 # 1 # ID=1_5111;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.372
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT34491	Yes	100.0
+
+#input_seq:	AE017334.2_3080 # 2958566 # 2959852 # -1 # ID=1_3080;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.375
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	amino acid permease family protein	AAT32328	Yes	100.0
+
+#input_seq:	AE017334.2_2495 # 2425458 # 2426744 # 1 # ID=1_2495;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.297
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	predicted permease	AAT54739	Yes	100.0
+
+#input_seq:	AE017334.2_2099 # 2048969 # 2050249 # 1 # ID=1_2099;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.333
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	TPR domain protein	AAT31309	Yes	100.0
+
+#input_seq:	AE017334.2_759 # 788342 # 789604 # 1 # ID=1_759;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.384
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	alkaline ceramidase domain protein	AAT29876	Yes	100.0
+
+#input_seq:	AE017334.2_3598 # 3471526 # 3472773 # -1 # ID=1_3598;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.384
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT55804	Yes	100.0
+
+#input_seq:	AE017334.2_837 # 861540 # 862790 # 1 # ID=1_837;partial=00;start_type=ATG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.375
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	ABC transporter	AAT53137	Yes	100.0
+
+#input_seq:	AE017334.2_1913 # 1880208 # 1881446 # 1 # ID=1_1913;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.337
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	ABC transporter, permease	AAT54171	Yes	100.0
+
+#input_seq:	AE017334.2_5391 # 5140770 # 5142002 # 1 # ID=1_5391;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.378
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	voltage-gated chloride channel family protein	AAT34809	Yes	100.0
+
+#input_seq:	AE017334.2_1750 # 1714131 # 1715342 # -1 # ID=1_1750;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.337
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	ABC transporter, solute binding protein	AAT54012	Yes	100.0
+
+#input_seq:	AE017334.2_2480 # 2413664 # 2414869 # 1 # ID=1_2480;partial=00;start_type=TTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.329
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	Mur ligase family, catalytic domain, N-terminal	AAT54725	Yes	100.0
+
+#input_seq:	AE017334.2_2942 # 2832066 # 2832968 # 1 # ID=1_2942;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.391
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	membrane protein, putative	AAT55168	Yes	100.0
+
+#input_seq:	AE017334.2_2751 # 2659340 # 2660524 # -1 # ID=1_2751;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.313
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	peptidase, putative	AAT54985	Yes	100.0
+
+#input_seq:	AE017334.2_785 # 811537 # 812697 # -1 # ID=1_785;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.409
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT29906	Yes	100.0
+
+#input_seq:	AE017334.2_1627 # 1603961 # 1605115 # 1 # ID=1_1627;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.277
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT53897	Yes	100.0
+
+#input_seq:	AE017334.2_3622 # 3487010 # 3488149 # -1 # ID=1_3622;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.332
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT32910	Yes	100.0
+
+#input_seq:	AE017334.2_2220 # 2158982 # 2160115 # 1 # ID=1_2220;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.280
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31439	Yes	100.0
+
+#input_seq:	AE017334.2_1020 # 1039198 # 1040331 # 1 # ID=1_1020;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.386
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT53310	Yes	100.0
+
+#input_seq:	AE017334.2_3947 # 3788665 # 3789795 # 1 # ID=1_3947;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.362
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	prophage LambdaBa02, site-specific recombinase, phage integrase family	AAT33253	Yes	100.0
+
+#input_seq:	AE017334.2_2582 # 2509761 # 2510867 # -1 # ID=1_2582;partial=00;start_type=GTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.315
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	putative esterase	ACP14094	Yes	100.0
+
+#input_seq:	AE017334.2_3942 # 3786040 # 3787137 # -1 # ID=1_3942;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.297
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT33249	Yes	100.0
+
+#input_seq:	AE017334.2_1803 # 1768514 # 1769611 # 1 # ID=1_1803;partial=00;start_type=TTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.359
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT54062	Yes	100.0
+
+#input_seq:	AE017334.2_1786 # 1749941 # 1751029 # -1 # ID=1_1786;partial=00;start_type=ATG;rbs_motif=4Base/6BMM;rbs_spacer=13-15bp;gc_cont=0.427
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT30981	Yes	100.0
+
+#input_seq:	AE017334.2_5191 # 4934120 # 4935202 # 1 # ID=1_5191;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.353
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	spermine/spermidine synthase family protein	AAT34583	Yes	100.0
+
+#input_seq:	AE017334.2_5113 # 4854297 # 4855337 # 1 # ID=1_5113;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.389
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	phage major capsid protein, HK97 family	AAT57270	Yes	100.0
+
+#input_seq:	AE017334.2_2958 # 2845510 # 2846493 # -1 # ID=1_2958;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.311
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	transposase, IS605 family, OrfB	AAT32208	Yes	100.0
+
+#input_seq:	AE017334.2_3288 # 3169087 # 3170160 # -1 # ID=1_3288;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.379
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	BNR repeat domain protein	AAP27214	Yes	100.0
+
+#input_seq:	AE017334.2_2135 # 2080748 # 2081806 # 1 # ID=1_2135;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.321
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	protein ecsB, N-terminal	AAT54388	Yes	100.0
+
+#input_seq:	AE017334.2_168 # 172012 # 172974 # -1 # ID=1_168;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.349
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT52508	Yes	100.0
+
+#input_seq:	AE017334.2_856 # 880818 # 881864 # -1 # ID=1_856;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.374
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	N-acetylmuramoyl-L-alanine amidase, family 2	AAT29984	Yes	100.0
+
+#input_seq:	AE017334.2_3627 # 3493368 # 3494405 # -1 # ID=1_3627;partial=00;start_type=TTG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.361
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32916	Yes	100.0
+
+#input_seq:	AE017334.2_2177 # 2117354 # 2118391 # 1 # ID=1_2177;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.337
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT54430	Yes	100.0
+
+#input_seq:	AE017334.2_4730 # 4500343 # 4501380 # -1 # ID=1_4730;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.382
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	Xaa-His dipeptidase	ACP13587	Yes	100.0
+
+#input_seq:	AE017334.2_2560 # 2489472 # 2490494 # -1 # ID=1_2560;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.335
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	transcriptional regulator GntR family, C-terminal	AAT54798	Yes	100.0
+
+#input_seq:	AE017334.2_5216 # 4961748 # 4962773 # 1 # ID=1_5216;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.398
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	N-acetylmuramoyl-L-alanine amidase, C-terminus	AAT57373	Yes	100.0
+
+#input_seq:	AE017334.2_3181 # 3069780 # 3070796 # -1 # ID=1_3181;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.377
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	S-layer protein, putative	AAT55397	Yes	100.0
+
+#input_seq:	AE017334.2_160 # 162514 # 163515 # 1 # ID=1_160;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.393
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	gluconate kinase, C-terminus	AAT52500	Yes	100.0
+
+#input_seq:	AE017334.2_616 # 638739 # 639632 # -1 # ID=1_616;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.353
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	possible nitric-oxide reductase	ABK83951	No	100.0
+
+#input_seq:	AE017334.2_2840 # 2737290 # 2738288 # -1 # ID=1_2840;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.314
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32086	Yes	100.0
+
+#input_seq:	AE017334.2_462 # 466438 # 467436 # 1 # ID=1_462;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.355
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein, phage-like	AAT52775	Yes	100.0
+
+#input_seq:	AE017334.2_3618 # 3484566 # 3485549 # -1 # ID=1_3618;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.315
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT32906	Yes	100.0
+
+#input_seq:	AE017334.2_5114 # 4855424 # 4856404 # 1 # ID=1_5114;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.335
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT34494	Yes	100.0
+
+#input_seq:	AE017334.2_4112 # 3933441 # 3934403 # -1 # ID=1_4112;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.325
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	magnesium and cobalt transport protein	ABK86931	No	100.0
+
+#input_seq:	AE017334.2_5397 # 5145660 # 5146634 # -1 # ID=1_5397;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.330
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	cGMP-specific and -stimulated phosphodiesterase/adenylate cyclase	AAT57553	Yes	100.0
+
+#input_seq:	AE017334.2_3889 # 3751424 # 3752392 # -1 # ID=1_3889;partial=00;start_type=GTG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.331
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	prophage LambdaBa02, site-specific recombinase, phage integrase family	ACP17006	Yes	100.0
+
+#input_seq:	AE017334.2_3575 # 3451228 # 3452190 # 1 # ID=1_3575;partial=00;start_type=TTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.336
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	2',3'-cyclic-nucleotide 2'-phosphodiesterase, N-terminus	AAT55782	Yes	100.0
+
+#input_seq:	AE017334.2_265 # 271709 # 272662 # -1 # ID=1_265;partial=00;start_type=TTG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.354
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT29357	Yes	100.0
+
+#input_seq:	AE017334.2_1419 # 1409556 # 1410470 # 1 # ID=1_1419;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.370
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	superoxide dismutase	ABK84668	No	100.0
+
+#input_seq:	AE017334.2_5280 # 5030977 # 5031930 # -1 # ID=1_5280;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.447
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative NADH dehydrogenase (ubiquinone), C subunit	AAT34683	Yes	100.0
+
+#input_seq:	AE017334.2_3928 # 3780668 # 3781612 # -1 # ID=1_3928;partial=00;start_type=GTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.348
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	prophage LambdaBa02, RNA polymerase sigma-F factor, putative	AAT56124	Yes	100.0
+
+#input_seq:	AE017334.2_1745 # 1709212 # 1710153 # 1 # ID=1_1745;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.414
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	metabolite transport protein, C-terminus	AAT54007	Yes	100.0
+
+#input_seq:	AE017334.2_1407 # 1395570 # 1396475 # -1 # ID=1_1407;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.364
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT53686	Yes	100.0
+
+#input_seq:	AE017334.2_5202 # 4945490 # 4946422 # -1 # ID=1_5202;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.322
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	transposase, IS605 family, OrfB	AAT57360	Yes	100.0
+
+#input_seq:	AE017334.2_1163 # 1178649 # 1179572 # -1 # ID=1_1163;partial=00;start_type=TTG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.356
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	division protein	AAT53449	Yes	100.0
+
+#input_seq:	AE017334.2_1780 # 1743733 # 1744656 # 1 # ID=1_1780;partial=00;start_type=ATG;rbs_motif=GGxGG;rbs_spacer=5-10bp;gc_cont=0.370
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	alpha/beta hydrolase family protein	AAP25763	Yes	100.0
+
+#input_seq:	AE017334.2_3149 # 3030873 # 3031793 # 1 # ID=1_3149;partial=00;start_type=GTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.364
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	CAAX amino terminal protease family protein	AAT32404	Yes	100.0
+
+#input_seq:	AE017334.2_2833 # 2731909 # 2732826 # -1 # ID=1_2833;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.361
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT55059	Yes	100.0
+
+#input_seq:	AE017334.2_1807 # 1773442 # 1774359 # 1 # ID=1_1807;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.342
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	enterotoxin C	ACP14719	Yes	100.0
+
+#input_seq:	AE017334.2_2889 # 2781999 # 2782880 # 1 # ID=1_2889;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.336
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55115	Yes	100.0
+
+#input_seq:	AE017334.2_5415 # 5166633 # 5167544 # 1 # ID=1_5415;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.329
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	putative membrane protein	AAP29313	Yes	100.0
+
+#input_seq:	AE017334.2_3595 # 3467354 # 3468262 # -1 # ID=1_3595;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.381
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	phage-related protein, C-terminus	AAT55801	Yes	100.0
+
+#input_seq:	AE017334.2_4165 # 3980182 # 3981060 # -1 # ID=1_4165;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.445
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	L-serine ammonia-lyase	ABK86980	No	100.0
+
+#input_seq:	AE017334.2_4458 # 4247304 # 4248185 # -1 # ID=1_4458;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.338
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	sensor histidine kinase	ACP13415	Yes	100.0
+
+#input_seq:	AE017334.2_3138 # 3019181 # 3020056 # -1 # ID=1_3138;partial=00;start_type=GTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.308
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	DegT/DnrJ/EryC1/StrS aminotransferase family, N-terminus	AAT55356	Yes	100.0
+
+#input_seq:	AE017334.2_2933 # 2823539 # 2824411 # 1 # ID=1_2933;partial=00;start_type=GTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.286
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32181	Yes	100.0
+
+#input_seq:	AE017334.2_433 # 454032 # 454904 # 1 # ID=1_433;partial=00;start_type=TTG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.356
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	prophage LambdaBa04, DnaD replication protein, putative	AAT52755	Yes	100.0
+
+#input_seq:	AE017334.2_1216 # 1230594 # 1231463 # 1 # ID=1_1216;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.348
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT30368	Yes	100.0
+
+#input_seq:	AE017334.2_5115 # 4856472 # 4857338 # -1 # ID=1_5115;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.332
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT34496	Yes	100.0
+
+#input_seq:	AE017334.2_1611 # 1588774 # 1589634 # 1 # ID=1_1611;partial=00;start_type=TTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.343
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT53884	Yes	100.0
+
+#input_seq:	AE017334.2_1866 # 1835713 # 1836570 # 1 # ID=1_1866;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.360
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	D-alanyl-D-alanine carboxypeptidase family protein	AAT31069	Yes	100.0
+
+#input_seq:	AE017334.2_2898 # 2791941 # 2792798 # -1 # ID=1_2898;partial=00;start_type=TTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.303
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	BNR repeat domain protein	AAT55123	Yes	100.0
+
+#input_seq:	AE017334.2_3101 # 2983572 # 2984429 # -1 # ID=1_3101;partial=00;start_type=GTG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.368
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	penicillin-binding protein, N-terminus	AAT55318	Yes	100.0
+
+#input_seq:	AE017334.2_1643 # 1616356 # 1617201 # 1 # ID=1_1643;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.365
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	flagellar biosynthetic protein FlhF, putative	AAT53913	Yes	100.0
+
+#input_seq:	AE017334.2_4919 # 4676349 # 4677185 # 1 # ID=1_4919;partial=00;start_type=GTG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.307
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT34279	Yes	100.0
+
+#input_seq:	AE017334.2_3636 # 3499514 # 3500296 # -1 # ID=1_3636;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.354
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT32927	Yes	100.0
+
+#input_seq:	AE017334.2_3617 # 3483675 # 3484451 # -1 # ID=1_3617;partial=00;start_type=ATG;rbs_motif=AGxAG;rbs_spacer=3-4bp;gc_cont=0.333
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32905	Yes	100.0
+
+#input_seq:	AE017334.2_1025 # 1042919 # 1043743 # 1 # ID=1_1025;partial=00;start_type=TTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.326
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative lipoprotein	AAT30161	Yes	100.0
+
+#input_seq:	AE017334.2_3912 # 3772762 # 3773583 # -1 # ID=1_3912;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.324
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT33218	Yes	100.0
+
+#input_seq:	AE017334.2_5064 # 4811506 # 4812318 # -1 # ID=1_5064;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.357
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT34440	Yes	100.0
+
+#input_seq:	AE017334.2_473 # 475807 # 476616 # 1 # ID=1_473;partial=00;start_type=GTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=11-12bp;gc_cont=0.346
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT29572	Yes	100.0
+
+#input_seq:	AE017334.2_5097 # 4843820 # 4844629 # -1 # ID=1_5097;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.351
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	prophage LambdaBa03, HNH endonuclease family protein	AAT34477	Yes	100.0
+
+#input_seq:	AE017334.2_391 # 415915 # 416688 # -1 # ID=1_391;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.478
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	LPXTG-motif cell wall anchor domain protein	AAT52714	Yes	100.0
+
+#input_seq:	AE017334.2_2686 # 2599160 # 2599963 # -1 # ID=1_2686;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.373
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT31917	Yes	100.0
+
+#input_seq:	AE017334.2_2000 # 1955663 # 1956466 # 1 # ID=1_2000;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.353
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	serine/threonine protein phosphatase, C-terminus	AAT54255	Yes	100.0
+
+#input_seq:	AE017334.2_3039 # 2920292 # 2921092 # -1 # ID=1_3039;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.317
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	magnesium and cobalt transport protein	AAT55257	Yes	100.0
+
+#input_seq:	AE017334.2_3688 # 3538784 # 3539581 # -1 # ID=1_3688;partial=00;start_type=GTG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.340
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	periplasmic binding protein (iron-binding protein)	AAT55887	Yes	100.0
+
+#input_seq:	AE017334.2_5055 # 4798779 # 4799576 # 1 # ID=1_5055;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.337
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein, possible C-terminus	AAT57212	Yes	100.0
+
+#input_seq:	AE017334.2_2409 # 2343359 # 2344153 # 1 # ID=1_2409;partial=00;start_type=ATG;rbs_motif=4Base/6BMM;rbs_spacer=13-15bp;gc_cont=0.353
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	5'-nucleotidase, catalytic domain	AAT54654	Yes	100.0
+
+#input_seq:	AE017334.2_1060 # 1082933 # 1083685 # 1 # ID=1_1060;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.385
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	wall-associated domain protein	ACP14061	Yes	100.0
+
+#input_seq:	AE017334.2_3371 # 3239588 # 3240367 # -1 # ID=1_3371;partial=00;start_type=ATG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.358
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	iron compound ABC transporter, iron compound-binding protein, putative	AAT55583	Yes	100.0
+
+#input_seq:	AE017334.2_2107 # 2056761 # 2057534 # 1 # ID=1_2107;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.329
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	transposase, IS110 family, OrfA	AAT31319	Yes	100.0
+
+#input_seq:	AE017334.2_3631 # 3496124 # 3496882 # -1 # ID=1_3631;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.408
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	prophage LambdaBa01, thymidylate synthase-complementing protein	AAT55835	Yes	100.0
+
+#input_seq:	AE017334.2_1583 # 1566977 # 1567741 # 1 # ID=1_1583;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.346
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative chemotaxis protein MotA	AAT30768	Yes	100.0
+
+#input_seq:	AE017334.2_1304 # 1305986 # 1306747 # 1 # ID=1_1304;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.315
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	group I intron GIY-YIG endonuclease	AAT53588	Yes	100.0
+
+#input_seq:	AE017334.2_3637 # 3500280 # 3501038 # -1 # ID=1_3637;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.348
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT32928	Yes	100.0
+
+#input_seq:	AE017334.2_4521 # 4309151 # 4309906 # 1 # ID=1_4521;partial=00;start_type=GTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.320
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	membrane protein, putative	AAT56695	Yes	100.0
+
+#input_seq:	AE017334.2_429 # 452530 # 453261 # 1 # ID=1_429;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.346
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT52751	Yes	100.0
+
+#input_seq:	AE017334.2_3744 # 3600517 # 3601266 # -1 # ID=1_3744;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.388
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	branched-chain amino acid transport system, permease, N-terminus	AAT55942	Yes	100.0
+
+#input_seq:	AE017334.2_5062 # 4808824 # 4809573 # -1 # ID=1_5062;partial=00;start_type=TTG;rbs_motif=GGxGG;rbs_spacer=3-4bp;gc_cont=0.339
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT57219	Yes	100.0
+
+#input_seq:	AE017334.2_4162 # 3978175 # 3978918 # -1 # ID=1_4162;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.349
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	stage V sporulation protein AE	AAT56344	Yes	100.0
+
+#input_seq:	AE017334.2_5106 # 4847911 # 4848648 # 1 # ID=1_5106;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.313
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	prophage LambdaBa03, transcriptional regulator domain protein	AAT34486	Yes	100.0
+
+#input_seq:	AE017334.2_3645 # 3503564 # 3504292 # -1 # ID=1_3645;partial=00;start_type=GTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.332
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT55848	Yes	100.0
+
+#input_seq:	AE017334.2_2420 # 2353108 # 2353830 # 1 # ID=1_2420;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.333
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hemolysin II, C-terminal	AAT54665	Yes	100.0
+
+#input_seq:	AE017334.2_2585 # 2511971 # 2512693 # -1 # ID=1_2585;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.308
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	uncharacterized protein family UPF0028	AAT54823	Yes	100.0
+
+#input_seq:	AE017334.2_3934 # 3783401 # 3784117 # -1 # ID=1_3934;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.353
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	prophage LambdaBa02, DNA replication protein	AAT33240	Yes	100.0
+
+#input_seq:	AE017334.2_1694 # 1658942 # 1659658 # 1 # ID=1_1694;partial=00;start_type=TTG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.349
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	Na+ driven multidrug antiporter, N-terminus	AAT53958	Yes	100.0
+
+#input_seq:	AE017334.2_2783 # 2685362 # 2686078 # -1 # ID=1_2783;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.305
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	ABC transporter, ATP-binding protein, putative	AAT55016	Yes	100.0
+
+#input_seq:	AE017334.2_3887 # 3750290 # 3750994 # -1 # ID=1_3887;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.401
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	prophage LambdaBa02, N-acetylmuramoyl-L-alanine amidase, family 2	AAT33191	Yes	100.0
+
+#input_seq:	AE017334.2_3302 # 3181520 # 3182224 # -1 # ID=1_3302;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.384
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	oxidoreductase, C-terminus	AAT55513	Yes	100.0
+
+#input_seq:	AE017334.2_790 # 817257 # 817958 # 1 # ID=1_790;partial=00;start_type=GTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.309
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative ABC transporter, permease protein	ACN55048	Yes	100.0
+
+#input_seq:	AE017334.2_2110 # 2058548 # 2059246 # 1 # ID=1_2110;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.299
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31322	Yes	100.0
+
+#input_seq:	AE017334.2_857 # 881861 # 882556 # -1 # ID=1_857;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.333
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT29985	Yes	100.0
+
+#input_seq:	AE017334.2_228 # 224931 # 225611 # -1 # ID=1_228;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.339
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	haloacid dehalogenase-like hydrolase	AAT52559	Yes	100.0
+
+#input_seq:	AE017334.2_1625 # 1602226 # 1602903 # 1 # ID=1_1625;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.357
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT53895	Yes	100.0
+
+#input_seq:	AE017334.2_2989 # 2874399 # 2875082 # -1 # ID=1_2989;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.322
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	amino acid permease	AAT55215	Yes	100.0
+
+#input_seq:	AE017334.2_1796 # 1760651 # 1761331 # 1 # ID=1_1796;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.327
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	sensor histidine kinase, C-terminus	AAT54056	Yes	100.0
+
+#input_seq:	AE017334.2_498 # 500085 # 500762 # 1 # ID=1_498;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.358
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	UDP-N-acetyl-D-mannosamine 6-dehydrogenase, C-terminus	AAT52809	Yes	100.0
+
+#input_seq:	AE017334.2_3404 # 3274054 # 3274728 # 1 # ID=1_3404;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.296
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein, N-terminus	AAT55616	Yes	100.0
+
+#input_seq:	AE017334.2_3639 # 3501321 # 3501992 # -1 # ID=1_3639;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.360
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT32930	Yes	100.0
+
+#input_seq:	AE017334.2_2431 # 2366297 # 2366965 # 1 # ID=1_2431;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.360
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	ABC transporter, ATP-binding protein	AAT31655	Yes	100.0
+
+#input_seq:	AE017334.2_3788 # 3650856 # 3651521 # -1 # ID=1_3788;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.318
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	nucleotide-binding SMF protein	AAT55987	Yes	100.0
+
+#input_seq:	AE017334.2_4443 # 4230535 # 4231194 # -1 # ID=1_4443;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.353
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	integral membrane protein DUF6	AAT56618	Yes	100.0
+
+#input_seq:	AE017334.2_3333 # 3209362 # 3210021 # 1 # ID=1_3333;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.364
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	transcriptional regulator, DeoR family	AAT55545	Yes	100.0
+
+#input_seq:	AE017334.2_1804 # 1769684 # 1770340 # 1 # ID=1_1804;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.335
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT54063	Yes	100.0
+
+#input_seq:	AE017334.2_3389 # 3257224 # 3257877 # 1 # ID=1_3389;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.332
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	acetyltransf2, N-acetyltransferase	AAT55600	Yes	100.0
+
+#input_seq:	AE017334.2_3292 # 3173737 # 3174213 # -1 # ID=1_3292;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.335
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT55504	Yes	100.0
+
+#input_seq:	AE017334.2_5364 # 5118037 # 5118687 # -1 # ID=1_5364;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.427
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	ABC transporter permease, C-terminal	AAT57520	Yes	100.0
+
+#input_seq:	AE017334.2_2496 # 2426741 # 2427388 # 1 # ID=1_2496;partial=00;start_type=GTG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.306
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54740	Yes	100.0
+
+#input_seq:	AE017334.2_3129 # 3011418 # 3012059 # -1 # ID=1_3129;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.368
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32384	Yes	100.0
+
+#input_seq:	AE017334.2_1914 # 1881443 # 1882084 # 1 # ID=1_1914;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.322
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	ABC transporter, permease	ACP13924	Yes	100.0
+
+#input_seq:	AE017334.2_421 # 445295 # 445936 # 1 # ID=1_421;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.350
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	DNA-3-methyladenine glycosylase II, C-terminus	AAT52744	Yes	100.0
+
+#input_seq:	AE017334.2_2175 # 2116042 # 2116683 # 1 # ID=1_2175;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.386
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54428	Yes	100.0
+
+#input_seq:	AE017334.2_5332 # 5081427 # 5082068 # -1 # ID=1_5332;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.318
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	transcriptional regulator, PlcR	AAT57488	Yes	100.0
+
+#input_seq:	AE017334.2_3012 # 2894362 # 2895000 # -1 # ID=1_3012;partial=00;start_type=GTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.362
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	spore germination protein BC, N-terminus	AAT55235	Yes	100.0
+
+#input_seq:	AE017334.2_3620 # 3486055 # 3486690 # 1 # ID=1_3620;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.324
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT32908	Yes	100.0
+
+#input_seq:	AE017334.2_3560 # 3434598 # 3435233 # -1 # ID=1_3560;partial=00;start_type=GTG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.358
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT55768	Yes	100.0
+
+#input_seq:	AE017334.2_171 # 173893 # 174528 # 1 # ID=1_171;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.382
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	3-oxoacyl-[acyl-carrier protein] reductase	AAT52510	Yes	100.0
+
+#input_seq:	AE017334.2_2779 # 2683211 # 2683840 # -1 # ID=1_2779;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.265
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	CAAX amino terminal protease family protein	AAT32019	Yes	100.0
+
+#input_seq:	AE017334.2_3387 # 3254743 # 3255372 # 1 # ID=1_3387;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.400
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32658	Yes	100.0
+
+#input_seq:	AE017334.2_3634 # 3498700 # 3499329 # -1 # ID=1_3634;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.338
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32925	Yes	100.0
+
+#input_seq:	AE017334.2_5098 # 4844804 # 4845433 # -1 # ID=1_5098;partial=00;start_type=TTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.360
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT34478	Yes	100.0
+
+#input_seq:	AE017334.2_1270 # 1280440 # 1281066 # 1 # ID=1_1270;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.378
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	ABC transporter	AAT53557	Yes	100.0
+
+#input_seq:	AE017334.2_1586 # 1569090 # 1569716 # 1 # ID=1_1586;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.337
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	histidine kinase, N-terminal domain	AAT53860	Yes	100.0
+
+#input_seq:	AE017334.2_1870 # 1840699 # 1841325 # 1 # ID=1_1870;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.325
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	ABC transporter, ATP-binding protein, N-terminus	AAT54129	Yes	100.0
+
+#input_seq:	AE017334.2_3483 # 3359031 # 3359633 # -1 # ID=1_3483;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.345
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55694	Yes	100.0
+
+#input_seq:	AE017334.2_1596 # 1578982 # 1579605 # 1 # ID=1_1596;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.362
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	flagellin, N-terminus	AAT53870	Yes	100.0
+
+#input_seq:	AE017334.2_1159 # 1176070 # 1176687 # -1 # ID=1_1159;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.392
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT53445	Yes	100.0
+
+#input_seq:	AE017334.2_3894 # 3758447 # 3759058 # -1 # ID=1_3894;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.358
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33198	Yes	100.0
+
+#input_seq:	AE017334.2_4968 # 4722369 # 4722803 # -1 # ID=1_4968;partial=00;start_type=ATG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.340
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT34333	Yes	100.0
+
+#input_seq:	AE017334.2_1633 # 1609198 # 1609800 # 1 # ID=1_1633;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.395
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	flagellar motor switch protein	AAT53903	Yes	100.0
+
+#input_seq:	AE017334.2_3017 # 2899141 # 2899743 # -1 # ID=1_3017;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.337
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	two-component sensor histidine kinase, C-terminus	AAT55239	Yes	100.0
+
+#input_seq:	AE017334.2_977 # 998877 # 999476 # 1 # ID=1_977;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.407
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT30112	Yes	100.0
+
+#input_seq:	AE017334.2_3098 # 2981676 # 2982275 # -1 # ID=1_3098;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.398
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55315	Yes	100.0
+
+#input_seq:	AE017334.2_3879 # 3746085 # 3746681 # 1 # ID=1_3879;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.298
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative prophage LambdaBa02, lipoprotein	AAT33183	Yes	100.0
+
+#input_seq:	AE017334.2_3078 # 2957987 # 2958277 # -1 # ID=1_3078;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.340
+#matched_seq:	12468	CP000001	Bacillus cereus E33L, complete genome.	Bacillales	methylphosphotriester-DNA alkyltransferase	AAU17347	Yes	100.0
+
+#input_seq:	AE017334.2_1438 # 1427948 # 1428541 # 1 # ID=1_1438;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=11-12bp;gc_cont=0.313
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	DNA repair exonuclease; phosphoesterase, N-terminus	AAT53717	Yes	100.0
+
+#input_seq:	AE017334.2_2111 # 2059890 # 2060438 # 1 # ID=1_2111;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.330
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31323	Yes	100.0
+
+#input_seq:	AE017334.2_3398 # 3266861 # 3267451 # -1 # ID=1_3398;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.305
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55610	Yes	100.0
+
+#input_seq:	AE017334.2_5108 # 4849434 # 4849934 # 1 # ID=1_5108;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.351
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT57265	Yes	100.0
+
+#input_seq:	AE017334.2_3886 # 3749645 # 3750226 # 1 # ID=1_3886;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.297
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT33190	Yes	100.0
+
+#input_seq:	AE017334.2_3328 # 3205310 # 3205891 # -1 # ID=1_3328;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.314
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	glycosyl transferase, group 2 family protein	AAT55540	Yes	100.0
+
+#input_seq:	AE017334.2_5396 # 5145063 # 5145644 # -1 # ID=1_5396;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.388
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	two-component sensor protein, C-terminus	AAT57552	Yes	100.0
+
+#input_seq:	AE017334.2_2113 # 2061411 # 2061953 # 1 # ID=1_2113;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.304
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54366	Yes	100.0
+
+#input_seq:	AE017334.2_3099 # 2982330 # 2982908 # -1 # ID=1_3099;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.358
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT55316	Yes	100.0
+
+#input_seq:	AE017334.2_470 # 470697 # 471266 # 1 # ID=1_470;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.370
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative prophage LambdaBa04, major tail protein	AAT29568	Yes	100.0
+
+#input_seq:	AE017334.2_2773 # 2677231 # 2677785 # 1 # ID=1_2773;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.294
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32012	Yes	100.0
+
+#input_seq:	AE017334.2_2910 # 2804244 # 2804810 # -1 # ID=1_2910;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.374
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	nitroreductase family protein	AAT32156	Yes	100.0
+
+#input_seq:	AE017334.2_200 # 201956 # 202522 # -1 # ID=1_200;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.346
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	molybdate-binding protein (amino terminus)	AAT52539	Yes	100.0
+
+#input_seq:	AE017334.2_4522 # 4309888 # 4310454 # 1 # ID=1_4522;partial=00;start_type=TTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.300
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	membrane protein, putative	AAT56696	Yes	100.0
+
+#input_seq:	AE017334.2_3624 # 3489370 # 3489933 # -1 # ID=1_3624;partial=00;start_type=GTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.248
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32912	Yes	100.0
+
+#input_seq:	AE017334.2_327 # 345216 # 345770 # 1 # ID=1_327;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.294
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29426	Yes	100.0
+
+#input_seq:	AE017334.2_2512 # 2440982 # 2441536 # 1 # ID=1_2512;partial=00;start_type=GTG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.315
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54752	Yes	100.0
+
+#input_seq:	AE017334.2_2612 # 2530624 # 2531169 # 1 # ID=1_2612;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.386
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54849	Yes	100.0
+
+#input_seq:	AE017334.2_1626 # 1603213 # 1603764 # 1 # ID=1_1626;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.324
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	glycosyl transferase	AAT53896	Yes	100.0
+
+#input_seq:	AE017334.2_3279 # 3158054 # 3158602 # -1 # ID=1_3279;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.330
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	glucose-6-phosphate dehydrogenase domain protein	AAT32544	Yes	100.0
+
+#input_seq:	AE017334.2_2283 # 2227570 # 2228118 # 1 # ID=1_2283;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.368
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	ABC transporter, ATP-binding protein, N-terminal	AAT54535	Yes	100.0
+
+#input_seq:	AE017334.2_3182 # 3071007 # 3071555 # -1 # ID=1_3182;partial=00;start_type=ATG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.379
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55398	Yes	100.0
+
+#input_seq:	AE017334.2_5414 # 5166095 # 5166616 # 1 # ID=1_5414;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.324
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT57570	Yes	100.0
+
+#input_seq:	AE017334.2_825 # 845494 # 846042 # 1 # ID=1_825;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.328
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	NAD(P)H dehydrogenase, quinone family	AAP24841	Yes	100.0
+
+#input_seq:	AE017334.2_1063 # 1084823 # 1085314 # 1 # ID=1_1063;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.362
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT53352	Yes	100.0
+
+#input_seq:	AE017334.2_4728 # 4499326 # 4499871 # -1 # ID=1_4728;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.368
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	putative 2'-5' RNA ligase family protein	AAP28638	Yes	100.0
+
+#input_seq:	AE017334.2_2294 # 2237326 # 2237859 # 1 # ID=1_2294;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.356
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative lipoprotein	AAT31516	Yes	100.0
+
+#input_seq:	AE017334.2_3325 # 3201839 # 3202372 # -1 # ID=1_3325;partial=00;start_type=GTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.300
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55537	Yes	100.0
+
+#input_seq:	AE017334.2_2001 # 1956566 # 1957096 # -1 # ID=1_2001;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.315
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative membrane protein	AAT31206	Yes	100.0
+
+#input_seq:	AE017334.2_3544 # 3418354 # 3418884 # -1 # ID=1_3544;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.318
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT55753	Yes	100.0
+
+#input_seq:	AE017334.2_159 # 161980 # 162510 # 1 # ID=1_159;partial=00;start_type=ATG;rbs_motif=AGGAG/GGAGG;rbs_spacer=11-12bp;gc_cont=0.371
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	gluconate kinase, N-terminus	AAT52499	Yes	100.0
+
+#input_seq:	AE017334.2_2170 # 2111468 # 2111599 # 1 # ID=1_2170;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.394
+#matched_seq:	12468	CP000001	Bacillus cereus E33L, complete genome.	Bacillales	transcriptional regulator, RpiR family	AAU18209	Yes	100.0
+
+#input_seq:	AE017334.2_1466 # 1451019 # 1451465 # 1 # ID=1_1466;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.389
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	nucleoside diphosphate kinase	ABK84712	No	100.0
+
+#input_seq:	AE017334.2_3076 # 2956589 # 2957110 # -1 # ID=1_3076;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.303
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT32326	Yes	100.0
+
+#input_seq:	AE017334.2_4519 # 4307683 # 4308204 # 1 # ID=1_4519;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.307
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT56693	Yes	100.0
+
+#input_seq:	AE017334.2_4281 # 4077958 # 4078248 # 1 # ID=1_4281;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.326
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	transcriptional regulator, ArsR family	AAT33601	Yes	100.0
+
+#input_seq:	AE017334.2_892 # 926041 # 926532 # 1 # ID=1_892;partial=00;start_type=ATG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.431
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	ABC transporter	AAT53189	Yes	100.0
+
+#input_seq:	AE017334.2_5095 # 4842275 # 4842787 # -1 # ID=1_5095;partial=00;start_type=ATG;rbs_motif=GGxGG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT34473	Yes	100.0
+
+#input_seq:	AE017334.2_309 # 324936 # 325445 # -1 # ID=1_309;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.353
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	anion-transporting ATPase, N-terminus	AAT52634	Yes	100.0
+
+#input_seq:	AE017334.2_3596 # 3468325 # 3468834 # -1 # ID=1_3596;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.351
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	phage-related protein, N-terminus	AAT55802	Yes	100.0
+
+#input_seq:	AE017334.2_5267 # 5018128 # 5018637 # -1 # ID=1_5267;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.351
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	ABC transporter ATP-binding protein, N-terminus	AAT57424	Yes	100.0
+
+#input_seq:	AE017334.2_3554 # 3430489 # 3430998 # -1 # ID=1_3554;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.286
+#matched_seq:	33543	CP001598	Bacillus anthracis str. A0248, complete genome.	Bacillales	conserved domain protein	ACQ50568	Yes	100.0
+
+#input_seq:	AE017334.2_1943 # 1904813 # 1905319 # 1 # ID=1_1943;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.469
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31147	Yes	100.0
+
+#input_seq:	AE017334.2_3922 # 3777683 # 3778189 # -1 # ID=1_3922;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.351
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT33227	Yes	100.0
+
+#input_seq:	AE017334.2_1048 # 1067308 # 1067811 # 1 # ID=1_1048;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.341
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	acetyltransferase, GNAT family	AAT30184	Yes	100.0
+
+#input_seq:	AE017334.2_1733 # 1697547 # 1698050 # 1 # ID=1_1733;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.335
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT53995	Yes	100.0
+
+#input_seq:	AE017334.2_5112 # 4853740 # 4854237 # 1 # ID=1_5112;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.416
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative prophage LambdaBa03, prohead protease	AAT34492	Yes	100.0
+
+#input_seq:	AE017334.2_2823 # 2716885 # 2717382 # -1 # ID=1_2823;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.329
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT55049	Yes	100.0
+
+#input_seq:	AE017334.2_1592 # 1575893 # 1576384 # -1 # ID=1_1592;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.319
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT30777	Yes	100.0
+
+#input_seq:	AE017334.2_4228 # 4035975 # 4036403 # -1 # ID=1_4228;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.347
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	iron-dependent repressor	ABK87036	No	100.0
+
+#input_seq:	AE017334.2_114 # 125098 # 125532 # 1 # ID=1_114;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.425
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	LSU ribosomal protein L16P	ABK83530	No	100.0
+
+#input_seq:	AE017334.2_5126 # 4868072 # 4868557 # 1 # ID=1_5126;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.346
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative lipoprotein	AAT34508	Yes	100.0
+
+#input_seq:	AE017334.2_454 # 461821 # 462303 # 1 # ID=1_454;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.369
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	phage transcriptional regulator, ArpU family	AAT29554	Yes	100.0
+
+#input_seq:	AE017334.2_477 # 482157 # 482636 # 1 # ID=1_477;partial=00;start_type=ATG;rbs_motif=AGGAG/GGAGG;rbs_spacer=11-12bp;gc_cont=0.352
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT29576	Yes	100.0
+
+#input_seq:	AE017334.2_1058 # 1082016 # 1082495 # 1 # ID=1_1058;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.237
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT30193	Yes	100.0
+
+#input_seq:	AE017334.2_5100 # 4846116 # 4846592 # 1 # ID=1_5100;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.298
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT34480	Yes	100.0
+
+#input_seq:	AE017334.2_236 # 231993 # 232469 # 1 # ID=1_236;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.356
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	D-alanine-D-alanine ligase, N-terminus	AAT52566	Yes	100.0
+
+#input_seq:	AE017334.2_2100 # 2050273 # 2050746 # 1 # ID=1_2100;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.380
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54353	Yes	100.0
+
+#input_seq:	AE017334.2_3100 # 2983105 # 2983578 # -1 # ID=1_3100;partial=00;start_type=TTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.308
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	penicillin-binding protein, C-terminus	AAT55317	Yes	100.0
+
+#input_seq:	AE017334.2_1444 # 1432536 # 1433006 # 1 # ID=1_1444;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.374
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	N-acetylmuramoyl-L-alanine amidase, family 2	AAT53724	Yes	100.0
+
+#input_seq:	AE017334.2_2042 # 1989782 # 1990252 # 1 # ID=1_2042;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.285
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31249	Yes	100.0
+
+#input_seq:	AE017334.2_3914 # 3774396 # 3774866 # -1 # ID=1_3914;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.331
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT35405	Yes	100.0
+
+#input_seq:	AE017334.2_3650 # 3505854 # 3506324 # 1 # ID=1_3650;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.331
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55852	Yes	100.0
+
+#input_seq:	AE017334.2_439 # 456797 # 457261 # 1 # ID=1_439;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.372
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT29542	Yes	100.0
+
+#input_seq:	AE017334.2_2108 # 2057531 # 2057995 # 1 # ID=1_2108;partial=00;start_type=ATG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.378
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	transposase, IS110 family, OrfB	AAT31320	Yes	100.0
+
+#input_seq:	AE017334.2_4069 # 3897222 # 3897686 # -1 # ID=1_4069;partial=00;start_type=ATG;rbs_motif=4Base/6BMM;rbs_spacer=13-15bp;gc_cont=0.368
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	3-hydroxyisobutyrate dehydrogenase, C-terminus	AAT56253	Yes	100.0
+
+#input_seq:	AE017334.2_1763 # 1727944 # 1728294 # 1 # ID=1_1763;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.442
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT30959	Yes	100.0
+
+#input_seq:	AE017334.2_2504 # 2434827 # 2435288 # 1 # ID=1_2504;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.385
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31729	Yes	100.0
+
+#input_seq:	AE017334.2_4280 # 4077015 # 4077476 # 1 # ID=1_4280;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.297
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	isochorismatase family protein	AAT56460	Yes	100.0
+
+#input_seq:	AE017334.2_4569 # 4353277 # 4353735 # -1 # ID=1_4569;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.283
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	Iron Transport-associated domain protein	AAT33910	Yes	100.0
+
+#input_seq:	AE017334.2_2645 # 2569657 # 2570115 # -1 # ID=1_2645;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.312
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT31873	Yes	100.0
+
+#input_seq:	AE017334.2_5096 # 4842945 # 4843403 # -1 # ID=1_5096;partial=00;start_type=ATG;rbs_motif=AGGAG/GGAGG;rbs_spacer=11-12bp;gc_cont=0.331
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT34474	Yes	100.0
+
+#input_seq:	AE017334.2_4642 # 4426011 # 4426466 # -1 # ID=1_4642;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.298
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	acetyltransferase, GNAT family	AAT33983	Yes	100.0
+
+#input_seq:	AE017334.2_1642 # 1615894 # 1616349 # 1 # ID=1_1642;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.357
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT53912	Yes	100.0
+
+#input_seq:	AE017334.2_1620 # 1596420 # 1596872 # 1 # ID=1_1620;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=3-4bp;gc_cont=0.313
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	glycosyl transferase, group 2 family protein	AAT30806	Yes	100.0
+
+#input_seq:	AE017334.2_14 # 22028 # 22420 # 1 # ID=1_14;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.351
+#matched_seq:	36309	CP001746	Bacillus cereus biovar anthracis str. CI, complete genome.	Bacillales	conserved hypothetical protein	ADK02827	Yes	100.0
+
+#input_seq:	AE017334.2_2842 # 2739025 # 2739471 # 1 # ID=1_2842;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.315
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT32088	Yes	100.0
+
+#input_seq:	AE017334.2_1945 # 1908165 # 1908611 # -1 # ID=1_1945;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.340
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35324	Yes	100.0
+
+#input_seq:	AE017334.2_3898 # 3763618 # 3764064 # -1 # ID=1_3898;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.336
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT56097	Yes	100.0
+
+#input_seq:	AE017334.2_447 # 459627 # 460073 # 1 # ID=1_447;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.391
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT52764	Yes	100.0
+
+#input_seq:	AE017334.2_891 # 925540 # 925980 # 1 # ID=1_891;partial=00;start_type=GTG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.381
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	ABC transporter	AAT53188	Yes	100.0
+
+#input_seq:	AE017334.2_1279 # 1287425 # 1287865 # 1 # ID=1_1279;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.295
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	S-layer protein, fragment	AAT53565	Yes	100.0
+
+#input_seq:	AE017334.2_4379 # 4169384 # 4169824 # -1 # ID=1_4379;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.365
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	glyoxase; glyoxalase/bleomycin resistance protein	AAT56555	Yes	100.0
+
+#input_seq:	AE017334.2_3901 # 3765042 # 3765479 # -1 # ID=1_3901;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.411
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT33206	Yes	100.0
+
+#input_seq:	AE017334.2_2077 # 2020793 # 2021230 # -1 # ID=1_2077;partial=00;start_type=ATG;rbs_motif=GGxGG;rbs_spacer=11-12bp;gc_cont=0.347
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	FAD binding domain	AAT54330	Yes	100.0
+
+#input_seq:	AE017334.2_3670 # 3523654 # 3524091 # -1 # ID=1_3670;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.358
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	NADH-dependent butanol dehydrogenase A, N-terminus	AAT55871	Yes	100.0
+
+#input_seq:	AE017334.2_4963 # 4719137 # 4719574 # 1 # ID=1_4963;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.349
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT57125	Yes	100.0
+
+#input_seq:	AE017334.2_1736 # 1700353 # 1700787 # -1 # ID=1_1736;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.372
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	mutT/nudix family protein	AAT30928	Yes	100.0
+
+#input_seq:	AE017334.2_1021 # 1040436 # 1040870 # 1 # ID=1_1021;partial=00;start_type=TTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.299
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT30158	Yes	100.0
+
+#input_seq:	AE017334.2_272 # 277701 # 278135 # -1 # ID=1_272;partial=00;start_type=TTG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.292
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT52599	Yes	100.0
+
+#input_seq:	AE017334.2_2027 # 1973086 # 1973520 # -1 # ID=1_2027;partial=00;start_type=ATG;rbs_motif=GGxGG;rbs_spacer=5-10bp;gc_cont=0.297
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54282	Yes	100.0
+
+#input_seq:	AE017334.2_3121 # 3003278 # 3003712 # 1 # ID=1_3121;partial=00;start_type=ATG;rbs_motif=AGGAG/GGAGG;rbs_spacer=11-12bp;gc_cont=0.297
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	transcriptional regulator; possible repressor of sporulation	AAT55339	Yes	100.0
+
+#input_seq:	AE017334.2_1179 # 1192518 # 1192877 # 1 # ID=1_1179;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.344
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT30324	Yes	100.0
+
+#input_seq:	AE017334.2_7 # 11271 # 11702 # -1 # ID=1_7;partial=00;start_type=TTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.491
+#matched_seq:	10877	AE017355	Bacillus thuringiensis serovar konkukian str. 97-27, complete genome.	Bacillales	conserved hypothetical protein	AAT58965	No	100.0
+
+#input_seq:	AE017334.2_1047 # 1066821 # 1067174 # -1 # ID=1_1047;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.288
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35292	Yes	100.0
+
+#input_seq:	AE017334.2_4646 # 4428048 # 4428476 # -1 # ID=1_4646;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.329
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33987	Yes	100.0
+
+#input_seq:	AE017334.2_912 # 947185 # 947601 # 1 # ID=1_912;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.369
+#matched_seq:	36309	CP001746	Bacillus cereus biovar anthracis str. CI, complete genome.	Bacillales	lipoprotein, putative	ADK03654	Yes	100.0
+
+#input_seq:	AE017334.2_3615 # 3482282 # 3482707 # -1 # ID=1_3615;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.279
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32903	Yes	100.0
+
+#input_seq:	AE017334.2_4648 # 4428867 # 4429292 # 1 # ID=1_4648;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.310
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33989	Yes	100.0
+
+#input_seq:	AE017334.2_3647 # 3504765 # 3505178 # 1 # ID=1_3647;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.336
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT55850	Yes	100.0
+
+#input_seq:	AE017334.2_1826 # 1796799 # 1797221 # 1 # ID=1_1826;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.366
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	branched-chain amino acid transporter, N-terminus	AAT54086	Yes	100.0
+
+#input_seq:	AE017334.2_2176 # 2116880 # 2117200 # 1 # ID=1_2176;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.386
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54429	Yes	100.0
+
+#input_seq:	AE017334.2_438 # 456365 # 456781 # 1 # ID=1_438;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.381
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT52759	Yes	100.0
+
+#input_seq:	AE017334.2_446 # 459223 # 459627 # 1 # ID=1_446;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.358
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT52763	Yes	100.0
+
+#input_seq:	AE017334.2_3924 # 3778992 # 3779402 # -1 # ID=1_3924;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.358
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT33229	Yes	100.0
+
+#input_seq:	AE017334.2_3137 # 3018732 # 3019151 # -1 # ID=1_3137;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.293
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	DegT/DnrJ/EryC1/StrS aminotransferase family protein, C-terminus	AAT55355	Yes	100.0
+
+#input_seq:	AE017334.2_5266 # 5017630 # 5018043 # -1 # ID=1_5266;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.353
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	ABC transporter ATP-binding protein, C-terminus	AAT57423	Yes	100.0
+
+#input_seq:	AE017334.2_1281 # 1289760 # 1290170 # 1 # ID=1_1281;partial=00;start_type=GTG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.341
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	class II aldolase and adducin domain	AAT53567	Yes	100.0
+
+#input_seq:	AE017334.2_5220 # 4966123 # 4966533 # 1 # ID=1_5220;partial=00;start_type=TTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=3-4bp;gc_cont=0.328
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	N-acetylglucosaminyltransferase, C-terminus	AAT57377	Yes	100.0
+
+#input_seq:	AE017334.2_2426 # 2361850 # 2362257 # -1 # ID=1_2426;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.358
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	spore coat protein, putative	AAT54671	Yes	100.0
+
+#input_seq:	AE017334.2_1215 # 1230055 # 1230459 # 1 # ID=1_1215;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.296
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT30367	Yes	100.0
+
+#input_seq:	AE017334.2_1946 # 1909243 # 1909647 # 1 # ID=1_1946;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.277
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT31149	Yes	100.0
+
+#input_seq:	AE017334.2_4378 # 4168968 # 4169369 # -1 # ID=1_4378;partial=00;start_type=TTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.388
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT56554	Yes	100.0
+
+#input_seq:	AE017334.2_5365 # 5118687 # 5119088 # -1 # ID=1_5365;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.418
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	ABC transporter permease, N-terminal	AAT57521	Yes	100.0
+
+#input_seq:	AE017334.2_1651 # 1621617 # 1622015 # 1 # ID=1_1651;partial=00;start_type=GTG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.306
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	conserved hypothetical protein	ACP14680	Yes	100.0
+
+#input_seq:	AE017334.2_741 # 773452 # 773850 # 1 # ID=1_741;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.338
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT53041	Yes	100.0
+
+#input_seq:	AE017334.2_2112 # 2060473 # 2060862 # 1 # ID=1_2112;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.292
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31324	Yes	100.0
+
+#input_seq:	AE017334.2_5256 # 5005880 # 5006269 # -1 # ID=1_5256;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.287
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT34657	Yes	100.0
+
+#input_seq:	AE017334.2_2392 # 2326239 # 2326628 # 1 # ID=1_2392;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.336
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	penicillin-binding protein, N-terminal	AAT54638	Yes	100.0
+
+#input_seq:	AE017334.2_2884 # 2777997 # 2778242 # 1 # ID=1_2884;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.362
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT55109	Yes	100.0
+
+#input_seq:	AE017334.2_2990 # 2875155 # 2875535 # -1 # ID=1_2990;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.344
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	amino acid permease	AAT55216	Yes	100.0
+
+#input_seq:	AE017334.2_4811 # 4571597 # 4571983 # 1 # ID=1_4811;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.362
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hydrolase, HAD superfamily, C-terminus	AAT56975	Yes	100.0
+
+#input_seq:	AE017334.2_2905 # 2800979 # 2801362 # -1 # ID=1_2905;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.339
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55130	Yes	100.0
+
+#input_seq:	AE017334.2_5262 # 5014023 # 5014403 # -1 # ID=1_5262;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.307
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative lipoprotein	AAT34664	Yes	100.0
+
+#input_seq:	AE017334.2_2728 # 2638624 # 2639004 # -1 # ID=1_2728;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.323
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT54963	Yes	100.0
+
+#input_seq:	AE017334.2_1999 # 1955340 # 1955717 # 1 # ID=1_1999;partial=00;start_type=TTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.286
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	serine/threonine protein phosphatase, N-terminus	AAT54254	Yes	100.0
+
+#input_seq:	AE017334.2_449 # 460328 # 460702 # 1 # ID=1_449;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.339
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29550	Yes	100.0
+
+#input_seq:	AE017334.2_4590 # 4373821 # 4374192 # 1 # ID=1_4590;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.341
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33930	Yes	100.0
+
+#input_seq:	AE017334.2_4141 # 3957868 # 3958239 # -1 # ID=1_4141;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.328
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT33456	Yes	100.0
+
+#input_seq:	AE017334.2_2011 # 1960697 # 1961020 # -1 # ID=1_2011;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.284
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31216	Yes	100.0
+
+#input_seq:	AE017334.2_2646 # 2570267 # 2570500 # -1 # ID=1_2646;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.295
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31874	Yes	100.0
+
+#input_seq:	AE017334.2_3939 # 3785248 # 3785616 # 1 # ID=1_3939;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.309
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	prophage LambdaBa02, repressor protein	AAT70150	Yes	100.0
+
+#input_seq:	AE017334.2_2076 # 2020139 # 2020507 # -1 # ID=1_2076;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.336
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	monooxygenase	AAT54329	Yes	100.0
+
+#input_seq:	AE017334.2_1059 # 1082524 # 1082877 # 1 # ID=1_1059;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.288
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT53348	Yes	100.0
+
+#input_seq:	AE017334.2_3910 # 3771804 # 3772166 # -1 # ID=1_3910;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.350
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	prophage LambdaBa02, HNH endonuclease family protein	AAT33216	Yes	100.0
+
+#input_seq:	AE017334.2_1160 # 1177095 # 1177457 # -1 # ID=1_1160;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.358
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT53446	Yes	100.0
+
+#input_seq:	AE017334.2_1634 # 1609826 # 1610188 # 1 # ID=1_1634;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.361
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	flagellar motor switch protein, C-terminus	AAT53904	Yes	100.0
+
+#input_seq:	AE017334.2_3900 # 3764686 # 3765045 # -1 # ID=1_3900;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.342
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT33205	Yes	100.0
+
+#input_seq:	AE017334.2_1027 # 1044093 # 1044452 # -1 # ID=1_1027;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.281
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein, N-terminus	AAT53316	Yes	100.0
+
+#input_seq:	AE017334.2_2132 # 2079071 # 2079430 # -1 # ID=1_2132;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.372
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	histidinol-phosphatase, N-terminal	AAT54385	Yes	100.0
+
+#input_seq:	AE017334.2_450 # 460808 # 461164 # 1 # ID=1_450;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.336
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29551	Yes	100.0
+
+#input_seq:	AE017334.2_852 # 875358 # 875714 # -1 # ID=1_852;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.314
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29980	Yes	100.0
+
+#input_seq:	AE017334.2_3218 # 3102800 # 3103156 # -1 # ID=1_3218;partial=00;start_type=TTG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.373
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32479	Yes	100.0
+
+#input_seq:	AE017334.2_3902 # 3765467 # 3765823 # -1 # ID=1_3902;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.359
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT33208	Yes	100.0
+
+#input_seq:	AE017334.2_3918 # 3775675 # 3776031 # -1 # ID=1_3918;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.331
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33225	Yes	100.0
+
+#input_seq:	AE017334.2_4591 # 4374230 # 4374586 # 1 # ID=1_4591;partial=00;start_type=GTG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.356
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT56761	Yes	100.0
+
+#input_seq:	AE017334.2_2752 # 2660562 # 2660918 # -1 # ID=1_2752;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.314
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54986	Yes	100.0
+
+#input_seq:	AE017334.2_3704 # 3553812 # 3554168 # -1 # ID=1_3704;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.345
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	conserved hypothetical protein	ACK89860	Yes	100.0
+
+#input_seq:	AE017334.2_4148 # 3964326 # 3964682 # -1 # ID=1_4148;partial=00;start_type=GTG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.364
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	hypothetical protein	ACP13919	Yes	100.0
+
+#input_seq:	AE017334.2_3204 # 3089758 # 3090111 # -1 # ID=1_3204;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.297
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	hypothetical protein	ACP14894	Yes	100.0
+
+#input_seq:	AE017334.2_1039 # 1058762 # 1059115 # 1 # ID=1_1039;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.308
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT53328	Yes	100.0
+
+#input_seq:	AE017334.2_3369 # 3238094 # 3238447 # 1 # ID=1_3369;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.367
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32638	Yes	100.0
+
+#input_seq:	AE017334.2_2858 # 2752689 # 2753027 # -1 # ID=1_2858;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.298
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT55083	Yes	100.0
+
+#input_seq:	AE017334.2_430 # 453306 # 453656 # 1 # ID=1_430;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.362
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative prophage LambdaBa04, DNA binding protein	AAT29535	Yes	100.0
+
+#input_seq:	AE017334.2_1090 # 1109186 # 1109461 # 1 # ID=1_1090;partial=00;start_type=ATG;rbs_motif=GGxGG;rbs_spacer=5-10bp;gc_cont=0.319
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT30229	Yes	100.0
+
+#input_seq:	AE017334.2_2487 # 2418794 # 2419123 # 1 # ID=1_2487;partial=00;start_type=ATG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.321
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	sensor histidine kinase, N-terminal	AAT54731	Yes	100.0
+
+#input_seq:	AE017334.2_191 # 192957 # 193235 # 1 # ID=1_191;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.323
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	conserved hypothetical protein	ACK92371	Yes	100.0
+
+#input_seq:	AE017334.2_4218 # 4029623 # 4029970 # -1 # ID=1_4218;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.408
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT33536	Yes	100.0
+
+#input_seq:	AE017334.2_3943 # 3787573 # 3787917 # 1 # ID=1_3943;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.365
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	prophage LambdaBa02, repressor protein	AAT35408	Yes	100.0
+
+#input_seq:	AE017334.2_5304 # 5051940 # 5052218 # -1 # ID=1_5304;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.351
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT34709	Yes	100.0
+
+#input_seq:	AE017334.2_584 # 601725 # 602069 # 1 # ID=1_584;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.359
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT52887	Yes	100.0
+
+#input_seq:	AE017334.2_1019 # 1038879 # 1039223 # 1 # ID=1_1019;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.345
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT53309	Yes	100.0
+
+#input_seq:	AE017334.2_1744 # 1708887 # 1709231 # 1 # ID=1_1744;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.432
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	metabolite transport protein, N-terminus	AAT54006	Yes	100.0
+
+#input_seq:	AE017334.2_3405 # 3274804 # 3275148 # 1 # ID=1_3405;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.270
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein, C-terminus	AAT55617	Yes	100.0
+
+#input_seq:	AE017334.2_756 # 785563 # 785907 # -1 # ID=1_756;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.362
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	hypothetical protein	AAP24774	Yes	100.0
+
+#input_seq:	AE017334.2_4654 # 4433158 # 4433499 # -1 # ID=1_4654;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT33995	Yes	100.0
+
+#input_seq:	AE017334.2_427 # 451775 # 452116 # -1 # ID=1_427;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.351
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	prophage LambdaBa04, DNA-binding protein	AAT29532	Yes	100.0
+
+#input_seq:	AE017334.2_169 # 172971 # 173312 # -1 # ID=1_169;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.325
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	lipoprotein, putative	AAT52509	Yes	100.0
+
+#input_seq:	AE017334.2_4993 # 4743571 # 4743909 # -1 # ID=1_4993;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.369
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35459	Yes	100.0
+
+#input_seq:	AE017334.2_3303 # 3182243 # 3182581 # -1 # ID=1_3303;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.327
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	oxidoreductase, N-terminus	AAT55514	Yes	100.0
+
+#input_seq:	AE017334.2_4680 # 4457092 # 4457430 # -1 # ID=1_4680;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.383
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	transcriptional regulator, N-terminus	AAT56848	Yes	100.0
+
+#input_seq:	AE017334.2_480 # 484037 # 484372 # -1 # ID=1_480;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.342
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT52792	Yes	100.0
+
+#input_seq:	AE017334.2_3586 # 3459572 # 3459904 # 1 # ID=1_3586;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.315
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55793	Yes	100.0
+
+#input_seq:	AE017334.2_1077 # 1096426 # 1096758 # 1 # ID=1_1077;partial=00;start_type=TTG;rbs_motif=AGxAG;rbs_spacer=3-4bp;gc_cont=0.309
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT30216	Yes	100.0
+
+#input_seq:	AE017334.2_4551 # 4337125 # 4337457 # 1 # ID=1_4551;partial=00;start_type=TTG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.297
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative spore coat protein C	AAT33892	Yes	100.0
+
+#input_seq:	AE017334.2_4976 # 4729449 # 4729778 # 1 # ID=1_4976;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=11-12bp;gc_cont=0.348
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	transcriptional regulator, PadR family	AAT35456	Yes	100.0
+
+#input_seq:	AE017334.2_1391 # 1380953 # 1381216 # 1 # ID=1_1391;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.307
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT30557	Yes	100.0
+
+#input_seq:	AE017334.2_2584 # 2511587 # 2511916 # -1 # ID=1_2584;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.285
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT31812	Yes	100.0
+
+#input_seq:	AE017334.2_3917 # 3775312 # 3775641 # -1 # ID=1_3917;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.358
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33224	Yes	100.0
+
+#input_seq:	AE017334.2_4532 # 4317752 # 4318081 # -1 # ID=1_4532;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.352
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	chemotaxis protein motB, N-terminus	AAT56706	Yes	100.0
+
+#input_seq:	AE017334.2_2067 # 2013429 # 2013755 # 1 # ID=1_2067;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.355
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT31277	Yes	100.0
+
+#input_seq:	AE017334.2_3424 # 3296004 # 3296330 # 1 # ID=1_3424;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.367
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT32699	Yes	100.0
+
+#input_seq:	AE017334.2_3628 # 3495087 # 3495413 # -1 # ID=1_3628;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.254
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT32919	Yes	100.0
+
+#input_seq:	AE017334.2_2906 # 2801384 # 2801710 # -1 # ID=1_2906;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.343
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55131	Yes	100.0
+
+#input_seq:	AE017334.2_3243 # 3124280 # 3124606 # 1 # ID=1_3243;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.385
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	phosphohydrolase (MutT/nudix family)	AAT55458	Yes	100.0
+
+#input_seq:	AE017334.2_4729 # 4499975 # 4500301 # -1 # ID=1_4729;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.388
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	Xaa-His dipeptidase, C-terminus	AAT56895	Yes	100.0
+
+#input_seq:	AE017334.2_4359 # 4150858 # 4151151 # 1 # ID=1_4359;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.245
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT56536	Yes	100.0
+
+#input_seq:	AE017334.2_1915 # 1882201 # 1882488 # 1 # ID=1_1915;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.306
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	transcriptional regulator, AbrB family	ABK85093	No	100.0
+
+#input_seq:	AE017334.2_3549 # 3421645 # 3421962 # -1 # ID=1_3549;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.384
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55758	Yes	100.0
+
+#input_seq:	AE017334.2_3642 # 3502721 # 3503038 # -1 # ID=1_3642;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.340
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	conserved hypothetical protein	ACP16030	Yes	100.0
+
+#input_seq:	AE017334.2_1616 # 1592408 # 1592725 # 1 # ID=1_1616;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.330
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT53888	Yes	100.0
+
+#input_seq:	AE017334.2_4259 # 4058186 # 4058503 # -1 # ID=1_4259;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.286
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT56439	Yes	100.0
+
+#input_seq:	AE017334.2_769 # 796207 # 796389 # 1 # ID=1_769;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.339
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	rhodanese-like domain protein	ACP15061	Yes	100.0
+
+#input_seq:	AE017334.2_737 # 770242 # 770556 # 1 # ID=1_737;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.330
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29853	Yes	100.0
+
+#input_seq:	AE017334.2_2669 # 2586918 # 2587229 # -1 # ID=1_2669;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.282
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	cpsH domain protein	AAT31899	Yes	100.0
+
+#input_seq:	AE017334.2_2329 # 2264888 # 2265199 # -1 # ID=1_2329;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.324
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31550	Yes	100.0
+
+#input_seq:	AE017334.2_3835 # 3698875 # 3699186 # 1 # ID=1_3835;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.285
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT56034	Yes	100.0
+
+#input_seq:	AE017334.2_2016 # 1964025 # 1964333 # -1 # ID=1_2016;partial=00;start_type=GTG;rbs_motif=4Base/6BMM;rbs_spacer=13-15bp;gc_cont=0.372
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT54271	Yes	100.0
+
+#input_seq:	AE017334.2_2138 # 2083640 # 2083948 # 1 # ID=1_2138;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.317
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT31352	Yes	100.0
+
+#input_seq:	AE017334.2_2164 # 2106903 # 2107211 # 1 # ID=1_2164;partial=00;start_type=TTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.340
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	isochorismatase, isochorismatase family	AAT54418	Yes	100.0
+
+#input_seq:	AE017334.2_2945 # 2835658 # 2835963 # 1 # ID=1_2945;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.343
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT32193	Yes	100.0
+
+#input_seq:	AE017334.2_945 # 973990 # 974292 # 1 # ID=1_945;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.277
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT53239	Yes	100.0
+
+#input_seq:	AE017334.2_4633 # 4419496 # 4419798 # -1 # ID=1_4633;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.284
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT33975	Yes	100.0
+
+#input_seq:	AE017334.2_467 # 469722 # 470021 # 1 # ID=1_467;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.313
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT29566	Yes	100.0
+
+#input_seq:	AE017334.2_3604 # 3474639 # 3474938 # -1 # ID=1_3604;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.337
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT32893	Yes	100.0
+
+#input_seq:	AE017334.2_2857 # 2752339 # 2752638 # -1 # ID=1_2857;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.350
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55082	Yes	100.0
+
+#input_seq:	AE017334.2_1597 # 1579550 # 1579846 # 1 # ID=1_1597;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.330
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	flagellin, C-terminus	AAT53871	Yes	100.0
+
+#input_seq:	AE017334.2_3102 # 2985063 # 2985356 # -1 # ID=1_3102;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.228
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32356	Yes	100.0
+
+#input_seq:	AE017334.2_441 # 457527 # 457811 # 1 # ID=1_441;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.354
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	prophage LambdaBa04, transactivating regulatory domain protein	AAT29544	Yes	100.0
+
+#input_seq:	AE017334.2_3606 # 3475210 # 3475500 # -1 # ID=1_3606;partial=00;start_type=GTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.364
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32895	Yes	100.0
+
+#input_seq:	AE017334.2_4872 # 4622814 # 4623104 # -1 # ID=1_4872;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.254
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT34226	Yes	100.0
+
+#input_seq:	AE017334.2_1278 # 1287145 # 1287435 # 1 # ID=1_1278;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.340
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT53564	Yes	100.0
+
+#input_seq:	AE017334.2_3069 # 2949942 # 2950217 # -1 # ID=1_3069;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.341
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT55286	Yes	100.0
+
+#input_seq:	AE017334.2_3629 # 3495445 # 3495729 # -1 # ID=1_3629;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.414
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32920	Yes	100.0
+
+#input_seq:	AE017334.2_3920 # 3776417 # 3776695 # -1 # ID=1_3920;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.326
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT56117	Yes	100.0
+
+#input_seq:	AE017334.2_2109 # 2058253 # 2058534 # 1 # ID=1_2109;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.252
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31321	Yes	100.0
+
+#input_seq:	AE017334.2_2382 # 2317771 # 2318052 # -1 # ID=1_2382;partial=00;start_type=TTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.277
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35345	Yes	100.0
+
+#input_seq:	AE017334.2_3638 # 3501035 # 3501307 # -1 # ID=1_3638;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.348
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55841	Yes	100.0
+
+#input_seq:	AE017334.2_3745 # 3601294 # 3601575 # -1 # ID=1_3745;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.397
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	permease	AAT55943	Yes	100.0
+
+#input_seq:	AE017334.2_1740 # 1705320 # 1705598 # 1 # ID=1_1740;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.308
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT30932	Yes	100.0
+
+#input_seq:	AE017334.2_3616 # 3482828 # 3483106 # -1 # ID=1_3616;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT32904	Yes	100.0
+
+#input_seq:	AE017334.2_3641 # 3502486 # 3502710 # -1 # ID=1_3641;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.360
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55844	Yes	100.0
+
+#input_seq:	AE017334.2_618 # 641473 # 641709 # 1 # ID=1_618;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.409
+#matched_seq:	16220	CP000227	Bacillus cereus Q1, complete genome.	Bacillales	conserved hypothetical protein	ACM11145	No	100.0
+
+#input_seq:	AE017334.2_3592 # 3462331 # 3462606 # -1 # ID=1_3592;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.341
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	prophage LambdaBa01, transcriptional regulator, AbrB family	AAT32880	Yes	100.0
+
+#input_seq:	AE017334.2_3890 # 3752548 # 3752823 # -1 # ID=1_3890;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.344
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	prophage LambdaBa02, transcriptional regulator, AbrB family	AAT33194	Yes	100.0
+
+#input_seq:	AE017334.2_3903 # 3765801 # 3766076 # -1 # ID=1_3903;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.322
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT33209	Yes	100.0
+
+#input_seq:	AE017334.2_237 # 232804 # 233079 # 1 # ID=1_237;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.380
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	D-alanine--D-alanine ligase, C-terminus	AAT52567	Yes	100.0
+
+#input_seq:	AE017334.2_1749 # 1713703 # 1713948 # -1 # ID=1_1749;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.378
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	ABC transporter, solute binding protein, C-terminus	AAT54011	Yes	100.0
+
+#input_seq:	AE017334.2_1968 # 1928425 # 1928700 # 1 # ID=1_1968;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.330
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54223	Yes	100.0
+
+#input_seq:	AE017334.2_2785 # 2686182 # 2686454 # -1 # ID=1_2785;partial=00;start_type=GTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	transcriptional regulator	AAT55017	Yes	100.0
+
+#input_seq:	AE017334.2_5054 # 4798408 # 4798680 # 1 # ID=1_5054;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.311
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein, possible N-terminus	AAT57211	Yes	100.0
+
+#input_seq:	AE017334.2_3588 # 3460073 # 3460300 # -1 # ID=1_3588;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.320
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT55794	Yes	100.0
+
+#input_seq:	AE017334.2_727 # 760630 # 760899 # 1 # ID=1_727;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.352
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29843	Yes	100.0
+
+#input_seq:	AE017334.2_1732 # 1697147 # 1697416 # 1 # ID=1_1732;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.352
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT53994	Yes	100.0
+
+#input_seq:	AE017334.2_923 # 954731 # 954997 # 1 # ID=1_923;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.356
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	protein-export membrane protein-related protein	AAT30056	Yes	100.0
+
+#input_seq:	AE017334.2_1065 # 1086417 # 1086683 # 1 # ID=1_1065;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.378
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT30204	Yes	100.0
+
+#input_seq:	AE017334.2_2658 # 2577902 # 2578168 # -1 # ID=1_2658;partial=00;start_type=TTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.315
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31886	Yes	100.0
+
+#input_seq:	AE017334.2_2677 # 2593435 # 2593701 # 1 # ID=1_2677;partial=00;start_type=TTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.404
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	ferredoxin	AAT31907	Yes	100.0
+
+#input_seq:	AE017334.2_5107 # 4849059 # 4849250 # 1 # ID=1_5107;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.318
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT34487	Yes	100.0
+
+#input_seq:	AE017334.2_4442 # 4230266 # 4230532 # -1 # ID=1_4442;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.345
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	putative membrane protein	ACP15202	Yes	100.0
+
+#input_seq:	AE017334.2_2419 # 2352716 # 2352979 # 1 # ID=1_2419;partial=00;start_type=ATG;rbs_motif=AGGAG/GGAGG;rbs_spacer=11-12bp;gc_cont=0.330
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hemolysin II, N-terminal	AAT54664	Yes	100.0
+
+#input_seq:	AE017334.2_1622 # 1597286 # 1597546 # 1 # ID=1_1622;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.261
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	hypothetical protein	ACP14806	Yes	100.0
+
+#input_seq:	AE017334.2_2340 # 2276756 # 2277016 # -1 # ID=1_2340;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.322
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35341	Yes	100.0
+
+#input_seq:	AE017334.2_2408 # 2342792 # 2343052 # 1 # ID=1_2408;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.345
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54653	Yes	100.0
+
+#input_seq:	AE017334.2_3955 # 3796035 # 3796295 # 1 # ID=1_3955;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.314
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT56144	Yes	100.0
+
+#input_seq:	AE017334.2_3504 # 3378154 # 3378411 # 1 # ID=1_3504;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.306
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	hypothetical protein	ACK92250	Yes	100.0
+
+#input_seq:	AE017334.2_465 # 469199 # 469456 # 1 # ID=1_465;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.345
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29565	Yes	100.0
+
+#input_seq:	AE017334.2_3331 # 3208368 # 3208625 # -1 # ID=1_3331;partial=00;start_type=GTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.283
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35379	Yes	100.0
+
+#input_seq:	AE017334.2_199 # 201717 # 201971 # -1 # ID=1_199;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.361
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	molybdate-binding protein (carboxy terminus)	AAT52538	Yes	100.0
+
+#input_seq:	AE017334.2_1269 # 1280199 # 1280453 # 1 # ID=1_1269;partial=00;start_type=TTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.369
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	ABC transporter, N-terminus	AAT53556	Yes	100.0
+
+#input_seq:	AE017334.2_3319 # 3195111 # 3195365 # -1 # ID=1_3319;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.314
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	NAD(P)H oxidoreductase, N-terminus	AAT55530	Yes	100.0
+
+#input_seq:	AE017334.2_742 # 773955 # 774206 # 1 # ID=1_742;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=11-12bp;gc_cont=0.353
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative membrane protein	AAT29858	Yes	100.0
+
+#input_seq:	AE017334.2_1942 # 1903996 # 1904247 # 1 # ID=1_1942;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.357
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31146	Yes	100.0
+
+#input_seq:	AE017334.2_2414 # 2347588 # 2347839 # 1 # ID=1_2414;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.278
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35346	Yes	100.0
+
+#input_seq:	AE017334.2_3131 # 3014017 # 3014268 # -1 # ID=1_3131;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.325
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55349	Yes	100.0
+
+#input_seq:	AE017334.2_3919 # 3776049 # 3776297 # -1 # ID=1_3919;partial=00;start_type=GTG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.337
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT35406	Yes	100.0
+
+#input_seq:	AE017334.2_2324 # 2262747 # 2262995 # -1 # ID=1_2324;partial=00;start_type=ATG;rbs_motif=AGGAG/GGAGG;rbs_spacer=11-12bp;gc_cont=0.317
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54575	Yes	100.0
+
+#input_seq:	AE017334.2_1061 # 1083678 # 1083923 # 1 # ID=1_1061;partial=00;start_type=GTG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.309
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT30197	Yes	100.0
+
+#input_seq:	AE017334.2_3946 # 3788354 # 3788503 # -1 # ID=1_3946;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.500
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33252	Yes	100.0
+
+#input_seq:	AE017334.2_5103 # 4847049 # 4847294 # -1 # ID=1_5103;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.386
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT57260	Yes	100.0
+
+#input_seq:	AE017334.2_5104 # 4847291 # 4847536 # -1 # ID=1_5104;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.370
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT34484	Yes	100.0
+
+#input_seq:	AE017334.2_755 # 785312 # 785557 # -1 # ID=1_755;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.289
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT53055	Yes	100.0
+
+#input_seq:	AE017334.2_1692 # 1657621 # 1657854 # -1 # ID=1_1692;partial=00;start_type=ATG;rbs_motif=4Base/6BMM;rbs_spacer=13-15bp;gc_cont=0.316
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT53956	Yes	100.0
+
+#input_seq:	AE017334.2_3318 # 3194830 # 3195075 # -1 # ID=1_3318;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.329
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	NAD(P)H oxidoreductase, C-terminus	AAT55529	Yes	100.0
+
+#input_seq:	AE017334.2_2853 # 2749957 # 2750199 # 1 # ID=1_2853;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.444
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	sugar (pentulose and hexulose) kinase, C-terminus	AAT55078	Yes	100.0
+
+#input_seq:	AE017334.2_478 # 482731 # 482970 # 1 # ID=1_478;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.388
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT29577	Yes	100.0
+
+#input_seq:	AE017334.2_1162 # 1178413 # 1178652 # -1 # ID=1_1162;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.375
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	cell division protein, C-terminus	AAT53448	Yes	100.0
+
+#input_seq:	AE017334.2_2383 # 2318329 # 2318565 # -1 # ID=1_2383;partial=00;start_type=TTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.312
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31606	Yes	100.0
+
+#input_seq:	AE017334.2_740 # 773090 # 773326 # 1 # ID=1_740;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.283
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT53040	Yes	100.0
+
+#input_seq:	AE017334.2_1609 # 1588273 # 1588509 # 1 # ID=1_1609;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.316
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT53882	Yes	100.0
+
+#input_seq:	AE017334.2_1939 # 1902942 # 1903175 # -1 # ID=1_1939;partial=00;start_type=TTG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.449
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35321	Yes	100.0
+
+#input_seq:	AE017334.2_2974 # 2859901 # 2860098 # 1 # ID=1_2974;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.293
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32224	Yes	100.0
+
+#input_seq:	AE017334.2_4657 # 4436439 # 4436672 # 1 # ID=1_4657;partial=00;start_type=ATG;rbs_motif=4Base/6BMM;rbs_spacer=13-15bp;gc_cont=0.359
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT56826	Yes	100.0
+
+#input_seq:	AE017334.2_2381 # 2317558 # 2317734 # 1 # ID=1_2381;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.294
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31605	Yes	100.0
+
+#input_seq:	AE017334.2_884 # 918390 # 918620 # 1 # ID=1_884;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.251
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT53182	Yes	100.0
+
+#input_seq:	AE017334.2_3550 # 3422419 # 3422613 # -1 # ID=1_3550;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.426
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	hypothetical protein	AAP27473	Yes	100.0
+
+#input_seq:	AE017334.2_3938 # 3784801 # 3785028 # -1 # ID=1_3938;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.320
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	prophage LambdaBa02, DNA-binding protein	AAT33244	Yes	100.0
+
+#input_seq:	AE017334.2_3993 # 3827058 # 3827285 # -1 # ID=1_3993;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.263
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT35410	Yes	100.0
+
+#input_seq:	AE017334.2_4254 # 4055203 # 4055430 # -1 # ID=1_4254;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.346
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33572	Yes	100.0
+
+#input_seq:	AE017334.2_3548 # 3421356 # 3421583 # 1 # ID=1_3548;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.443
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved repeat domain protein	AAT55757	Yes	100.0
+
+#input_seq:	AE017334.2_728 # 760922 # 761146 # 1 # ID=1_728;partial=00;start_type=GTG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.382
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	hypothetical protein	ACP15470	Yes	100.0
+
+#input_seq:	AE017334.2_3589 # 3460577 # 3460747 # -1 # ID=1_3589;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.374
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35390	Yes	100.0
+
+#input_seq:	AE017334.2_2288 # 2233068 # 2233292 # 1 # ID=1_2288;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.373
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54540	Yes	100.0
+
+#input_seq:	AE017334.2_1920 # 1886671 # 1886895 # -1 # ID=1_1920;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	conserved hypothetical protein	ACK92492	Yes	100.0
+
+#input_seq:	AE017334.2_428 # 452324 # 452512 # 1 # ID=1_428;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.280
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	prophage LambdaBa04, DNA-binding protein	AAT29533	Yes	100.0
+
+#input_seq:	AE017334.2_5102 # 4846831 # 4847043 # -1 # ID=1_5102;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.315
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT57259	Yes	100.0
+
+#input_seq:	AE017334.2_456 # 462624 # 462845 # 1 # ID=1_456;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.365
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	phage integrase, C-terminus	AAT52770	Yes	100.0
+
+#input_seq:	AE017334.2_691 # 716972 # 717193 # -1 # ID=1_691;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.356
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	hypothetical protein	ACK92309	Yes	100.0
+
+#input_seq:	AE017334.2_1863 # 1833663 # 1833884 # 1 # ID=1_1863;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.347
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	hypothetical protein	ACK89827	Yes	100.0
+
+#input_seq:	AE017334.2_4586 # 4371137 # 4371346 # 1 # ID=1_4586;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.314
+#matched_seq:	18255	CP000485	Bacillus thuringiensis str. Al Hakam, complete genome.	Bacillales	small, acid-soluble spore protein I	ABK87354	No	100.0
+
+#input_seq:	AE017334.2_2084 # 2026851 # 2027069 # 1 # ID=1_2084;partial=00;start_type=ATG;rbs_motif=AGGAG/GGAGG;rbs_spacer=11-12bp;gc_cont=0.288
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35329	Yes	100.0
+
+#input_seq:	AE017334.2_5105 # 4847689 # 4847892 # 1 # ID=1_5105;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.343
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT57262	Yes	100.0
+
+#input_seq:	AE017334.2_2114 # 2062035 # 2062205 # 1 # ID=1_2114;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.287
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54367	Yes	100.0
+
+#input_seq:	AE017334.2_3427 # 3298228 # 3298389 # -1 # ID=1_3427;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.290
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT32702	Yes	100.0
+
+#input_seq:	AE017334.2_1941 # 1903657 # 1903851 # -1 # ID=1_1941;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.277
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54198	Yes	100.0
+
+#input_seq:	AE017334.2_3911 # 3772159 # 3772374 # -1 # ID=1_3911;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.315
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33217	Yes	100.0
+
+#input_seq:	AE017334.2_4270 # 4065506 # 4065721 # -1 # ID=1_4270;partial=00;start_type=TTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.347
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	hypothetical protein	ACK88100	Yes	100.0
+
+#input_seq:	AE017334.2_3133 # 3015025 # 3015237 # -1 # ID=1_3133;partial=00;start_type=ATG;rbs_motif=4Base/6BMM;rbs_spacer=13-15bp;gc_cont=0.258
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35369	Yes	100.0
+
+#input_seq:	AE017334.2_3655 # 3510325 # 3510537 # -1 # ID=1_3655;partial=00;start_type=ATG;rbs_motif=AGxAG;rbs_spacer=5-10bp;gc_cont=0.338
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55857	Yes	100.0
+
+#input_seq:	AE017334.2_4459 # 4248176 # 4248388 # -1 # ID=1_4459;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.338
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	Bacillus cereus group-specific protein; possible two-component sensor kinase	AAT56634	Yes	100.0
+
+#input_seq:	AE017334.2_4780 # 4545687 # 4545899 # -1 # ID=1_4780;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.296
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	hypothetical protein	ACK90809	Yes	100.0
+
+#input_seq:	AE017334.2_150 # 151247 # 151456 # 1 # ID=1_150;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.381
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	glycerate kinase, N-terminus	AAT52489	Yes	100.0
+
+#input_seq:	AE017334.2_3884 # 3749247 # 3749453 # 1 # ID=1_3884;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	prophage LambdaBa02, repressor protein	AAT33188	Yes	100.0
+
+#input_seq:	AE017334.2_2507 # 2436490 # 2436696 # -1 # ID=1_2507;partial=00;start_type=ATG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.314
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	conserved domain protein	ACK88144	Yes	100.0
+
+#input_seq:	AE017334.2_2244 # 2176880 # 2177086 # -1 # ID=1_2244;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.300
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT35336	Yes	100.0
+
+#input_seq:	AE017334.2_2423 # 2356980 # 2357186 # -1 # ID=1_2423;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.275
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31646	Yes	100.0
+
+#input_seq:	AE017334.2_3921 # 3776732 # 3776938 # -1 # ID=1_3921;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.382
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT35407	Yes	100.0
+
+#input_seq:	AE017334.2_1901 # 1872440 # 1872646 # 1 # ID=1_1901;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.338
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	transporter protein	AAT54160	Yes	100.0
+
+#input_seq:	AE017334.2_4641 # 4425413 # 4425619 # -1 # ID=1_4641;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.353
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	conserved domain protein	ACK90976	Yes	100.0
+
+#input_seq:	AE017334.2_1610 # 1588520 # 1588723 # 1 # ID=1_1610;partial=00;start_type=GTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.348
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	conserved domain protein	ACP16325	Yes	100.0
+
+#input_seq:	AE017334.2_2284 # 2228134 # 2228337 # 1 # ID=1_2284;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.358
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	ABC transporter, ATP-binding protein, C-terminal	AAT54536	Yes	100.0
+
+#input_seq:	AE017334.2_3484 # 3359633 # 3359836 # -1 # ID=1_3484;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.338
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55695	Yes	100.0
+
+#input_seq:	AE017334.2_3937 # 3784549 # 3784749 # -1 # ID=1_3937;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.373
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative prophage LambdaBa02, DNA-binding protein	AAT33243	Yes	100.0
+
+#input_seq:	AE017334.2_1764 # 1728481 # 1728681 # 1 # ID=1_1764;partial=00;start_type=TTG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.289
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT30960	Yes	100.0
+
+#input_seq:	AE017334.2_3646 # 3504289 # 3504489 # -1 # ID=1_3646;partial=00;start_type=ATG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.308
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT32936	Yes	100.0
+
+#input_seq:	AE017334.2_4815 # 4573638 # 4573787 # 1 # ID=1_4815;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.320
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT34168	Yes	100.0
+
+#input_seq:	AE017334.2_2260 # 2197901 # 2198101 # -1 # ID=1_2260;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.318
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved domain protein	AAT54512	Yes	100.0
+
+#input_seq:	AE017334.2_2415 # 2348392 # 2348592 # -1 # ID=1_2415;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.333
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	conserved hypothetical protein	AAT54660	Yes	100.0
+
+#input_seq:	AE017334.2_2894 # 2787133 # 2787333 # -1 # ID=1_2894;partial=00;start_type=TTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.279
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55119	Yes	100.0
+
+#input_seq:	AE017334.2_3132 # 3014272 # 3014457 # -1 # ID=1_3132;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.301
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55350	Yes	100.0
+
+#input_seq:	AE017334.2_4352 # 4145575 # 4145775 # -1 # ID=1_4352;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.338
+#matched_seq:	33543	CP001598	Bacillus anthracis str. A0248, complete genome.	Bacillales	conserved hypothetical protein TIGR00253	ACQ47871	Yes	100.0
+
+#input_seq:	AE017334.2_2527 # 2452950 # 2453147 # 1 # ID=1_2527;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.288
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31751	Yes	100.0
+
+#input_seq:	AE017334.2_3075 # 2956381 # 2956578 # 1 # ID=1_3075;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.283
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32325	Yes	100.0
+
+#input_seq:	AE017334.2_221 # 218560 # 218757 # -1 # ID=1_221;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.379
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	hypothetical protein	ACK88656	Yes	100.0
+
+#input_seq:	AE017334.2_3926 # 3780338 # 3780532 # -1 # ID=1_3926;partial=00;start_type=GTG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.395
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	hypothetical protein	ACP15584	Yes	100.0
+
+#input_seq:	AE017334.2_435 # 455692 # 455886 # 1 # ID=1_435;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.364
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29539	Yes	100.0
+
+#input_seq:	AE017334.2_3932 # 3782419 # 3782613 # -1 # ID=1_3932;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.338
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33238	Yes	100.0
+
+#input_seq:	AE017334.2_944 # 973558 # 973752 # 1 # ID=1_944;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.328
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT30079	Yes	100.0
+
+#input_seq:	AE017334.2_2005 # 1958766 # 1958960 # 1 # ID=1_2005;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.303
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31211	Yes	100.0
+
+#input_seq:	AE017334.2_2158 # 2102427 # 2102621 # 1 # ID=1_2158;partial=00;start_type=ATG;rbs_motif=4Base/6BMM;rbs_spacer=13-15bp;gc_cont=0.272
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT35332	Yes	100.0
+
+#input_seq:	AE017334.2_2949 # 2838333 # 2838515 # -1 # ID=1_2949;partial=00;start_type=ATG;rbs_motif=GGxGG;rbs_spacer=5-10bp;gc_cont=0.295
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32197	Yes	100.0
+
+#input_seq:	AE017334.2_352 # 369471 # 369665 # 1 # ID=1_352;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	sensor histidine kinase, C-terminus	AAT52675	Yes	100.0
+
+#input_seq:	AE017334.2_1064 # 1086151 # 1086345 # -1 # ID=1_1064;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.354
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT53353	Yes	100.0
+
+#input_seq:	AE017334.2_1406 # 1395180 # 1395374 # -1 # ID=1_1406;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.287
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT53685	Yes	100.0
+
+#input_seq:	AE017334.2_190 # 192699 # 192890 # 1 # ID=1_190;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.281
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative lipoprotein	AAT35253	Yes	100.0
+
+#input_seq:	AE017334.2_431 # 453653 # 453820 # 1 # ID=1_431;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.339
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35263	Yes	100.0
+
+#input_seq:	AE017334.2_2009 # 1959762 # 1959953 # 1 # ID=1_2009;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.307
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31214	Yes	100.0
+
+#input_seq:	AE017334.2_3464 # 3336472 # 3336663 # -1 # ID=1_3464;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.339
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32741	Yes	100.0
+
+#input_seq:	AE017334.2_5240 # 4985917 # 4986108 # 1 # ID=1_5240;partial=00;start_type=TTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.323
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	DNA-binding protein	AAP29144	Yes	100.0
+
+#input_seq:	AE017334.2_448 # 460114 # 460296 # 1 # ID=1_448;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.350
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT52765	Yes	100.0
+
+#input_seq:	AE017334.2_1219 # 1231992 # 1232180 # 1 # ID=1_1219;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.381
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35300	Yes	100.0
+
+#input_seq:	AE017334.2_2008 # 1959432 # 1959620 # 1 # ID=1_2008;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.360
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35327	Yes	100.0
+
+#input_seq:	AE017334.2_1628 # 1605216 # 1605404 # 1 # ID=1_1628;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.296
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT30817	Yes	100.0
+
+#input_seq:	AE017334.2_3945 # 3788144 # 3788332 # -1 # ID=1_3945;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.434
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33251	Yes	100.0
+
+#input_seq:	AE017334.2_420 # 445073 # 445261 # 1 # ID=1_420;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.370
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	DNA-3-methyladenine glycosylase II, N-terminus	AAT52743	Yes	100.0
+
+#input_seq:	AE017334.2_2513 # 2441568 # 2441756 # 1 # ID=1_2513;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.349
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT54753	Yes	100.0
+
+#input_seq:	AE017334.2_432 # 453850 # 454035 # 1 # ID=1_432;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.323
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29536	Yes	100.0
+
+#input_seq:	AE017334.2_444 # 458831 # 459016 # 1 # ID=1_444;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.409
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35265	Yes	100.0
+
+#input_seq:	AE017334.2_2006 # 1958961 # 1959146 # 1 # ID=1_2006;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.306
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31212	Yes	100.0
+
+#input_seq:	AE017334.2_3643 # 3503028 # 3503189 # -1 # ID=1_3643;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.302
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32933	Yes	100.0
+
+#input_seq:	AE017334.2_2782 # 2685207 # 2685392 # -1 # ID=1_2782;partial=00;start_type=GTG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.285
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	hypothetical protein	AAT55015	Yes	100.0
+
+#input_seq:	AE017334.2_2224 # 2161313 # 2161495 # 1 # ID=1_2224;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.437
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35334	Yes	100.0
+
+#input_seq:	AE017334.2_3882 # 3748576 # 3748758 # -1 # ID=1_3882;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.410
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33186	Yes	100.0
+
+#input_seq:	AE017334.2_2610 # 2529059 # 2529241 # 1 # ID=1_2610;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.268
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31837	Yes	100.0
+
+#input_seq:	AE017334.2_3885 # 3749457 # 3749639 # 1 # ID=1_3885;partial=00;start_type=GTG;rbs_motif=AGGAGG;rbs_spacer=11-12bp;gc_cont=0.295
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33189	Yes	100.0
+
+#input_seq:	AE017334.2_4710 # 4480402 # 4480584 # -1 # ID=1_4710;partial=00;start_type=ATG;rbs_motif=GGxGG;rbs_spacer=5-10bp;gc_cont=0.311
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT34055	Yes	100.0
+
+#input_seq:	AE017334.2_408 # 433392 # 433574 # 1 # ID=1_408;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.295
+#matched_seq:	10878	AE017225	Bacillus anthracis str. Sterne, complete genome.	Bacillales	type I singal peptidase, C-terminus	AAT52732	Yes	100.0
+
+#input_seq:	AE017334.2_440 # 457299 # 457478 # 1 # ID=1_440;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29543	Yes	100.0
+
+#input_seq:	AE017334.2_1629 # 1605444 # 1605623 # 1 # ID=1_1629;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.383
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT30818	Yes	100.0
+
+#input_seq:	AE017334.2_3935 # 3784122 # 3784298 # -1 # ID=1_3935;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.311
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33241	Yes	100.0
+
+#input_seq:	AE017334.2_4555 # 4339889 # 4340050 # -1 # ID=1_4555;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.346
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35433	Yes	100.0
+
+#input_seq:	AE017334.2_5101 # 4846658 # 4846834 # -1 # ID=1_5101;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.328
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35461	Yes	100.0
+
+#input_seq:	AE017334.2_2007 # 1959208 # 1959381 # 1 # ID=1_2007;partial=00;start_type=ATG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.310
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT31213	Yes	100.0
+
+#input_seq:	AE017334.2_2756 # 2663038 # 2663211 # 1 # ID=1_2756;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.259
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31993	Yes	100.0
+
+#input_seq:	AE017334.2_3931 # 3782220 # 3782393 # -1 # ID=1_3931;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=11-12bp;gc_cont=0.356
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33237	Yes	100.0
+
+#input_seq:	AE017334.2_436 # 455911 # 456084 # 1 # ID=1_436;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=11-12bp;gc_cont=0.362
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	conserved hypothetical protein	AAP24469	Yes	100.0
+
+#input_seq:	AE017334.2_1447 # 1435348 # 1435521 # 1 # ID=1_1447;partial=00;start_type=GTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.236
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	hypothetical protein	AAP25454	Yes	100.0
+
+#input_seq:	AE017334.2_443 # 458648 # 458818 # 1 # ID=1_443;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.339
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35264	Yes	100.0
+
+#input_seq:	AE017334.2_453 # 461623 # 461793 # 1 # ID=1_453;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.357
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29553	Yes	100.0
+
+#input_seq:	AE017334.2_3915 # 3774887 # 3775057 # -1 # ID=1_3915;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.374
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33222	Yes	100.0
+
+#input_seq:	AE017334.2_2786 # 2686578 # 2686748 # -1 # ID=1_2786;partial=00;start_type=ATG;rbs_motif=GGxGG;rbs_spacer=5-10bp;gc_cont=0.304
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32026	Yes	100.0
+
+#input_seq:	AE017334.2_2950 # 2838499 # 2838669 # -1 # ID=1_2950;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.298
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative lipoprotein	AAT32198	Yes	100.0
+
+#input_seq:	AE017334.2_3635 # 3499326 # 3499496 # -1 # ID=1_3635;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.386
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32926	Yes	100.0
+
+#input_seq:	AE017334.2_1615 # 1592241 # 1592411 # 1 # ID=1_1615;partial=00;start_type=ATG;rbs_motif=AGGAG/GGAGG;rbs_spacer=11-12bp;gc_cont=0.380
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	hypothetical protein	AAP25616	Yes	100.0
+
+#input_seq:	AE017334.2_4833 # 4586961 # 4587128 # -1 # ID=1_4833;partial=00;start_type=GTG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.345
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35450	Yes	100.0
+
+#input_seq:	AE017334.2_425 # 451278 # 451445 # 1 # ID=1_425;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.381
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29530	Yes	100.0
+
+#input_seq:	AE017334.2_458 # 463733 # 463900 # 1 # ID=1_458;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.357
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	putative prophage LambdaBa04, DNA binding protein	AAT29558	Yes	100.0
+
+#input_seq:	AE017334.2_911 # 946891 # 947058 # 1 # ID=1_911;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.375
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT30044	Yes	100.0
+
+#input_seq:	AE017334.2_2010 # 1960367 # 1960534 # -1 # ID=1_2010;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.286
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT31215	Yes	100.0
+
+#input_seq:	AE017334.2_2068 # 2013987 # 2014154 # -1 # ID=1_2068;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.262
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	hypothetical protein	AAP26042	Yes	100.0
+
+#input_seq:	AE017334.2_2386 # 2320764 # 2320865 # -1 # ID=1_2386;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31610	Yes	100.0
+
+#input_seq:	AE017334.2_2478 # 2412218 # 2412385 # 1 # ID=1_2478;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.298
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31703	Yes	100.0
+
+#input_seq:	AE017334.2_3649 # 3505645 # 3505812 # 1 # ID=1_3649;partial=00;start_type=TTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.321
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32939	Yes	100.0
+
+#input_seq:	AE017334.2_1940 # 1903346 # 1903510 # -1 # ID=1_1940;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.309
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31145	Yes	100.0
+
+#input_seq:	AE017334.2_3630 # 3495830 # 3495994 # 1 # ID=1_3630;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.303
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32921	Yes	100.0
+
+#input_seq:	AE017334.2_2505 # 2435857 # 2436021 # 1 # ID=1_2505;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.315
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31730	Yes	100.0
+
+#input_seq:	AE017334.2_3936 # 3784328 # 3784492 # -1 # ID=1_3936;partial=00;start_type=GTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.358
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33242	Yes	100.0
+
+#input_seq:	AE017334.2_2683 # 2598126 # 2598290 # -1 # ID=1_2683;partial=00;start_type=ATG;rbs_motif=GGxGG;rbs_spacer=5-10bp;gc_cont=0.267
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	hypothetical protein	AAP26631	Yes	100.0
+
+#input_seq:	AE017334.2_475 # 480275 # 480436 # 1 # ID=1_475;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.272
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29574	Yes	100.0
+
+#input_seq:	AE017334.2_1050 # 1069102 # 1069230 # -1 # ID=1_1050;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.434
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT35293	Yes	100.0
+
+#input_seq:	AE017334.2_2470 # 2403843 # 2403986 # 1 # ID=1_2470;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.340
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31694	Yes	100.0
+
+#input_seq:	AE017334.2_3141 # 3022496 # 3022657 # 1 # ID=1_3141;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.389
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32396	Yes	100.0
+
+#input_seq:	AE017334.2_3613 # 3481340 # 3481501 # 1 # ID=1_3613;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=11-12bp;gc_cont=0.377
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35391	Yes	100.0
+
+#input_seq:	AE017334.2_1073 # 1092426 # 1092587 # 1 # ID=1_1073;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.383
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	hypothetical protein	ACP15200	Yes	100.0
+
+#input_seq:	AE017334.2_3037 # 2919543 # 2919704 # -1 # ID=1_3037;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.315
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	transcriptional regulator, MarR family	ACK89067	Yes	100.0
+
+#input_seq:	AE017334.2_1297 # 1301911 # 1302066 # 1 # ID=1_1297;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.340
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	hypothetical protein	ACP15187	Yes	100.0
+
+#input_seq:	AE017334.2_2411 # 2345584 # 2345742 # -1 # ID=1_2411;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.296
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	putative lipoprotein	ACK90790	Yes	100.0
+
+#input_seq:	AE017334.2_3027 # 2908255 # 2908413 # -1 # ID=1_3027;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.321
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	succinoglycan biosynthesis protein	ACP16548	Yes	100.0
+
+#input_seq:	AE017334.2_2736 # 2646727 # 2646873 # -1 # ID=1_2736;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=3-4bp;gc_cont=0.333
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31971	Yes	100.0
+
+#input_seq:	AE017334.2_916 # 950318 # 950473 # 1 # ID=1_916;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.404
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35286	Yes	100.0
+
+#input_seq:	AE017334.2_2178 # 2118530 # 2118685 # 1 # ID=1_2178;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.353
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	hypothetical protein	AAP26145	Yes	100.0
+
+#input_seq:	AE017334.2_1521 # 1501319 # 1501411 # 1 # ID=1_1521;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.355
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	conserved hypothetical protein	ACK90167	Yes	100.0
+
+#input_seq:	AE017334.2_452 # 461385 # 461507 # 1 # ID=1_452;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.341
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29552	Yes	100.0
+
+#input_seq:	AE017334.2_1623 # 1597674 # 1597814 # 1 # ID=1_1623;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.291
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT30811	Yes	100.0
+
+#input_seq:	AE017334.2_3252 # 3132148 # 3132297 # -1 # ID=1_3252;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.287
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32515	Yes	100.0
+
+#input_seq:	AE017334.2_3672 # 3524926 # 3525042 # -1 # ID=1_3672;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.265
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT32963	Yes	100.0
+
+#input_seq:	AE017334.2_3941 # 3785878 # 3786027 # -1 # ID=1_3941;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.347
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33248	Yes	100.0
+
+#input_seq:	AE017334.2_5204 # 4947013 # 4947162 # -1 # ID=1_5204;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.340
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved hypothetical protein	AAT34597	Yes	100.0
+
+#input_seq:	AE017334.2_1252 # 1266848 # 1266997 # 1 # ID=1_1252;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.407
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	hypothetical protein	AAP25271	Yes	100.0
+
+#input_seq:	AE017334.2_459 # 463897 # 464043 # 1 # ID=1_459;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29559	Yes	100.0
+
+#input_seq:	AE017334.2_1938 # 1902756 # 1902902 # 1 # ID=1_1938;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.374
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35320	Yes	100.0
+
+#input_seq:	AE017334.2_2354 # 2290546 # 2290692 # 1 # ID=1_2354;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.279
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35342	Yes	100.0
+
+#input_seq:	AE017334.2_1324 # 1322913 # 1323059 # -1 # ID=1_1324;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.340
+#matched_seq:	31307	CP001407	Bacillus cereus 03BB102, complete genome.	Bacillales	conserved hypothetical protein	ACO29603	Yes	100.0
+
+#input_seq:	AE017334.2_3258 # 3137259 # 3137402 # 1 # ID=1_3258;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.340
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35375	Yes	100.0
+
+#input_seq:	AE017334.2_3676 # 3528419 # 3528562 # -1 # ID=1_3676;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.299
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32967	Yes	100.0
+
+#input_seq:	AE017334.2_3927 # 3780516 # 3780659 # -1 # ID=1_3927;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.389
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33233	Yes	100.0
+
+#input_seq:	AE017334.2_2753 # 2661125 # 2661265 # -1 # ID=1_2753;partial=00;start_type=TTG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.298
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT31990	Yes	100.0
+
+#input_seq:	AE017334.2_3897 # 3763476 # 3763616 # -1 # ID=1_3897;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33201	Yes	100.0
+
+#input_seq:	AE017334.2_445 # 459042 # 459179 # 1 # ID=1_445;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.362
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29546	Yes	100.0
+
+#input_seq:	AE017334.2_426 # 451613 # 451747 # 1 # ID=1_426;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.333
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29531	Yes	100.0
+
+#input_seq:	AE017334.2_3944 # 3788007 # 3788141 # -1 # ID=1_3944;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.437
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33250	Yes	100.0
+
+#input_seq:	AE017334.2_5221 # 4966677 # 4966811 # -1 # ID=1_5221;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=11-12bp;gc_cont=0.400
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT34620	Yes	100.0
+
+#input_seq:	AE017334.2_2510 # 2437914 # 2438048 # -1 # ID=1_2510;partial=00;start_type=ATG;rbs_motif=AGGAG/GGAGG;rbs_spacer=11-12bp;gc_cont=0.326
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	transposase	ACK90726	Yes	100.0
+
+#input_seq:	AE017334.2_3372 # 3240352 # 3240486 # -1 # ID=1_3372;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.296
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	putative lipoprotein	AAP27295	Yes	100.0
+
+#input_seq:	AE017334.2_986 # 1010438 # 1010569 # 1 # ID=1_986;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.311
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT30122	Yes	100.0
+
+#input_seq:	AE017334.2_2685 # 2598767 # 2598898 # -1 # ID=1_2685;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.258
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	conserved domain protein	AAT31915	Yes	100.0
+
+#input_seq:	AE017334.2_1878 # 1848079 # 1848207 # 1 # ID=1_1878;partial=00;start_type=TTG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.295
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	hypothetical protein	AAP25856	Yes	100.0
+
+#input_seq:	AE017334.2_3482 # 3358852 # 3358980 # -1 # ID=1_3482;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.349
+#matched_seq:	309	AE016879	Bacillus anthracis str. Ames, complete genome.	Bacillales	glyoxalase domain protein	AAP27403	Yes	100.0
+
+#input_seq:	AE017334.2_1724 # 1688330 # 1688458 # 1 # ID=1_1724;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.248
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	conserved hypothetical protein	ACP15199	Yes	100.0
+
+#input_seq:	AE017334.2_2508 # 2436861 # 2436986 # 1 # ID=1_2508;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.341
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31732	Yes	100.0
+
+#input_seq:	AE017334.2_3148 # 3030545 # 3030658 # -1 # ID=1_3148;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.307
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32403	Yes	100.0
+
+#input_seq:	AE017334.2_3194 # 3081675 # 3081779 # -1 # ID=1_3194;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.324
+#matched_seq:	31307	CP001407	Bacillus cereus 03BB102, complete genome.	Bacillales	hypothetical protein	ACO31224	Yes	100.0
+
+#input_seq:	AE017334.2_4099 # 3922790 # 3922888 # -1 # ID=1_4099;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.343
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	hypothetical protein	ACK88178	Yes	100.0
+
+#input_seq:	AE017334.2_222 # 218867 # 218977 # 1 # ID=1_222;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.324
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT29311	Yes	100.0
+
+#input_seq:	AE017334.2_1277 # 1286918 # 1287037 # 1 # ID=1_1277;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.275
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	hypothetical protein	ACK89138	Yes	100.0
+
+#input_seq:	AE017334.2_1621 # 1596857 # 1596973 # 1 # ID=1_1621;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.325
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT30807	Yes	100.0
+
+#input_seq:	AE017334.2_1760 # 1725206 # 1725322 # 1 # ID=1_1760;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.256
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT30955	Yes	100.0
+
+#input_seq:	AE017334.2_2657 # 2577764 # 2577880 # -1 # ID=1_2657;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.308
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31885	Yes	100.0
+
+#input_seq:	AE017334.2_3940 # 3785660 # 3785758 # -1 # ID=1_3940;partial=00;start_type=ATG;rbs_motif=GGxGG;rbs_spacer=5-10bp;gc_cont=0.303
+#matched_seq:	31329	CP001215	Bacillus anthracis str. CDC 684, complete genome.	Bacillales	hypothetical protein	ACP15821	Yes	100.0
+
+#input_seq:	AE017334.2_351 # 369148 # 369249 # 1 # ID=1_351;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.255
+#matched_seq:	17711	CP001283	Bacillus cereus AH820, complete genome.	Bacillales	hypothetical protein	ACK91000	Yes	100.0
+
+#input_seq:	AE017334.2_214 # 211225 # 211338 # 1 # ID=1_214;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.281
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35257	Yes	100.0
+
+#input_seq:	AE017334.2_3153 # 3039006 # 3039116 # -1 # ID=1_3153;partial=00;start_type=ATG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.315
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT32409	Yes	100.0
+
+#input_seq:	AE017334.2_3341 # 3216786 # 3216890 # 1 # ID=1_3341;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=11-12bp;gc_cont=0.276
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35381	Yes	100.0
+
+#input_seq:	AE017334.2_2066 # 2013088 # 2013186 # -1 # ID=1_2066;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.202
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT31276	Yes	100.0
+
+#input_seq:	AE017334.2_4043 # 3877554 # 3877652 # -1 # ID=1_4043;partial=00;start_type=ATG;rbs_motif=AGxAGG/AGGxGG;rbs_spacer=5-10bp;gc_cont=0.323
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT33351	Yes	100.0
+
+#input_seq:	AE017334.2_4659 # 4437023 # 4437121 # 1 # ID=1_4659;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=11-12bp;gc_cont=0.323
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT34001	Yes	100.0
+
+#input_seq:	AE017334.2_1765 # 1728712 # 1728807 # 1 # ID=1_1765;partial=00;start_type=ATG;rbs_motif=AGGAGG;rbs_spacer=5-10bp;gc_cont=0.292
+#matched_seq:	10784	AE017334	Bacillus anthracis str. 'Ames Ancestor', complete genome.	Bacillales	hypothetical protein	AAT35317	Yes	100.0
+

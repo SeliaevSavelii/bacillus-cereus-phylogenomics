@@ -1,0 +1,124 @@
+cohort_id	organism	strain	accession	parebrick_id	notes
+wgs18	Bacillus albus	SXL388	CP128152	BACE.1224.00012.1	assembly ASM3029213v1
+wgs18	Bacillus anthracis	'Ames Ancestor'	AE017334	BACE.1224.00008.1	assembly ASM844v1
+wgs18	Bacillus bombysepticus	F12	CP085406	BACE.1224.00016.1	assembly ASM2382407v1
+wgs18	Bacillus cereus	FORC_047	CP017060	BACE.1224.00006.1	assembly ASM222028v1
+wgs18	Bacillus cytotoxicus	NVH 391-98	CP000764	BACE.1224.00007.1	assembly ASM1742v1
+wgs18	Bacillus luti	FJ	CP040336	BACE.1224.00009.1	assembly ASM973994v1
+wgs18	Bacillus manliponensis	jeju3-1	CP165965	BACE.1224.00013.1	assembly ASM4122543v1
+wgs18	Bacillus mycoides	BPN36-3	CP035997	BACE.1224.00015.1	assembly ASM1873948v1
+wgs18	Bacillus nitratireducens	BM02	CP047366	BACE.1224.00011.1	assembly ASM1814102v1
+wgs18	Bacillus pacificus	anQ-h4	CP086328	BACE.1224.00003.1	assembly ASM2086134v1
+wgs18	Bacillus paramobilis	N24509	CP155623	BACE.1224.00014.1	assembly TAMU_N24509
+wgs18	Bacillus paramycoides	JYZ-SD5	CP152427	BACE.1224.00004.1	assembly ASM3897128v1
+wgs18	Bacillus paranthracis	Bt C4	CP101135	BACE.1224.00017.1	assembly ASM2429688v1
+wgs18	Bacillus pseudomycoides	DSM 12442	CM000745	BACE.1224.00001.1	assembly ASM16145v1
+wgs18	Bacillus thuringiensis	ATCC 10792	CM000753	BACE.1224.00010.1	assembly ASM16161v1
+wgs18	Bacillus toyonensis	P18	CP064875	BACE.1224.00005.1	assembly ASM1660598v1
+wgs18	Bacillus tropicus	T36S-23	CP119875	BACE.1224.00002.1	assembly ASM3135704v1
+wgs18	Bacillus wiedmannii	SR52	CP032365	BACE.1224.00018.1	assembly ASM880773v1
+orthoani10	Bacillus anthracis	'Ames Ancestor'	AE017334		
+orthoani10	Bacillus bombysepticus	F12	CP085406		
+orthoani10	Bacillus cereus	FORC_047	CP017060		
+orthoani10	Bacillus cytotoxicus	NVH 391-98	CP000764		
+orthoani10	Bacillus mycoides	BPN36-3	CP035997		
+orthoani10	Bacillus pacificus	anQ-h4	CP086328		
+orthoani10	Bacillus paranthracis	Bt C4	CP101135		
+orthoani10	Bacillus pseudomycoides	DSM 12442	CM000745		
+orthoani10	Bacillus thuringiensis	ATCC 10792	CM000753		
+orthoani10	Bacillus weihenstephanensis	WSBC 10204	CP009746		
+similarity6	Bacillus cereus	ATCC 14579	CP138336		used for dDDH and TETRA
+similarity6	Bacillus mycoides	BPN36/3	CP035997		used for dDDH and TETRA
+similarity6	Bacillus pacificus	anQ-h4	CP086328		used for dDDH and TETRA
+similarity6	Bacillus paranthracis	Bt C4	CP101135		used for dDDH and TETRA
+similarity6	Bacillus thuringiensis	ATCC 10792	CM000753		used for dDDH and TETRA
+similarity6	Bacillus weihenstephanensis	WSBC 10204	CP009746		used for dDDH and TETRA
+types26	Bacillus mycoides	BPN36/3	CP035997		
+types26	Bacillus paranthracis	Bt C4	CP101135		
+types26	Bacillus shihchuchen	QF108-045			accession not in alignment label
+types26	Bacillus wiedmannii	SR52	CP032365		
+types26	Bacillus paramycoides	NH24A2			accession not in alignment label
+types26	Bacillus sanguinis	BML-BC004			accession not in alignment label
+types26	Bacillus cereus	FORC_047	CP017060		
+types26	Bacillus albus	SXL388	CP128152		
+types26	Bacillus cytotoxicus	NVH 391-98	CP000764		
+types26	Bacillus mobilis	0711P9-1			accession not in alignment label
+types26	Bacillus anthracis	Ames Ancestor	AE017334		
+types26	Bacillus gaemokensis	KCTC 13318			accession not in alignment label
+types26	Bacillus paramobilis	ILBB166			accession not in alignment label
+types26	Bacillus pseudomycoides	DSM 12442	CM000745		
+types26	Bacillus bombysepticus	USHLN022			accession not in alignment label
+types26	Bacillus pacificus	anQ-h4	CP086328		
+types26	Bacillus toyonensis	P18	CP064875		
+types26	Bacillus luti	FJ	CP040336		
+types26	Bacillus nitratireducens	4049			accession not in alignment label
+types26	Bacillus dicomae	MHSD28			accession not in alignment label
+types26	Bacillus clarus	BHP			accession not in alignment label
+types26	Bacillus hominis	SIN2.1			accession not in alignment label
+types26	Bacillus tropicus	T36S-23	CP119875		
+types26	Bacillus manliponensis	JCM 15802			accession not in alignment label
+types26	Bacillus proteolyticus	TD42			accession not in alignment label
+types26	Bacillus thuringiensis	ATCC 10792	CM000753		
+marker16S	Bacillus albus	MCCC 1A02146	KJ812440		16S rRNA gene sequence
+marker16S	Bacillus anthracis	ATCC 14578	AB190217		16S rRNA gene sequence
+marker16S	Bacillus cereus	ATCC 14579	MH806388		16S rRNA gene sequence
+marker16S	Bacillus clarus	ATCC 21929	MH918154		16S rRNA gene sequence
+marker16S	Bacillus cytotoxicus	NVH 391-98	NR_074914		16S rRNA gene sequence
+marker16S	Bacillus dicomae	MHSD28	MN029053		16S rRNA gene sequence
+marker16S	Bacillus gaemokensis	BL3-6	FJ416489		16S rRNA gene sequence
+marker16S	Bacillus hominis	BML-BC059	MW674729		16S rRNA gene sequence
+marker16S	Bacillus luti	MCCC 1A00359	KJ812415		16S rRNA gene sequence
+marker16S	Bacillus manliponensis	BL4-6	FJ416490		16S rRNA gene sequence
+marker16S	Bacillus mobilis	0711P9-1	HM222672		16S rRNA gene sequence
+marker16S	Bacillus mycoides	ATCC 6462	AB021192		16S rRNA gene sequence
+marker16S	Bacillus nitratireducens	MCCC 1A00732	KJ812430		16S rRNA gene sequence
+marker16S	Bacillus pacificus	MCCC 1A06182	KJ812450		16S rRNA gene sequence
+marker16S	Bacillus paramobilis	BML-BC017	MW674728		16S rRNA gene sequence
+marker16S	Bacillus paramycoides	MCCC 1A04098	KJ812444		16S rRNA gene sequence
+marker16S	Bacillus paranthracis	MCCC 1A00395	KJ812420		16S rRNA gene sequence
+marker16S	Bacillus proteolyticus	MCCC 1A00365	KJ812418		16S rRNA gene sequence
+marker16S	Bacillus pseudomycoides	NRRL B-617	AF013121		16S rRNA gene sequence
+marker16S	Bacillus sanguinis	BML-BC004	MW674727		16S rRNA gene sequence
+marker16S	Bacillus thuringiensis	IAM 12077	D16281		16S rRNA gene sequence
+marker16S	Bacillus toyonensis	BCT-7112	NR_121761		16S rRNA gene sequence
+marker16S	Bacillus tropicus	MCCC 1A01406	KJ812435		16S rRNA gene sequence
+marker16S	Bacillus wiedmannii	FSL W8-0169	KU198626		16S rRNA gene sequence
+rho39	Bacillus altitudinis	GR-8			group other_bac
+rho39	Bacillus amyloliquefaciens	GKT04			group other_bac
+rho39	Bacillus atrophaeus	SW			group other_bac
+rho39	Bacillus glycinifermentans	SRCM103574			group other_bac
+rho39	Bacillus halotolerans	ZB201702			group other_bac
+rho39	Bacillus haynesii	P19			group other_bac
+rho39	Bacillus inaquosorum	A65.1			group other_bac
+rho39	Bacillus infantis	AR001			group other_bac
+rho39	Bacillus licheniformis	ATCC 14580			group other_bac
+rho39	Bacillus mojavensis	UCMB5075			group other_bac
+rho39	Bacillus paralicheniformis	Bac84			group other_bac
+rho39	Bacillus safensis	PgKB20			group other_bac
+rho39	Bacillus siamensis	KCTC 13613			group other_bac
+rho39	Bacillus smithii	DSM 4216			group other_bac
+rho39	Bacillus sonorensis	PMC204			group other_bac
+rho39	Bacillus spizizenii	TU-B-10			group other_bac
+rho39	Bacillus stercoris	Mal05			group other_bac
+rho39	Bacillus subtilis subsp. subtilis str. 168				group other_bac
+rho39	Bacillus swezeyi	EA208			group other_bac
+rho39	Bacillus vallismortis	Bac111			group other_bac
+rho39	Bacillus velezensis	FZB42			group other_bac
+rho39	Bacillus albus	SXL388			group our_bac
+rho39	Bacillus anthracis	'Ames Ancestor'			group our_bac
+rho39	Bacillus cereus	FORC_047			group our_bac
+rho39	Bacillus cytotoxicus	NVH 391-98			group our_bac
+rho39	Bacillus mobilis	0711P9-1			group our_bac
+rho39	Bacillus mycoides	BPN36-3			group our_bac
+rho39	Bacillus nitratireducens	4049			group our_bac
+rho39	Bacillus pacificus	anQ-h4			group our_bac
+rho39	Bacillus paramycoides	NH24A2			group our_bac
+rho39	Bacillus paranthracis	Bt C4			group our_bac
+rho39	Bacillus pseudomycoides	DSM 12442			group our_bac
+rho39	Bacillus thuringiensis serovar berliner str. ATCC 10792				group our_bac
+rho39	Bacillus toyonensis	P18			group our_bac
+rho39	Bacillus tropicus	T36S-23			group our_bac
+rho39	Bacillus wiedmannii	SR52			group our_bac
+rho39	Geobacillus thermoleovorans	KCTC 3570			group outgroup
+rho39	Paenibacillus peoriae	KCTC 3763			group outgroup
+rho39	Pseudomonas amygdali pv. tabaci str. ATCC 11528				group outgroup

@@ -1,0 +1,119 @@
+Run ID: bacillus_cereus_analysis_2
+Genomes produced: 26
+Alignment mode: codon
+Filtered by: 50%
+
+Genomes included in the analysis
+uid	label	acc	taxon_name	strain_name	type	taxonomy	UBCG
+4080286094581430060	B.mycoides	null	null	null	null	null	85
+5175008020761034507	B.paranthracis	null	null	null	null	null	87
+8409101446604953307	B.shihchuchen	null	null	null	null	null	78
+8650885839442433940	B.wiedmannii	null	null	null	null	null	85
+6802980882989683613	B.paramycoides	null	null	null	null	null	86
+8119682143028189800	B.sanguinis	null	null	null	null	null	86
+3274590655987569745	B.cereus	null	null	null	null	null	85
+549537460290991463	B.albus	null	null	null	null	null	86
+4242789898539910994	B.cytotoxicus	null	null	null	null	null	84
+6528681680338284451	B.mobilis	null	null	null	null	null	86
+5544484368289136364	B.anthracis	null	null	null	null	null	86
+8250909437834340794	B.gaemokensis	null	null	null	null	null	86
+8610300878672392188	B.paramobilis	null	null	null	null	null	86
+6578924851077347358	B.pseudomycoides	null	null	null	null	null	85
+5196015906673164606	B.bombysepticus	null	null	null	null	null	87
+8838162660142653456	B.pacificus	null	null	null	null	null	86
+9073528523829149582	B.toyonensis	null	null	null	null	null	84
+3575277470208913773	B.luti	null	null	null	null	null	86
+7987658796812766998	B.nitratireducens	null	null	null	null	null	86
+2283150506296415887	B.dicomae	null	null	null	null	null	86
+6748417912340265462	B.clarus	null	null	null	null	null	85
+1720573852171735876	B.hominis	null	null	null	null	null	86
+2367189684118850140	B.tropicus	null	null	null	null	null	86
+8511042779532436876	B.manliponensis	null	null	null	null	null	85
+8133511850341256953	B.proteolyticus	null	null	null	null	null	87
+6953356433989926579	B.thuringiensis	null	null	null	null	null	85
+//
+
+Length of the concatenated alignment: 69003
+
+Length of gene alignments
+rpmC: 201
+recA: 1041
+leuS: 2409
+nusA: 1110
+rpmA: 291
+nusG: 534
+fmt: 945
+engA: 1311
+dnaX: 1689
+rpmI: 201
+ksgA: 882
+rplS: 345
+rplR: 363
+rplU: 309
+rplT: 357
+rplO: 441
+rplN: 369
+rplQ: 363
+rplP: 1095
+smpB: 555
+rplW: 291
+secY: 1302
+rplV: 342
+rplX: 318
+cgtA: 1287
+rplC: 633
+rplB: 831
+rplE: 540
+rplD: 624
+ftsY: 990
+secA: 2511
+rplA: 693
+frr: 558
+rplK: 426
+rplJ: 501
+prfA: 1068
+ffh: 1350
+rplM: 438
+tilS: 1431
+rplL: 363
+rplF: 540
+rplI: 447
+infB: 2073
+hisS: 1479
+pheS: 1035
+infC: 501
+pheT: 2421
+lepA: 1827
+ruvB: 1002
+dnaG: 1803
+ileS: 3456
+rpsJ: 309
+rpsI: 459
+rpsL: 423
+trmD: 738
+rpsF: 291
+rpoB: 3534
+gmk: 618
+rpsE: 501
+rpoA: 945
+rpsH: 399
+tsf: 888
+serS: 1275
+rpsG: 471
+rpsR: 237
+rsmH: 933
+rpsQ: 264
+rpsT: 258
+rpsS: 279
+rpsM: 366
+rpsP: 273
+rpsO: 270
+ychF: 1101
+alaS: 2643
+era: 909
+rpsB: 891
+rpsD: 666
+rpsC: 1095
+truB: 924
+ybeY: 471
+tsaD: 1017

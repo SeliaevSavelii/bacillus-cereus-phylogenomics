@@ -1,0 +1,11 @@
+cohort_id	label	members	unit	cereus_reference	used_for	evidence_source
+wgs18	18 complete genomes	18	complete chromosome	FORC_047 (CP017060)	UBCG phylogenomics; PaReBrick rearrangements; PathogenFinder; VFDB	mega_aligment/full_names_CG.txt; UBCG run log; badlon_CG/label.csv
+types26	26 named types	26	complete genome	FORC_047 (CP017060)	concatenated whole-genome tree (figure 4); rpoB tree (figure 3)	aligned_concatenated_26types.mas; aligned_rpoB.mas
+orthoani10	10-genome OrthoANI cohort	10	complete genome	FORC_047 (CP017060)	OrthoANI heatmap and pairwise matrix	OAT_results.csv; OAT/input/
+similarity6	6-genome similarity cohort	6	complete genome	ATCC 14579 (CP138336)	dDDH via GGDC; TETRA pending; ANI rerun	for_ANI_TETRA_dDDH/; GGDC exports; OAT_results_with_ATCC14579.csv
+marker16S	24 type-strain 16S sequences	24	16S rRNA gene	ATCC 14579 (MH806388)	16S tree (figure 1)	mega_aligment/full_names.txt; mega_aligment/16S_sequences/
+rho39	39 rho sequences including outgroups	39	rho gene	not applicable	rho tree (figure 2)	aligned_rho_without_Enterococcus.mas
+recA26	26 recA sequences	26	recA gene	FORC_047 (CP017060)	supporting recA tree; not a thesis figure	aligned_recA.mas
+kmer_bacillaceae	Bacillaceae k-mer set	182	genome	not applicable	kmer2vec embedding	k_mer_clouds/Bacillaceae/
+kmer_bacillus	Bacillus k-mer set	91	genome	not applicable	kmer2vec embedding	k_mer_clouds/Bacillus/
+kmer_cereus26	B. cereus group k-mer set	26	genome	ATCC 14579	kmer2vec embedding	k_mer_clouds/Bacillus cereus group/

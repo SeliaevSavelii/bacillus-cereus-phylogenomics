@@ -1,0 +1,26 @@
+java -jar UBCG2.jar -i ~/Desktop/bacillus_fasta/B_wiedmannii_ASM880773v1.fasta -ucg_dir ucg -label B.wiedmannii -hmm hmm/ubcg_v2.hmm
+
+java -jar UBCGtree.jar align -ucg_dir ucg -run_id bacillus_cereus_analysis -leaf uid,label
+
+PanACoTA annotate --info 1-prepare/L* -r 2-annotate -n BACE --threads 8
+
+PanACoTA pangenome -l 2-annotate/LSTINFO-* -n BACE -d 2-annotate/Proteins/ -o 3-pangenome
+
+cd build
+cmake .. -DCMAKE_INSTALL_PREFIX=/usr/bin
+make install
+
+badlon prepare -f ~/Desktop/badlon -o ~/Desktop/badlon/for_sibeliaz.fna
+
+Recommended SibeliaZ command:
+sibeliaz -k 15 -a 500 -n -t 32 -o sibeliaz_out /home/sava/Desktop/badlon/for_sibeliaz.fna
+
+cd sibeliaz_out
+echo $'30 150\n100 500\n500 1500' > fine.txt
+maf2synteny -s fine.txt -b 3000 blocks_coords.gff
+
+badlon analysis -t contig -b sibeliaz_out/3000/blocks_coords.txt
+
+badlon match -b sibeliaz_out/3000/blocks_coords.txt -a 2-annotate/ -pg 3-pangenome/*.lst -t chr
+
+

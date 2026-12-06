@@ -1,0 +1,47 @@
+# Legacy source snapshots must remain outside the curated repository.
+/arch_old_proj_bac_1/
+/files_from_git/
+/files_from_new_comp/
+/thesis_material.md
+
+# Raw public sequence downloads belong in external archival storage.
+/data/raw/
+/source_archive/
+/legacy/
+/scratch/
+/tmp/
+
+# Downloaded software, local environments, and IDE state.
+/.venv/
+/venv/
+/env/
+**/site-packages/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Operating-system transfer metadata.
+*:Zone.Identifier
+.DS_Store
+Thumbs.db
+
+# Bundled archives and third-party executables.
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.jar
+*.exe
+
+# Local logs and temporary files.
+*.log
+*.tmp
+*.temp
+*~
+
+# Curated provenance logs are deliberate repository content.
+!metadata/logs/
+!metadata/logs/*.log

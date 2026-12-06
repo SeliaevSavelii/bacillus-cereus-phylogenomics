@@ -1,0 +1,105 @@
+LIST OF LITERATURE
+
+1. Bağcıoğlu M. et al. Detection and identification of Bacillus cereus, Bacillus cytotoxicus, Bacillus thuringiensis, Bacillus mycoides and Bacillus weihenstephanensis via machine learning based FTIR spectroscopy //Frontiers in microbiology. – 2019. – Т. 10. – С. 440736.
+2. Ulrich S. et al. Identification of cereulide producing Bacillus cereus by MALDI-TOF MS //Food microbiology. – 2019. – Т. 82. – С. 75-81.
+3. Carroll L. M., Wiedmann M., Kovac J. Proposal of a taxonomic nomenclature for the Bacillus cereus group which reconciles genomic definitions of bacterial species with clinical and industrial phenotypes //MBio. – 2020. – Т. 11. – №. 1. – С. 10.1128/mbio. 00034-20.
+4. El-Tawab A. et al. Molecular detection of antibiotic resistant bla gene in B. cereus isolated from meat products //Benha Veterinary Medical Journal. – 2020. – Т. 38. – №. 2. – С. 152-155.
+5. Li X. et al. Gastric ulceration and immune suppression in weaned piglets associated with feed-borne Bacillus cereus and Aspergillus fumigatus //Toxins. – 2020. – Т. 12. – №. 11. – С. 703.
+6. Hu Y. et al. Biofilm-induced corrosion inhibition of Q235 carbon steel by anaerobic Bacillus cereus inoculum in simulated cooling water //Environmental Science and Pollution Research. – 2023. – Т. 30. – №. 8. – С. 20833-20848.
+7. Jessim A. I. Biosurfactant and virulence factors are main tools of Bacillus cereus surviving //J Bacteriol Mycol Open Access. – 2018. – Т. 6. – №. 5. – С. 300-301.
+8. Ikeda M. et al. Clinical characteristics and antimicrobial susceptibility of Bacillus cereus blood stream infections //Annals of Clinical Microbiology and Antimicrobials. – 2015. – Т. 14. – С. 1-7.
+9. Zhang Q. et al. Contaminated feed-borne Bacillus cereus aggravates respiratory distress post avian influenza virus H9N2 infection by inducing pneumonia //Scientific Reports. – 2019. – Т. 9. – №. 1. – С. 7231.
+10. Kaminska P. S. et al. The worldwide distribution of genetically and phylogenetically diverse B acillus cereus isolates harbouring B acillus anthracis‐like plasmids //Environmental microbiology reports. – 2015. – Т. 7. – №. 5. – С. 738-745.
+11. Brillard J. et al. Identification of Bacillus cereus genes specifically expressed during growth at low temperatures //Applied and environmental microbiology. – 2010. – Т. 76. – №. 8. – С. 2562-2573.
+12. Miller R. A. et al. Intraclade variability in toxin production and cytotoxicity of Bacillus cereus group type strains and dairy-associated isolates //Applied and environmental microbiology. – 2018. – Т. 84. – №. 6. – С. e02479-17.
+13. Blackwood K. S. et al. Reassessment of sequence-based targets for identification of Bacillus species //Journal of Clinical Microbiology. – 2004. – Т. 42. – №. 4. – С. 1626-1630.
+14. Daffonchio D., Cherif A., Borin S. Homoduplex and heteroduplex polymorphisms of the amplified ribosomal 16S-23S internal transcribed spacers describe genetic relationships in the “Bacillus cereus group” //Applied and environmental microbiology. – 2000. – Т. 66. – №. 12. – С. 5460-5468.
+15. Chang Y. H. et al. PCR assay of the groEL gene for detection and differentiation of Bacillus cereus group cells //Applied and environmental microbiology. – 2003. – Т. 69. – №. 8. – С. 4502-4510.
+16. Oliwa‐Stasiak K. et al. Development of a PCR assay for identification of the Bacillus cereus group species //Journal of applied microbiology. – 2010. – Т. 108. – №. 1. – С. 266-273.
+17. Oliwa-Stasiak K., Kolaj-Robin O., Adley C. C. Development of real-time PCR assays for detection and quantification of Bacillus cereus group species: differentiation of B. weihenstephanensis and rhizoid B. pseudomycoides isolates from milk //Applied and environmental microbiology. – 2011. – Т. 77. – №. 1. – С. 80-88.
+18. Roy S. et al. Identification and Differentiation of Closely Related Members of Bacillus cereus Group by Multiplex PCR //Bangladesh Journal of Microbiology. – 2022. – Т. 39. – №. 1. – С. 21-29.
+19. Ryzhov V., Hathout Y., Fenselau C. Rapid characterization of spores of Bacillus cereus group bacteria by matrix-assisted laser desorption-ionization time-of-flight mass spectrometry //Applied and environmental microbiology. – 2000. – Т. 66. – №. 9. – С. 3828-3834.
+20. Chen M. et al. Differentiation of Bacillus cereus and Bacillus thuringiensis Using Genome-Guided MALDI-TOF MS Based on Variations in Ribosomal Proteins //Microorganisms. – 2022. – Т. 10. – №. 5. – С. 918.
+21. Priest F. G. et al. Population structure and evolution of the Bacillus cereus group //Journal of bacteriology. – 2004. – Т. 186. – №. 23. – С. 7959-7970.
+22. Ehling-Schulz M., Lereclus D., Koehler T. M. The Bacillus cereus group: Bacillus species with pathogenic potential //Microbiology spectrum. – 2019. – Т. 7. – №. 3. – С. 10.1128/microbiolspec. gpp3-0032-2018.
+23. Gillis A., Mahillon J. Phages preying on Bacillus anthracis, Bacillus cereus, and Bacillus thuringiensis: past, present and future //Viruses. – 2014. – Т. 6. – №. 7. – С. 2623-2672.
+24. Kim W. et al. Genetic relationships of Bacillus anthracis and closely related species based on variable-number tandem repeat analysis and BOX-PCR genomic fingerprinting //FEMS microbiology letters. – 2002. – Т. 207. – №. 1. – С. 21-27.
+25. Carroll L. M. et al. Rapid, high-throughput identification of anthrax-causing and emetic Bacillus cereus group genome assemblies via BTyper, a computational tool for virulence-based classification of Bacillus cereus group isolates by using nucleotide sequencing data //Applied and environmental microbiology. – 2017. – Т. 83. – №. 17. – С. e01096-17.
+26. Perrin A., Rocha E. P. C. PanACoTA: a modular tool for massive microbial comparative genomics //NAR genomics and bioinformatics. – 2021. – Т. 3. – №. 1. – С. lqaa106.
+27. Ha M. et al. Reliable identification of Bacillus cereus group species using low mass biomarkers by MALDI-TOF MS. – 2019.
+28. Mazzamurro F. et al. Impact of natural transformation on the acquisition of novel genes in bacteria //bioRxiv. – 2025. – С. 2025.01. 24.634696.
+29. Guinebretière M. H. et al. Bacillus cytotoxicus sp. nov. is a novel thermotolerant species of the Bacillus cereus group occasionally associated with food poisoning //International journal of systematic and evolutionary microbiology. – 2013. – Т. 63. – №. Pt\_1. – С. 31-40.
+30. Miranda C. A. C., Martins O. B., Clementino M. M. Species-level identification of Bacillus strains isolates from marine sediments by conventional biochemical, 16S rRNA gene sequencing and inter-tRNA gene sequence lengths analysis //Antonie Van Leeuwenhoek. – 2008. – Т. 93. – С. 297-304.
+31. Shu L. J., Yang Y. L. Bacillus classification based on matrix-assisted laser desorption ionization time-of-flight mass spectrometry—effects of culture conditions //Scientific Reports. – 2017. – Т. 7. – №. 1. – С. 15546.
+32. Sarawad A., Hosagoudar S., Parvatikar P. Pan-genomics: Insight into the Functional Genome, Applications, Advancements, and Challenges //Current Genomics. – 2025. – Т. 26. – №. 1. – С. 2-14.
+33. Otlewska A., Oltuszak‐Walczak E., Walczak P. Differentiation of strains from the B acillus cereus group by RFLP‐PFGE genomic fingerprinting //Electrophoresis. – 2013. – Т. 34. – №. 20-21. – С. 3023-3028.
+34. Helgason E. et al. Bacillus anthracis, Bacillus cereus, and Bacillus thuringiensis—one species on the basis of genetic evidence //Applied and environmental microbiology. – 2000. – Т. 66. – №. 6. – С. 2627-2630.
+35. Tourasse N. J. et al. The Bacillus cereus group: novel aspects of population structure and genome dynamics //Journal of applied microbiology. – 2006. – Т. 101. – №. 3. – С. 579-593.
+36. Tesson F. et al. Systematic and quantitative view of the antiviral arsenal of prokaryotes //Nature communications. – 2022. – Т. 13. – №. 1. – С. 2561.
+37. Okutani A. et al. Whole-genome sequence-based comparison and profiling of virulence-associated genes of Bacillus cereus group isolates from diverse sources in Japan //BMC microbiology. – 2019. – Т. 19. – С. 1-12.
+38. Hernández Flores J. L. et al. Phylogenetic analysis of Bacillus cereus sensu lato Isolates from commercial bee pollen using tRNACys-PCR //Microorganisms. – 2020. – Т. 8. – №. 4. – С. 524.
+39. Geng P. et al. Identification and genomic comparison of temperate bacteriophages derived from emetic Bacillus cereus //PLoS One. – 2017. – Т. 12. – №. 9. – С. e0184572.
+40. Liu Y. et al. Genomic insights into the taxonomic status of the Bacillus cereus group //Scientific reports. – 2015. – Т. 5. – №. 1. – С. 14082.
+41. Goff J. L. et al. Ecophysiological and genomic analyses of a representative isolate of highly abundant Bacillus cereus strains in contaminated subsurface sediments //Environmental Microbiology. – 2022. – Т. 24. – №. 11. – С. 5546-5560.
+42. Lechner S. et al. Bacillus weihenstephanensis sp. nov. is a new psychrotolerant species of the Bacillus cereus group //International journal of systematic and evolutionary microbiology. – 1998. – Т. 48. – №. 4. – С. 1373-1382.
+43. Bazinet A. L. Pan-genome and phylogeny of Bacillus cereus sensu lato //BMC evolutionary biology. – 2017. – Т. 17. – С. 1-16.
+44. Gatesy J. et al. Resolution of a concatenation/coalescence kerfuffle: partitioned coalescence support and a robust family‐level tree for Mammalia //Cladistics. – 2017. – Т. 33. – №. 3. – С. 295-332.
+45. Cruz-Facundo I. M. et al. Bacillus cereus in the Artisanal Cheese Production Chain in Southwestern Mexico //Microorganisms. – 2023. – Т. 11. – №. 5. – С. 1290.
+46. Böhm M. E. et al. Massive horizontal gene transfer, strictly vertical inheritance and ancient duplications differentially shape the evolution of Bacillus cereus enterotoxin operons hbl, cytK and nhe //BMC evolutionary biology. – 2015. – Т. 15. – С. 1-17.
+47. Hoffmaster A. R. et al. Identification of anthrax toxin genes in a Bacillus cereus associated with an illness resembling inhalation anthrax //Proceedings of the National Academy of Sciences. – 2004. – Т. 101. – №. 22. – С. 8449-8454.
+48. Fichant A. et al. Identification of genetic markers for the detection of Bacillus thuringiensis strains of interest for food safety //Foods. – 2022. – Т. 11. – №. 23. – С. 3924.
+49. Gupta R. S., Kanter-Eivin D. A. AppIndels. com server: a web-based tool for the identification of known taxon-specific conserved signature indels in genome sequences. Validation of its usefulness by predicting the taxonomic affiliation of> 700 unclassified strains of Bacillus species //International Journal of Systematic and Evolutionary Microbiology. – 2023. – Т. 73. – №. 5. – С. 005844.
+50. Rasko D. A. et al. Genomics of the Bacillus cereus group of organisms //FEMS microbiology reviews. – 2005. – Т. 29. – №. 2. – С. 303-329.
+51. Zabelkin A. et al. PaReBrick: PArallel REarrangements and BReakpoints identification toolkit //bioRxiv. – 2021. – С. 2021.05. 18.444676.
+52. Sinha A. U., Meller J. Cinteny: flexible analysis and visualization of synteny and genome rearrangements in multiple organisms //BMC bioinformatics. – 2007. – Т. 8. – С. 1-9.
+53. Arjona-Medina J. A., Trelles O. Computational Synteny Block: A framework to identify evolutionary events //IEEE transactions on nanobioscience. – 2016. – Т. 15. – №. 4. – С. 343-353.
+54. Kim S. B., Kim K. H., Park J. S. Aurantiacibacter poecillastricola sp. nov., Isolated from the Marine Sponge, Poecillastra wondoensis, and Reclassification of Erythrobacter alti as Aurantiacibacter alti comb. nov //Journal of Microbiology and Biotechnology. – 2024. – Т. 35. – С. e2409010.
+55. Carroll L. M., Cheng R. A., Kovac J. No assembly required: using BTyper3 to assess the congruency of a proposed taxonomic framework for the Bacillus cereus group with historical typing methods //Frontiers in Microbiology. – 2020. – Т. 11. – С. 580691.
+56. Kovac J. et al. Production of hemolysin BL by Bacillus cereus group isolates of dairy origin is associated with whole-genome phylogenetic clade //BMC genomics. – 2016. – Т. 17. – С. 1-16.
+57. Méndez Acevedo M. et al. Novel effective Bacillus cereus group species “Bacillus clarus” is represented by antibiotic-producing strain ATCC 21929 isolated from soil //mSphere. – 2020. – Т. 5. – №. 6. – С. 10.1128/msphere. 00882-20.
+58. Agaisse H. et al. PlcR is a pleiotropic regulator of extracellular virulence factor gene expression in Bacillus thuringiensis //Molecular microbiology. – 1999. – Т. 32. – №. 5. – С. 1043-1053.
+59. Ramarao N., Sanchis V. The pore-forming haemolysins of Bacillus cereus: a review //Toxins. – 2013. – Т. 5. – №. 6. – С. 1119-1139.
+60. Cadot C. et al. InhA1, NprA, and HlyII as candidates for markers to differentiate pathogenic from nonpathogenic Bacillus cereus strains //Journal of Clinical Microbiology. – 2010. – Т. 48. – №. 4. – С. 1358-1365.
+61. Passalacqua K. D. et al. Comparative transcriptional profiling of Bacillus cereus sensu lato strains during growth in CO2-bicarbonate and aerobic atmospheres //PLoS One. – 2009. – Т. 4. – №. 3. – С. e4904.
+62. Nwagu T. N. et al. Evaluation of the probiotic attributes of Bacillus strains isolated from traditional fermented African locust bean seeds (Parkia biglobosa),“daddawa” //Annals of microbiology. – 2020. – Т. 70. – С. 1-15.
+63. Farias T. H. V. et al. Probiotic feeding improves the immunity of pacus, Piaractus mesopotamicus, during Aeromonas hydrophila infection //Animal Feed Science and Technology. – 2016. – Т. 211. – С. 137-144.
+64. Al Azad S. et al. In ovo inoculation of duck embryos with different strains of Bacillus cereus to analyse their synergistic post‐hatch anti‐allergic potentialities //Veterinary medicine and science. – 2020. – Т. 6. – №. 4. – С. 992-999.
+65. Lokapirnasari W. P. et al. Potency of Bacillus cereus WPL 415 to Increase Crude Protein and Decrease Crude Fiber of Animal Feed Stuff //KnE Life Sciences. – 2017. – С. 579-587.
+66. Naser M. E. et al. Effects of commercial and fish isolated gut Bacillus strains supplementation on the performance of Oreochromis niloticus challenged with Aeromonas hydrophila //Egyptian Journal for Aquaculture. – 2019. – Т. 9. – №. 1. – С. 61-75.
+67. Wee W. C. et al. Dietary supplementation use of Bacillus cereus as quorum sensing degrader and their effects on growth performance and response of Malaysian giant river prawn Macrobrachium rosenbergii juvenile towards Aeromonas hydrophila //Aquaculture Nutrition. – 2018. – Т. 24. – №. 6. – С. 1804-1812.
+68. Zhou H. et al. Efficacy of plant growth-promoting bacteria Bacillus cereus YN917 for biocontrol of rice blast //Frontiers in microbiology. – 2021. – Т. 12. – С. 684888.
+69. Vater J. et al. Plant-Associated Representatives of the Bacillus cereus Group Are a Rich Source of Antimicrobial Compounds //Microorganisms. – 2023. – Т. 11. – №. 11. – С. 2677.
+70. Ramírez V. et al. Bacillus cereus MH778713 elicits tomato plant protection against Fusarium oxysporum //Journal of Applied Microbiology. – 2022. – Т. 132. – №. 1. – С. 470-482.
+71. Hapsoh et al. Application of Bacillus cereus biofertilizer formulation of soybean (Glycine max L. Merril) growth and yield support sustainable agriculture on peatlands. – 2022.
+72. Sui J. et al. Effects of a Microbial Restoration Substrate on Plant Growth and Rhizosphere Microbial Community in a Continuous Cropping Poplar //Microorganisms. – 2023. – Т. 11. – №. 2. – С. 486.
+73. Alshehri W. A. et al. Bio-plastic Films Production from Feather Waste Degradation by Keratinolytic Bacteria Bacillus cereus. J Pure Appl Microbiol 2021; 15 (2): 681-8 //Open Access. This article is distributed under the terms of the Creative Commons Attribution. – 2021. – Т. 4.
+74. Adegbite M. A., Ibrahim K., Yusif S. A. Biodegradation potential of bacterial isolates from dye wastewater at Marina, Sokoto metropolis //Nigerian Journal of Biotechnology. – 2019. – Т. 36. – №. 2. – С. 87-94.
+75. Cotta S. P. M. et al. Thermo-resistant enzyme-producing microorganisms isolated from composting //Brazilian Journal of Biology. – 2021. – Т. 83. – С. e244205.
+76. Ibrahim H. A., Zaki N. H. The Biological Activity of Some Extracted Proteins from Bacillus spp. Isolated from Soil Against Pathogenic Bacteria //Al-Mustansiriyah Journal of Science. – 2019. – Т. 30. – №. 4. – С. 29-38.
+77. Hamzah A. F. et al. Enhancing the spontaneous imbibition process using biosurfactants produced from bacteria isolated from Al-Rafidiya oil field for improved oil recovery //Journal of Petroleum Exploration and Production Technology. – 2020. – Т. 10. – С. 3767-3777.
+78. Mirończuk A. M., Kovács Á. T., Kuipers O. P. Induction of natural competence in Bacillus cereus ATCC14579 //Microbial biotechnology. – 2008. – Т. 1. – №. 3. – С. 226-235.
+79. Hintersatz C. et al. Halomonas gemina sp. nov. and Halomonas llamarensis sp. nov., two siderophore-producing organisms isolated from high-altitude salars of the Atacama Desert //Frontiers in Microbiology. – 2023. – Т. 14. – С. 1194916.
+80. Dougherty P. E. et al. Persistent virulent phages exist in bacterial isolates //bioRxiv. – 2025. – С. 2024.12. 31.630880.
+81. Nguyen L. T. et al. IQ-TREE: a fast and effective stochastic algorithm for estimating maximum-likelihood phylogenies //Molecular biology and evolution. – 2015. – Т. 32. – №. 1. – С. 268-274.
+82. Price M. N., Dehal P. S., Arkin A. P. FastTree: computing large minimum evolution trees with profiles instead of a distance matrix //Molecular biology and evolution. – 2009. – Т. 26. – №. 7. – С. 1641-1650.
+83. Chevenet F. et al. TreeDyn: towards dynamic graphics and annotations for analyses of trees //BMC bioinformatics. – 2006. – Т. 7. – С. 1-9.
+84. Steenwyk J. L. et al. ClipKIT: a multiple sequence alignment trimming software for accurate phylogenomic inference //PLoS biology. – 2020. – Т. 18. – №. 12. – С. e3001007.
+85. Mitra P. et al. Rho protein: roles and mechanisms //Annual review of microbiology. – 2017. – Т. 71. – №. 1. – С. 687-709.
+86. Sevostyanova A., Groisman E. A. An RNA motif advances transcription by preventing Rho-dependent termination //Proceedings of the National Academy of Sciences. – 2015. – Т. 112. – №. 50. – С. E6835-E6843.
+87. Leunda-Esnaola A. et al. Harnessing the intragenomic variability of rRNA operons to improve differentiation of Vibrio species //Scientific Reports. – 2024. – Т. 14. – №. 1. – С. 9908.
+88. Wu S. et al. metaProbiotics: a tool for mining probiotic from metagenomic binning data based on a language model //Briefings in Bioinformatics. – 2024. – Т. 25. – №. 2. – С. bbae085.
+89. Liu Y. Y. et al. ProbioMinServer: an integrated platform for assessing the safety and functional properties of potential probiotic strains //Bioinformatics Advances. – 2023. – Т. 3. – №. 1. – С. vbad153.
+90. Cosentino S. et al. PathogenFinder-distinguishing friend from foe using bacterial whole genome sequence data //PloS one. – 2013. – Т. 8. – №. 10. – С. e77302.
+91. Maguvu T. E., Bezuidenhout C. C. Whole genome sequencing based taxonomic classification, and comparative genomic analysis of potentially human pathogenic Enterobacter spp. isolated from chlorinated wastewater in the North West Province, South Africa //Microorganisms. – 2021. – Т. 9. – №. 9. – С. 1928.
+92. Gutlapalli V. R. et al. Insights from the predicted epitope similarity between Mycobacterium tuberculosis virulent factors and its human homologs //Bioinformation. – 2015. – Т. 11. – №. 12. – С. 517.
+93. Chen W. et al. A single-center retrospective study of the molecular epidemiological characteristics of different Klebsiella pneumoniae infections in northern China //Journal of Thoracic Disease. – 2024. – Т. 16. – №. 11. – С. 7739.
+94. Stephens Z. D. et al. Big data: astronomical or genomical? //PLoS biology. – 2015. – Т. 13. – №. 7. – С. e1002195.
+95. Shi L., Wang Z. Computational strategies for scalable genomics analysis //Genes. – 2019. – Т. 10. – №. 12. – С. 1017.
+96. Yılmaz A. Assessment of mutation susceptibility in DNA sequences with word vectors //Journal of Intelligent Systems: Theory and Applications. – 2020. – Т. 3. – №. 1. – С. 1-6.
+97. Young F., Rogers S., Robertson D. L. Predicting host taxonomic information from viral genomes: A comparison of feature representations //PLoS computational biology. – 2020. – Т. 16. – №. 5. – С. e1007894.
+98. Shandilya S. K. et al. Big Data analytics framework for real-time genome analysis: A comprehensive approach //Journal of Computational and Theoretical Nanoscience. – 2019. – Т. 16. – №. 8. – С. 3419-3427.
+99. Wen J. et al. K-mer natural vector and its application to the phylogenetic analysis of genetic sequences //Gene. – 2014. – Т. 546. – №. 1. – С. 25-34.
+100. Richter M. et al. JSpeciesWS: a web server for prokaryotic species circumscription based on pairwise genome comparison //Bioinformatics. – 2016. – Т. 32. – №. 6. – С. 929-931.
+101. Teeling H. et al. Application of tetranucleotide frequencies for the assignment of genomic fragments //Environmental microbiology. – 2004. – Т. 6. – №. 9. – С. 938-947.
+102. Meier-Kolthoff J. P., Göker M. TYGS is an automated high-throughput platform for state-of-the-art genome-based taxonomy //Nature communications. – 2019. – Т. 10. – №. 1. – С. 2182.
+

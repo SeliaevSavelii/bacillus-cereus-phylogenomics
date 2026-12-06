@@ -1,0 +1,108 @@
+vf_class	virulence_factor	gene	detected_in_n_of_18	B. albus SXL388	B. anthracis 'Ames Ancestor'	B. bombysepticus F12	B. cereus FORC_047	B. cytotoxicus NVH 391-98	B. luti FJ	B. manliponensis jeju3-1	B. mycoides BPN36-3	B. nitratireducens BM02	B. pacificus anQ-h4	B. paramobilis N24509	B. paramycoides JYZ-SD5	B. paranthracis Bt C4	B. pseudomycoides DSM 12442	B. thuringiensis ATCC 10792	B. toyonensis P18	B. tropicus T36S-23	B. wiedmannii SR52
+Adherence	BslA	bslA	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Enzyme	Immune inhibitor A metalloproteinase	--	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Enzyme	Immune inhibitor A metalloproteinase	inhA	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Enzyme	Phosphatidylcholine-preferring phospholipase C (PC-PLC)	plcA	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+Enzyme	Phosphatidylinositol-specific phospholipase C (PI-PLC)	piplc	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Enzyme	Sphingomyelinase (SMase)	sph	16	1	1	1	1	1	1	0	1	1	1	1	1	1	0	1	1	1	1
+Immune evasion	B. cereus exo-polysaccharide (BPS)	bpsA	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Immune evasion	B. cereus exo-polysaccharide (BPS)	bpsB	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Immune evasion	B. cereus exo-polysaccharide (BPS)	bpsC	13	1	0	1	1	0	1	1	1	1	1	0	1	1	1	1	1	0	0
+Immune evasion	B. cereus exo-polysaccharide (BPS)	bpsD	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Immune evasion	B. cereus exo-polysaccharide (BPS)	bpsE	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Immune evasion	B. cereus exo-polysaccharide (BPS)	bpsF	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Immune evasion	B. cereus exo-polysaccharide (BPS)	bpsG	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Immune evasion	B. cereus exo-polysaccharide (BPS)	bpsH	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Immune evasion	B. cereus exo-polysaccharide (BPS)	bpsX	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+Immune evasion	Hyaluronic acid (HA) capsule	hasA	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Immune evasion	Hyaluronic acid (HA) capsule	hasB	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Immune evasion	Hyaluronic acid (HA) capsule	hasC	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Immune evasion	Polyglutamic acid capsule	capA	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Immune evasion	Polyglutamic acid capsule	capB	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Immune evasion	Polyglutamic acid capsule	capC	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Immune evasion	Polyglutamic acid capsule	capD	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Immune evasion	Polyglutamic acid capsule	capE	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Immune evasion	Polysaccharide capsule	--	17	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+Immune evasion	Capsule(Acinetobacter)	--	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+Immune evasion	Capsule(Streptococcus)	--	2	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1
+Immune evasion	Capsule(Streptococcus)	cps2T	2	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0
+Immune evasion	Capsule(Streptococcus)	epsE	3	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	0	0	0
+Immune evasion	Capsule(Streptococcus)	rmlA	4	0	0	1	0	0	0	1	1	0	0	0	0	0	0	0	1	0	0
+Immune evasion	LOS(Campylobacter)	--	2	0	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0
+Immune evasion	LPS(Brucella)	kdsA	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0
+Iron acquisition	Bacillibactin	dhbA	17	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+Iron acquisition	Bacillibactin	dhbB	17	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+Iron acquisition	Bacillibactin	dhbC	17	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+Iron acquisition	Bacillibactin	dhbE	17	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+Iron acquisition	Bacillibactin	dhbF	17	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+Iron acquisition	Hal	hal	14	1	0	1	1	0	1	0	1	1	1	1	1	1	0	1	1	1	1
+Iron acquisition	IlsA	ilsA	15	1	1	1	1	0	1	0	1	1	1	1	1	1	0	1	1	1	1
+Iron acquisition	Petrobactin	asbA	14	1	1	1	1	0	1	1	1	1	0	1	1	0	0	1	1	1	1
+Iron acquisition	Petrobactin	asbB	14	1	1	1	1	0	1	1	1	1	0	1	1	0	0	1	1	1	1
+Iron acquisition	Petrobactin	asbC	14	1	1	1	1	0	1	1	1	1	0	1	1	0	0	1	1	1	1
+Iron acquisition	Petrobactin	asbD	14	1	1	1	1	0	1	1	1	1	0	1	1	0	0	1	1	1	1
+Iron acquisition	Petrobactin	asbE	14	1	1	1	1	0	1	1	1	1	0	1	1	0	0	1	1	1	1
+Iron acquisition	Petrobactin	asbF	14	1	1	1	1	0	1	1	1	1	0	1	1	0	0	1	1	1	1
+Regulation	AcpAB	acpA	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+Regulation	AcpAB	acpB	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Regulation	AtxA	atxA	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Regulation	PagR-XO1	pagR-XO1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Regulation	PagR-XO2	pagR-XO2	4	0	0	0	0	0	0	1	1	0	0	0	0	0	0	1	1	0	0
+Regulation	PlcR-PapR quorum sensing	papR	16	1	1	1	1	0	1	1	1	1	1	1	1	1	0	1	1	1	1
+Regulation	PlcR-PapR quorum sensing	plcR	17	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+Regulation	AgrA/AgrC(Listeria)	agrA	2	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0
+Regulation	CheA/CheY(Listeria)	cheA	15	1	0	1	1	1	1	1	1	0	1	1	1	1	0	1	1	1	1
+Regulation	LisR/LisK(Listeria)	lisR	8	0	0	1	1	0	1	0	1	1	1	0	0	0	1	0	0	1	0
+Secretion system	Type VII secretion system	-	4	0	1	0	0	0	0	0	0	0	0	1	1	0	0	1	0	0	0
+Secretion system	Type VII secretion system	-	4	0	1	0	0	0	0	0	0	0	0	1	1	0	0	1	0	0	0
+Secretion system	Type VII secretion system	essC	4	0	1	0	0	0	0	0	0	0	0	1	1	0	0	1	0	0	0
+Secretion system	Type VII secretion system	esxB	4	0	1	0	0	0	0	0	0	0	0	1	1	0	0	1	0	0	0
+Secretion system	Type VII secretion system	esxL	2	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Secretion system	Type VII secretion system(Staphylococcus)	esxA	10	1	0	1	1	1	1	1	0	0	1	0	0	0	1	0	1	0	1
+Toxin	Anthrax toxin	cya	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Anthrax toxin	lef	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Anthrax toxin	pagA	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Anthrolysin O/Cereolysin O/Hemolysin I	alo	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Cereulide	cesA	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Cereulide	cesB	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Cereulide	cesC	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Cereulide	cesD	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Cereulide	cesH	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Cereulide	cesP	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Cereulide	cesT	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Certhrax	cer	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Cytotoxin K (Hemolysin IV)	cytK	5	0	0	1	1	1	0	0	0	0	0	0	0	0	0	1	0	1	0
+Toxin	Hemolysin II	hlyII	7	1	1	0	1	0	0	0	0	0	0	1	1	0	0	1	0	1	0
+Toxin	Hemolysin III homolog	--	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Hemolysin III	hlyIII	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Hemolytic enterotoxin HBL	hblA	11	1	0	1	1	0	0	0	1	0	0	1	1	0	1	1	1	1	1
+Toxin	Hemolytic enterotoxin HBL	hblC	11	1	0	1	1	0	0	0	1	0	0	1	1	0	1	1	1	1	1
+Toxin	Hemolytic enterotoxin HBL	hblD	10	1	0	1	1	0	0	0	1	0	0	1	1	0	0	1	1	1	1
+Toxin	Insecticidal crystalline toxins	cry	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Insecticidal crystalline toxins	cyt	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Insecticidal crystalline toxins	vip	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Non-hemolytic enterotoxin (Nhe)	nheA	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Non-hemolytic enterotoxin (Nhe)	nheB	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toxin	Non-hemolytic enterotoxin (Nhe)	nheC	18	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+Toxin	Cytolysin(Enterococcus)	cylR2	3	0	0	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	0
+Acid resistance	Urease(Helicobacter)	ureB	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Acid resistance	Urease(Helicobacter)	ureG	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Antiphagocytosis	Capsular polysaccharide(Vibrio)	rmlB	3	0	0	1	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0
+Antiphagocytosis	Capsular polysaccharide(Vibrio)	wcaJ	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+Antiphagocytosis	Capsular polysaccharide(Vibrio)	wecC	4	0	0	0	0	0	0	1	0	0	0	1	0	0	0	1	1	0	0
+Antiphagocytosis	Capsule(Klebsiella)	--	3	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	1	0	0
+Antiphagocytosis	Capsule(Klebsiella)	probable wbaZ	4	1	0	0	0	0	0	0	0	0	1	0	0	1	0	1	0	0	0
+Antiphagocytosis	Capsule(Klebsiella)	rmlC	3	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	0	0
+Cell surface components	GPL locus(Mycobacterium)	rmt4	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Cell surface components	Trehalose-recycling ABC transporter(Mycobacterium)	sugC	5	1	0	0	0	0	1	1	0	1	0	0	0	0	1	0	0	0	0
+Copper uptake	Copper exporter(Mycobacterium)	ctpV	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+Glycosylation system	O-linked flagellar glycosylation(Campylobacter)	pseB	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+Invasion	Cell wall teichoic acid glycosylation protein(Listeria)	gtcA	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+Iron uptake	Mycobactin(Mycobacterium)	mbtH	2	0	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0
+Iron uptake	Periplasmic binding protein-dependent ABC transport systems(Vibrio)	vctC	2	0	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0
+Magnesium uptake	Mg2+ transport(Salmonella)	mgtB	9	0	0	1	1	0	1	0	1	0	1	1	0	0	0	1	1	1	0
+Others	O-antigen(Yersinia)	ddhA	12	1	0	1	1	1	0	0	0	0	1	1	1	1	0	1	1	1	1
+Others	O-antigen(Yersinia)	wcaG1	4	0	0	1	1	0	0	1	0	0	0	0	0	0	1	0	0	0	0
+Serum resistance	LPS rfb locus(Klebsiella)	rmlC	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+Serum resistance and immune evastion	LPS(Francisella)	wbtE	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+Serum resistance and immune evastion	LPS(Francisella)	wbtM	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0

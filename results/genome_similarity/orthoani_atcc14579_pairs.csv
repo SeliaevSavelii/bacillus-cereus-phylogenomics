@@ -1,0 +1,18 @@
+OrthoANI values calculated from the OAT software.  Please cite Lee et al. 2015.
+
+Genome 1,Genome 2,OrthoANI value (%),Orginal ANI value (%),GGDC distance
+Bacillus cereus ATCC 14579,Bacillus mycoides strain BPN36_3,89.6845,89.3621,0.10465391607593788,
+Bacillus cereus ATCC 14579,Bacillus pacificus strain anQ-h4,91.6714,91.4257,0.08427035300752495,
+Bacillus cereus ATCC 14579,Bacillus paranthracis strain Bt C4,91.8985,91.7173,0.08252478170776312,
+Bacillus cereus ATCC 14579,Bacillus thuringiensis serovar berliner ATCC 10792,96.8311,96.5978,-9999.0,
+Bacillus cereus ATCC 14579,Bacillus weihenstephanensis strain WSBC 10204,89.5204,89.1808,0.10682604843746513,
+Bacillus mycoides strain BPN36_3,Bacillus pacificus strain anQ-h4,89.6248,89.2492,0.10408360623497637,
+Bacillus mycoides strain BPN36_3,Bacillus paranthracis strain Bt C4,89.6346,89.3148,0.10466538430902195,
+Bacillus mycoides strain BPN36_3,Bacillus thuringiensis serovar berliner ATCC 10792,89.7053,89.3522,0.10467751167901906,
+Bacillus mycoides strain BPN36_3,Bacillus weihenstephanensis strain WSBC 10204,97.7632,97.5818,0.024588957454352967,
+Bacillus pacificus strain anQ-h4,Bacillus paranthracis strain Bt C4,96.2059,95.979,0.040871072769669614,
+Bacillus pacificus strain anQ-h4,Bacillus thuringiensis serovar berliner ATCC 10792,91.5363,91.2122,0.08662301925678084,
+Bacillus pacificus strain anQ-h4,Bacillus weihenstephanensis strain WSBC 10204,89.5539,89.1452,0.10563733989046642,
+Bacillus paranthracis strain Bt C4,Bacillus thuringiensis serovar berliner ATCC 10792,91.6438,91.3262,0.08568727644630114,
+Bacillus paranthracis strain Bt C4,Bacillus weihenstephanensis strain WSBC 10204,89.6074,89.1578,0.10576385103650143,
+Bacillus thuringiensis serovar berliner ATCC 10792,Bacillus weihenstephanensis strain WSBC 10204,89.5282,89.0515,0.10611324155648483,
